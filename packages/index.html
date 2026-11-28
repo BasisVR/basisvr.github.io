@@ -177,6 +177,22 @@ async function fetchPackageJson(repoUrl, gitUrl){
   try{ const res = await fetch(url); return res.ok ? await res.json() : null; }
   catch{ return null; }
 }
+// A package.json's dependencies, folding in vpmDependencies (Poiyomi lists ThryEditor only there).
+// A range such as ">=2.74.4" becomes its lowest version; a plain dependencies entry wins.
+function pkgDeps(pj){
+  if(!pj) return null;
+  const out = {};
+  for(const [k,v] of Object.entries(pj.vpmDependencies || {}))
+  {
+    const m = String(v).match(/\d+(?:\.\d+){0,2}(?:-[0-9A-Za-z.-]+)?/);
+    if(m)
+    {
+      out[k] = m[0];
+    }
+  }
+  Object.assign(out, pj.dependencies || {});
+  return Object.keys(out).length ? out : null;
+}
 const IMG_EXT = /\.(png|webp|jpe?g|gif)(?:$|\?|#)/i;
 // Repo the submitter gave us, as "github|owner|repo" or "gitlab|group/.../repo".
 function repoSlug(u){
@@ -499,7 +515,7 @@ async function renderDeps(p){
   slot.innerHTML = `<p class="text-xs text-gray-400">Loading dependencies…</p>`;
   let pj = null;
   try{ pj = await fetchPackageJson(p.repoUrl, p.gitUrl); }catch{}
-  paint(pj && pj.dependencies);
+  paint(pkgDeps(pj));
 }
 
 function packageListCard(b){
@@ -719,7 +735,7 @@ function submitStep2(){
       <label class="${SUB_field}"><span class="${SUB_label}">Discord invite <span class="text-xs text-gray-400">optional</span></span><input name="discord" class="${SUB_input}" placeholder="https://discord.gg/…"></label>
       <label class="${SUB_field}"><span class="${SUB_label}">Donation link <span class="text-xs text-gray-400">optional</span></span><input name="donate" class="${SUB_input}" placeholder="https://ko-fi.com/…"></label>
     </div>
-    ${(p.dependencies && Object.keys(p.dependencies).length) ? `<div class="${SUB_field}"><span class="${SUB_label}">Dependencies <span class="text-xs text-gray-400">from package.json — recorded automatically</span></span><div class="flex flex-wrap gap-1.5">${Object.entries(p.dependencies).map(([k,v])=>`<span class="rounded-full bg-gray-100 px-2 py-0.5 text-[11px] text-gray-600 dark:bg-white/5 dark:text-gray-300">${esc(k)} ${esc(v)}</span>`).join('')}</div></div>` : ''}
+    ${pkgDeps(p) ? `<div class="${SUB_field}"><span class="${SUB_label}">Dependencies <span class="text-xs text-gray-400">from package.json — recorded automatically</span></span><div class="flex flex-wrap gap-1.5">${Object.entries(pkgDeps(p)).map(([k,v])=>`<span class="rounded-full bg-gray-100 px-2 py-0.5 text-[11px] text-gray-600 dark:bg-white/5 dark:text-gray-300">${esc(k)} ${esc(v)}</span>`).join('')}</div></div>` : ''}
 
     <div class="mb-4 rounded-xl border border-gray-200 bg-gray-50 p-4 dark:border-white/10 dark:bg-white/5">
       <div class="flex items-center gap-2 text-sm font-semibold">🖼️ Package image <span class="text-xs font-normal text-gray-400">optional</span></div>
@@ -769,7 +785,7 @@ function submitPackage(e){
     basisVersion:g('basisVersion')||null, license:g('license')||null, discord:g('discord')||null, donate:g('donate')||null, link:g('link')||null,
     server:f.elements.server?.checked||undefined
   };
-  const deps = submitState.pkg && submitState.pkg.dependencies;
+  const deps = pkgDeps(submitState.pkg);
   if(deps && Object.keys(deps).length) pkg.dependencies = deps;
   if(!pkg.id||!pkg.name){ toast('Package id and name are required','err'); return; }
   if(!pkg.gitUrl){ toast('A Git URL (GitHub or GitLab) is required','err'); return; }
