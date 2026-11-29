@@ -233,8 +233,8 @@
     "id": "at.pimaker.ltcgi",
     "name": "LTCGI",
     "description": "Optimized plug-and-play realtime area lighting using the linearly transformed cosine algorithm for Unity/VRChat.",
-    "author": "PiMaker",
-    "authorUrl": "https://github.com/PiMaker",
+    "author": "towneh",
+    "authorUrl": "https://github.com/towneh",
     "category": "Shaders",
     "tags": [
       "lighting",
@@ -244,8 +244,8 @@
       "shader"
     ],
     "source": "community",
-    "gitUrl": "https://github.com/PiMaker/ltcgi.git",
-    "repoUrl": "https://github.com/PiMaker/ltcgi",
+    "gitUrl": "https://github.com/towneh/ltcgi.git",
+    "repoUrl": "https://github.com/towneh/ltcgi",
     "unity": "2022.3",
     "license": "MIT",
     "version": "1.7.4",

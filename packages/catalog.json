@@ -268,10 +268,10 @@
           "description": "Optimized plug-and-play realtime area lighting using the linearly transformed cosine algorithm for Unity/VRChat.",
           "unity": "2022.3",
           "license": "MIT",
-          "url": "https://github.com/PiMaker/ltcgi.git",
+          "url": "https://github.com/towneh/ltcgi.git",
           "author": {
-            "name": "PiMaker",
-            "url": "https://github.com/PiMaker"
+            "name": "towneh",
+            "url": "https://github.com/towneh"
           },
           "icon": "🔆",
           "category": "Shaders",
