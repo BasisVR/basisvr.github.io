@@ -43,18 +43,20 @@
         </svg>
     </div>
 
-    <div class="mx-auto max-w-5xl px-6 py-8 sm:py-12">
+    <div class="mx-auto max-w-7xl px-6 pt-8 sm:pt-12">
         <!-- Top bar -->
         <div class="flex items-center justify-between">
-            <a href="/ja/" class="inline-flex items-center gap-3 group">
+            <a href="/ja/" class="inline-flex items-center gap-3">
                 <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
                      alt="BasisVR Logo"
-                     class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10 group-hover:scale-105 transition" loading="lazy" />
+                     class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
                 <span class="font-semibold text-lg">BasisVR</span>
             </a>
             <div class="flex items-center">
                 <!-- Nav -->
                 <nav class="flex items-center gap-3 md:gap-6">
+                    <a href="/ja/"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">ホーム</a>
                     <a href="/ja/features"
                         class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">特徴</a>
                     <a href="https://docs.basisvr.org" target="_blank"
@@ -62,7 +64,9 @@
                     <a href="/ja/funding"
                         class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">ファンディング</a>
                     <a href="/ja/philosophy"
-                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">理念</a>
+                        class="hidden sm:inline text-sm font-semibold text-brand" aria-current="page">理念</a>
+                    <a href="/ja/packages"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">パッケージ</a>
                 </nav>
                 <!-- Language and github -->
                 <div class="flex items-center sm:border-l border-slate-100 ml-6 pl-6">
@@ -96,7 +100,9 @@
                 </div>
             </div>
         </div>
+    </div>
 
+    <div class="mx-auto max-w-5xl px-6 pb-8 sm:pb-12">
         <!-- Header -->
         <header class="mt-12 text-center">
             <h1 class="text-4xl font-extrabold sm:text-6xl">

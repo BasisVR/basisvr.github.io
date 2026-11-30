@@ -51,23 +51,27 @@
     <div class="mx-auto max-w-7xl px-6 py-8 sm:py-12">
         <!-- Top bar -->
         <div class="flex items-center justify-between">
-            <a href="/" class="inline-flex items-center gap-3 group">
+            <a href="/" class="inline-flex items-center gap-3">
                 <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
                      alt="BasisVR Logo"
-                     class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10 group-hover:scale-105 transition" loading="lazy" />
+                     class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
                 <span class="font-semibold text-lg">BasisVR</span>
             </a>
             <div class="flex items-center">
                 <!-- Nav -->
                 <nav class="flex items-center gap-3 md:gap-6">
+                    <a href="/"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Home</a>
                     <a href="/features"
                         class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Features</a>
                     <a href="https://docs.basisvr.org" target="_blank"
                         class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Documentation</a>
                     <a href="/funding"
-                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Funding</a>
+                        class="hidden sm:inline text-sm font-semibold text-brand" aria-current="page">Funding</a>
                     <a href="/philosophy"
                         class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Philosophy</a>
+                    <a href="/packages"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Packages</a>
                 </nav>
                 <!-- Language and github -->
                 <div class="flex items-center sm:border-l border-slate-100 ml-6 pl-6">

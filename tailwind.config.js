@@ -1,6 +1,6 @@
 /** Mirrors the config previously set on window.tailwind in theme.js. */
 module.exports = {
-  content: ['./**/*.html', './*.js', '!./node_modules/**'],
+  content: ['./**/*.html', './*.js', './packages/*.js', '!./node_modules/**'],
   darkMode: 'class',
   theme: {
     extend: {
