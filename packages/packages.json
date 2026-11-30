@@ -43,7 +43,7 @@
     "license": "MIT",
     "version": "1.2.0",
     "stars": 49,
-    "forks": 136,
+    "forks": 134,
     "icon": "🖌️",
     "updated": "2026-10-05",
     "discord": "https://discord.gg/7x3fNpfh6f"
@@ -329,7 +329,7 @@
     "stars": 1686,
     "forks": 207,
     "icon": "🎨",
-    "updated": "2026-11-26",
+    "updated": "2026-11-30",
     "discord": "https://discord.gg/poiyomi",
     "dependencies": {
       "com.poiyomi.thryeditor": "2.74.4"
