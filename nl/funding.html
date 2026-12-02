@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="nl" class="scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BasisVR: zo worden we gefinancierd.</title>
+
+    <meta name="description" content="Hoe BasisVR wordt gerund, hoe de financiering werkt en hoe je het open-source Social &amp; Networked VR-framework kunt steunen." />
+    <meta property="og:title" content="BasisVR: zo worden we gefinancierd" />
+    <meta property="og:description" content="Transparant bestuur, financieringsbronnen en duurzaamheid voor het BasisVR-framework." />
+    <meta property="og:image" content="https://basisvr.org/Images/basisdiscord2-og.jpg" />
+    <meta name="theme-color" content="#ef1237" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#100f27" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark" />
+    <meta name="robots" content="index,follow" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts & Tailwind -->
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/dist/tailwind.css" />
+
+    <!-- External config & theme -->
+    <script src="/theme.js" defer></script>
+
+    <!-- Custom styles (contains the backdrop & selection styles) -->
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="bg-white text-gray-800 dark:bg-basisbg dark:text-gray-100 antialiased">
+
+    <!-- =============================
+         Global Mesh Gradient Backdrop
+         ============================= -->
+    <div id="site-bg" aria-hidden="true" class="site-bg">
+        <!-- Decorative outline ring -->
+        <svg class="absolute bottom-[-20%] right-[-10%] h-[40rem] w-[40rem] opacity-20 dark:opacity-10"
+             viewBox="0 0 100 100" fill="none">
+            <defs>
+                <linearGradient id="g" x1="0" y1="0" x2="100" y2="100">
+                    <stop offset="0%" stop-color="#ef1237" />
+                    <stop offset="100%" stop-color="#9333ea" />
+                </linearGradient>
+            </defs>
+            <circle cx="50" cy="50" r="46" stroke="url(#g)" stroke-width="1.5" />
+        </svg>
+    </div>
+
+    <!-- =============================
+         Page Content
+         ============================= -->
+    <div class="mx-auto max-w-7xl px-6 py-8 sm:py-12">
+        <!-- Top bar -->
+        <div class="flex items-center justify-between">
+            <a href="/nl/" class="inline-flex items-center gap-3">
+                <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
+                     alt="BasisVR-logo"
+                     class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
+                <span class="font-semibold text-lg">BasisVR</span>
+            </a>
+            <div class="flex items-center">
+                <!-- Nav -->
+                <nav class="flex items-center gap-3 md:gap-6">
+                    <a href="/nl/"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Home</a>
+                    <a href="/nl/features"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Functies</a>
+                    <a href="https://docs.basisvr.org" target="_blank"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Documentatie</a>
+                    <a href="/nl/funding"
+                        class="hidden sm:inline text-sm font-semibold text-brand" aria-current="page">Financiering</a>
+                    <a href="/nl/philosophy"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Filosofie</a>
+                    <a href="/nl/packages"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Pakketten</a>
+                </nav>
+                <!-- Language and github -->
+                <div class="flex items-center sm:border-l border-slate-100 ml-6 pl-6">
+                    <button data-popover-target="chg-lang" data-popover-trigger="click" type="button" class="text-gray-500 hover:text-gray-700">
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M4.545 6.714 4.11 8H3l1.862-5h1.284L8 8H6.833l-.435-1.286zm1.634-.736L5.5 3.956h-.049l-.679 2.022z"/>
+                            <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31"/>
+                        </svg>
+                    </button>
+                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-44 max-h-[70vh] overflow-y-auto text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
+                        <div class="px-6 py-4">
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="en" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/')">English</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hans" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/cn/')">简体中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hant" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/tw/')">繁體中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es/')">Español</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es-MX" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es-mx' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es-mx/')">Español (México)</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="pt" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/pt/')">Português</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="fr" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/fr/')">Français</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="de" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/de/')">Deutsch</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="it" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/it' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/it/')">Italiano</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="nl" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/nl' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/nl/')">Nederlands</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ru" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ru' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ru/')">Русский</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ar" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ar' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ar/')">العربية</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="hi" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/hi' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/hi/')">हिन्दी</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="bn" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/bn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/bn/')">বাংলা</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ur" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ur' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ur/')">اردو</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ja" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ja/')">日本語</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="af" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/af/')">Afrikaans</a></div>
+                        </div>
+                        <div data-popper-arrow></div>
+                    </div>
+                    <a href="https://github.com/BasisVR/basis" target="_blank" class="ml-6 block text-gray-500 hover:text-gray-700">
+                        <span class="sr-only">BasisVR op GitHub</span>
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero -->
+        <header class="mt-12 text-center">
+            <h1 class="text-4xl font-extrabold sm:text-6xl">
+              Basis <span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">financiering</span>
+            </h1>
+            <p class="mt-5 max-w-2xl mx-auto text-base text-gray-600 dark:text-gray-300">
+                BasisVR is een creator-first VR-framework onder de MIT-licentie. Op deze pagina lees je <strong>hoe we het project runnen</strong>, <strong>waar het geld naartoe gaat</strong> en <strong>hoe je kunt helpen</strong>.
+            </p>
+
+            <!-- Status pill -->
+            <div class="mx-auto mt-6 max-w-xl">
+                <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 px-4 py-3 text-sm text-amber-900 dark:text-amber-100">
+                    <strong>Status:</strong> We brengen vaak releases uit en werken toe naar een sterker proces (versiebeheer, migratiehandleidingen, moderatietools). Sommige onderdelen zijn nog in ontwikkeling. Bedankt voor je geduld terwijl we deze visie waarmaken.
+                </div>
+            </div>
+
+            <div class="mt-8 flex flex-wrap justify-center gap-3">
+                <a href="https://opencollective.com/basis" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    Steun ons via OpenCollective
+                </a>
+                <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    Word lid van de Discord
+                </a>
+                <a href="https://docs.basisvr.org" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-gray-900 shadow ring-1 ring-gray-200 hover:bg-gray-50 dark:bg-white/10 dark:text-white dark:ring-white/10">
+                    Lees de documentatie
+                </a>
+            </div>
+        </header>
+
+        <!-- How We Are Funded -->
+        <section id="funding" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">Zo worden we gefinancierd</h2>
+            <p class="mt-4 text-gray-700 dark:text-gray-300">
+                BasisVR draait op een mix van <strong>donaties uit de community</strong> en <strong>samenwerkingen met bedrijven</strong> die op het framework bouwen. Het geld wordt gebundeld om gedeelde problemen aan te pakken (bijv. netwerken, embodiment, tooling) waar iedereen baat bij heeft.
+            </p>
+
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                <!-- Donations -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Donaties uit de community</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Particulieren dragen bij via <a class="underline decoration-emerald-500/60 decoration-2 underline-offset-2 hover:text-emerald-600" href="https://opencollective.com/basis" target="_blank">OpenCollective</a>. Dit geld gaat vooral naar fulltime onderhoud en werk aan de ontwikkelaarservaring.
+                    </p>
+                    <ul class="mt-3 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>Maandelijks of eenmalig</li>
+                        <li>Openbare backerlijst &amp; transparant grootboek</li>
+                    </ul>
+                </article>
+
+                <!-- Collaborations -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Samenwerkingen met bedrijven</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Bedrijven sponsoren roadmap-onderdelen of financieren features mee (bijv. netwerkverbeteringen, avatarsystemen). Het werk komt upstream terecht en blijft standaard onder de MIT-licentie.
+                    </p>
+                    <ul class="mt-3 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>Gedeelde infrastructuur &gt; losse forks</li>
+                        <li>Duidelijke opleveringen, open ontwikkeling</li>
+                    </ul>
+                </article>
+
+                <!-- Grants -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Subsidies &amp; filantropie</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Als er subsidies beschikbaar zijn, financieren die fundamentele R&amp;D en documentatie. Subsidies hebben geen invloed op de licentie of onafhankelijkheid van het project.
+                    </p>
+                </article>
+
+                <!-- Services -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Optionele diensten</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Als er ruimte is, bieden we beperkt consultancy, training en integratieondersteuning aan. Die inkomsten helpen het onderhoud te stabiliseren.
+                    </p>
+                </article>
+            </div>
+
+            <!-- Allocation -->
+            <div class="mt-8 rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                <h3 class="text-xl font-semibold">Zo wordt het geld verdeeld</h3>
+                <p class="mt-2 text-gray-700 dark:text-gray-300">
+                    We hanteren een eenvoudig en transparant verdeelmodel. Percentages kunnen meebewegen met wat het project nodig heeft; wijzigingen leggen we vast in maandelijkse notities.
+                </p>
+                <div class="mt-4 overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead class="text-gray-600 dark:text-gray-300">
+                            <tr>
+                                <th class="py-2 pr-4">Categorie</th>
+                                <th class="py-2 pr-4">Voorbeelden</th>
+                                <th class="py-2 pr-4">Gebruikelijk aandeel</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200/70 dark:divide-white/10">
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">Kernonderhoud</td>
+                                <td class="py-3 pr-4">Architectuur, reviews, bugfixes, releases</td>
+                                <td class="py-3 pr-4">~40–60%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">Roadmap-features</td>
+                                <td class="py-3 pr-4">Netwerken, embodiment, DX-verbeteringen</td>
+                                <td class="py-3 pr-4">~20–40%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">Documentatie &amp; community</td>
+                                <td class="py-3 pr-4">Handleidingen, voorbeelden, onboarding</td>
+                                <td class="py-3 pr-4">~10–20%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">Infra &amp; operations</td>
+                                <td class="py-3 pr-4">Hosting voor tests, CI, tooling</td>
+                                <td class="py-3 pr-4">~5–10%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="mt-3 text-xs text-gray-500 dark:text-gray-400">
+                    Deze bandbreedtes zijn indicatief, niet contractueel. Verschuiven de prioriteiten, dan publiceren we de aanpassingen samen met de release notes.
+                </p>
+            </div>
+
+            <!-- Transparency -->
+            <div class="mt-8 grid gap-5 sm:grid-cols-2">
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Transparantie</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>Openbaar grootboek op OpenCollective</li>
+                        <li>Kwartaalupdates over uitgaven en hun impact</li>
+                        <li>Vermelding van gesponsord werk in de release notes</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Onafhankelijkheid</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Sponsors hebben geen zeggenschap over het project. De Pillars leggen verantwoording af aan de community en aan de gezondheid van het framework op de lange termijn.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How We Operate -->
+        <section id="operate" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">Zo werken we</h2>
+
+            <!-- Community Talent -->
+            <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                <h3 class="text-xl font-semibold">Talent uit de community</h3>
+                <p class="mt-2 text-gray-700 dark:text-gray-300">
+                    Een van de mooiste dingen aan BasisVR is dat het <strong>kansen creëert voor bijdragers</strong>. Veel mensen uit onze community zijn <strong>aangenomen of ingehuurd om features te bouwen</strong>, direct binnen het project. Iedereen wint: bijdragers worden betaald en doen echte ervaring op, terwijl Basis sterker wordt en beter aansluit bij wat creators nodig hebben.
+                </p>
+                <p class="mt-2 text-gray-700 dark:text-gray-300">
+                    Door talent direct uit onze eigen bijdragers te halen, wordt het werk gedaan door mensen die het framework door en door kennen en de visie delen.
+                </p>
+            </article>
+
+            <div class="mt-6 grid gap-5">
+                <!-- Pillars -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">De Pillars</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Het project wordt gehoed door <strong>de Pillars</strong>: vertrouwde bijdragers die het werk op koers en bij de missie houden. Zij bewaken de kwaliteit, houden de scope in de hand en bepalen mee wat wanneer landt.
+                    </p>
+                    <ul class="mt-3 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>Kaders voor scope &amp; architectuur</li>
+                        <li>Beheer van de roadmap &amp; goedkeuring van releases</li>
+                        <li>Maintainers inwerken en RFC's reviewen</li>
+                    </ul>
+                </article>
+
+                <!-- Maintainers -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Maintainers &amp; fulltime werk</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Op dit moment <strong>werkt Dooly fulltime aan Basis</strong>. De maintainer(s) richten zich op de kernarchitectuur, stabiliteit en ontwikkelaarservaring. Donaties en samenwerkingen financieren dit werk rechtstreeks.
+                    </p>
+                </article>
+
+                <!-- Decision Process -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Besluitvorming</h3>
+                    <ol class="mt-2 list-decimal pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li><strong>Issues / voorstellen:</strong> Open een issue of discussie voor bugs, features of vragen.</li>
+                        <li><strong>RFC (optioneel maar aangeraden):</strong> Dien voor grotere wijzigingen een RFC in met het probleem, de aanpak en de afwegingen.</li>
+                        <li><strong>Review:</strong> Maintainers en Pillars geven feedback; bijdragers werken het uit.</li>
+                        <li><strong>Landen &amp; uitbrengen:</strong> Zodra het stabiel is, mergen we (waar zinvol achter feature flags) en plannen we releases.</li>
+                    </ol>
+                </article>
+
+                <!-- Admins & Moderation -->
+                <article id="moderation" class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Admins &amp; moderatie</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        We willen gezonde plekken om te bouwen en te testen. <strong>Admins</strong> zorgen dat mensen zich gedragen en handelen admin-zaken af (aankondigingen, keys/toegang, incidenten). <strong>Moderators</strong> houden gesprekken constructief, de-escaleren conflicten en passen de communityrichtlijnen toe.
+                    </p>
+                    <div class="mt-3 grid gap-4 sm:grid-cols-2">
+                        <div class="rounded-xl border border-gray-200/70 dark:border-white/10 p-4">
+                            <h4 class="font-semibold">Taken van admins</h4>
+                            <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1 text-sm">
+                                <li>Toegangsbeheer &amp; logistiek van servers en testevents</li>
+                                <li>Handhaving van regels bij ernstige of herhaalde problemen</li>
+                                <li>Incidentafhandeling &amp; transparantieverslagen</li>
+                            </ul>
+                        </div>
+                        <div class="rounded-xl border border-gray-200/70 dark:border-white/10 p-4">
+                            <h4 class="font-semibold">Taken van moderators</h4>
+                            <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1 text-sm">
+                                <li>Dagelijkse moderatie van gesprekken</li>
+                                <li>Begeleiding van nieuwkomers &amp; bemiddeling bij conflicten</li>
+                                <li>Doorverwijzen naar admins wanneer nodig</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="mt-3 text-xs text-gray-500 dark:text-gray-400">
+                        We ontwikkelen duidelijkere tools, werkwijzen en openbaar beleid om admins en mods te ondersteunen en de community gastvrij te houden.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Releases & Stability -->
+        <section id="releases" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">Releases &amp; stabiliteit</h2>
+            <div class="mt-6 grid gap-5">
+                <article class="rounded-2xl border border-emerald-300/70 dark:border-emerald-200/20 bg-emerald-50/70 dark:bg-emerald-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Frequente releases</h3>
+                    <p class="mt-2 text-emerald-900 dark:text-emerald-100">
+                        We <strong>brengen vaak releases uit</strong> om het ontwikkeltempo hoog te houden. Experimentele features zijn snel beschikbaar, zodat early adopters ze kunnen testen en feedback geven voordat ze stabiel worden.
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Long-Term Support (LTS)</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Om de paar maanden brengen we een <strong>LTS-release (Long-Term Support)</strong> uit. Die bundelt experimentele wijzigingen die door de community zijn getest en gevalideerd, en maakt ze stabiel.
+                    </p>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        LTS-releases geven teams vertrouwen: ze bouwen op een stabiel fundament en weten dat de innovatie op de achtergrond doorgaat.
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Werk in uitvoering</h3>
+                    <ul class="mt-2 list-disc pl-5 text-amber-900 dark:text-amber-100 space-y-1">
+                        <li><strong>Semantisch versiebeheer</strong> voor de kernpakketten is er nog niet.</li>
+                        <li><strong>Migratiehandleidingen</strong> voor breaking changes worden nog geschreven.</li>
+                    </ul>
+                    <p class="mt-3 text-amber-900 dark:text-amber-100">
+                        We werken toe naar deze mijlpalen, samen met betere release notes en upgradetools. Tot die tijd kun je wat verloop verwachten, maar stabiliteit heeft topprioriteit.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Releases & Stability (WIP honesty) -->
+        <section id="releases" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">Releases &amp; stabiliteit (werk in uitvoering)</h2>
+            <div class="mt-6 grid gap-5">
+                <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Waar we nu staan</h3>
+                    <ul class="mt-2 list-disc pl-5 text-amber-900 dark:text-amber-100 space-y-1">
+                        <li>We <strong>brengen vaak releases uit</strong> om het tempo hoog te houden.</li>
+                        <li><strong>Nog geen formeel semantisch versiebeheer</strong> voor alle pakketten.</li>
+                        <li><strong>Nog geen volledige migratiehandleidingen</strong> voor breaking changes.</li>
+                    </ul>
+                    <p class="mt-3 text-amber-900 dark:text-amber-100">
+                        Stap je nu over op Basis, verwacht dan veranderingen. We benoemen risicovolle gebieden in de notities en proberen het verloop in de kernonderdelen te beperken.
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Waar we naartoe werken</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li><strong>Semantisch versiebeheer</strong> invoeren voor kernpakketten</li>
+                        <li><strong>Migratiehandleidingen</strong> publiceren bij breaking changes</li>
+                        <li><strong>Release notes</strong> uitbreiden met waarschuwingen voor ‘breaking/risicovol’</li>
+                        <li>CI versterken en <strong>upgradetestsuites toevoegen</strong></li>
+                    </ul>
+                    <p class="mt-3 text-sm text-gray-500 dark:text-gray-400">
+                        Naarmate dit volwassener wordt, kondigen we mijlpalen aan op Discord en vatten we wijzigingen samen in de documentatie en release-threads.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Where We're Headed -->
+        <section id="roadmap" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">Waar we heen gaan</h2>
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Proces &amp; stabiliteit</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>SemVer in kernpakketten</li>
+                        <li>Migratiehandleidingen &amp; upgradetools</li>
+                        <li>Betere pre-releasekanalen</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Community &amp; moderatie</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>Duidelijk admin- en modbeleid</li>
+                        <li>Incidentdraaiboeken &amp; transparantieberichten</li>
+                        <li>Moderatie- en UI-tools voor tests &amp; events</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Ontwikkelaarservaring</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>Voorbeeldscènes &amp; quickstarts</li>
+                        <li>Meer modulaire pakketten</li>
+                        <li>Handleidingen voor prestaties &amp; netwerken</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Openheid &amp; interoperabiliteit</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>Gedocumenteerde protocollen &amp; grenzen</li>
+                        <li>Experimenten met gefedereerde discovery</li>
+                        <li>Upstream-first als norm bij samenwerking</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="mt-4 text-sm text-gray-600 dark:text-gray-400">
+                Er is nog genoeg te doen. Wil je helpen? Features sponsoren of code bijdragen versnelt alles.
+            </p>
+        </section>
+
+        <!-- Ways to Support -->
+        <section id="support" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">Zo kun je steunen</h2>
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                <article class="rounded-2xl border border-emerald-300/70 dark:border-emerald-200/20 bg-emerald-50/70 dark:bg-emerald-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Steun het project</h3>
+                    <p class="mt-2 text-emerald-900 dark:text-emerald-100">
+                        Word maandelijkse backer op OpenCollective. Met jouw steun blijft een maintainer fulltime aan de slag en komen releases sneller.
+                    </p>
+                    <a href="https://opencollective.com/basis" target="_blank"
+                       class="mt-4 inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        OpenCollective
+                    </a>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Sponsor een feature</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Heb je iets nodig op de roadmap? Financier een stuk kerninfrastructuur. We bepalen samen de opleveringen en brengen het werk upstream, voor iedereen.
+                    </p>
+                    <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                       class="mt-4 inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        Chat met ons op Discord
+                    </a>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft sm:col-span-2">
+                    <h3 class="text-xl font-semibold">Draag code &amp; kennis bij</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>Los issues op, verbeter de documentatie of voeg voorbeelden toe</li>
+                        <li>Deel prestatiebevindingen uit belastingtests</li>
+                        <li>Help met triage, reviews en het begeleiden van nieuwe bijdragers</li>
+                    </ul>
+                    <div class="mt-4 flex flex-wrap gap-3">
+                        <a href="https://github.com/BasisVR/basis" target="_blank"
+                           class="inline-flex items-center gap-2 rounded-2xl bg-gray-900 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg hover:ring-2 hover:ring-brand">
+                            GitHub
+                        </a>
+                        <a href="https://docs.basisvr.org" target="_blank"
+                           class="inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-gray-900 shadow ring-1 ring-gray-200 hover:bg-gray-50 dark:bg-white/10 dark:text-white dark:ring-white/10">
+                            Documentatie
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">Veelgestelde vragen</h2>
+            <div class="mt-6 divide-y divide-gray-200/70 dark:divide-white/10 rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft">
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">Is Basis een platform?</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        Nee. Basis is een <strong>framework</strong>. Je kunt er een platform mee bouwen, maar Basis zelf runt er geen.
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">Wie bepaalt wat er gebouwd wordt?</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        Voorstellen worden openbaar besproken. Maintainers en de Pillars bewaken scope en volgorde op basis van impact, passendheid en beschikbare middelen.
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">Hoe werken betaalde samenwerkingen?</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        We bepalen samen de opleveringen, planning en checkpoints. Het werk komt standaard upstream terecht en blijft onder de MIT-licentie, tenzij uitdrukkelijk anders is afgesproken.
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">Kan ik geld oormerken voor een specifieke feature?</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        Ja. We bepalen graag samen de scope van een featuresponsoring. Wordt die geaccepteerd, dan krijgt ze een gelabelde mijlpaal en openbare voortgang.
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">Publiceren jullie uitgavenrapporten?</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        OpenCollective biedt een openbaar grootboek. Daarnaast delen we periodiek overzichten die uitgaven koppelen aan resultaten, in release notes of community-updates.
+                    </p>
+                </details>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section id="cta" class="mx-auto mt-16 max-w-4xl text-center">
+            <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-8">
+                <h2 class="text-2xl font-bold">Help open VR vooruit</h2>
+                <p class="mt-3 text-gray-700 dark:text-gray-300">
+                    We gaan snel, scherpen ons proces aan en bouwen de tools die creators nodig hebben. Spreekt deze visie je aan? Doe mee.
+                </p>
+                <div class="mt-6 flex flex-wrap justify-center gap-3">
+                    <a href="https://opencollective.com/basis" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        Word backer
+                    </a>
+                    <a href="https://github.com/BasisVR/basis" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-gray-900 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg hover:ring-2 hover:ring-brand">
+                        Draag bij op GitHub
+                    </a>
+                    <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        Praat met het team
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mx-auto mt-16 max-w-7xl border-t border-gray-200 pt-6 text-sm text-gray-500 dark:border-white/10 dark:text-gray-400 text-center">
+            <p>&copy; <span id="year"></span> BasisVR. MIT-licentie.</p>
+        </footer>
+    </div>
+
+    <!-- Footer Year -->
+    <script src="/footer.js" defer></script>
+    <!-- Flowbite -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js" defer></script>
+</body>
+</html>

@@ -3,11 +3,11 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>BasisVR – Features</title>
+    <title>BasisVR: 特徴</title>
 
-    <meta name="description" content="Explore BasisVR’s current capabilities and roadmap: networking, voice, avatars, interaction, worlds, SDKs, rendering, performance, devices, and more." />
-    <meta property="og:title" content="BasisVR – Features" />
-    <meta property="og:description" content="A modern overview of everything in BasisVR and what’s coming next." />
+    <meta name="description" content="BasisVRの現在の機能とロードマップをご紹介します。ネットワーク、ボイス、アバター、インタラクション、ワールド、SDK、レンダリング、パフォーマンス、デバイスなど。" />
+    <meta property="og:title" content="BasisVR: 特徴" />
+    <meta property="og:description" content="BasisVRのすべての機能と今後の予定をまとめた最新の概要。" />
     <meta property="og:image" content="https://basisvr.org/Images/basisdiscord2-og.jpg" />
     <meta name="theme-color" content="#ef1237" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#100f27" media="(prefers-color-scheme: dark)">
@@ -250,7 +250,7 @@
         <div class="flex items-center justify-between pt-8 pb-5 sm:pt-12 lg:-mx-2">
             <a href="/ja/" class="inline-flex items-center gap-3">
                 <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
-                     alt="BasisVR Logo"
+                     alt="BasisVRロゴ"
                      class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
                 <span class="font-semibold text-lg">BasisVR</span>
             </a>
@@ -278,23 +278,30 @@
                             <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31"/>
                         </svg>
                     </button>
-                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-32 text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
+                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-44 max-h-[70vh] overflow-y-auto text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
                         <div class="px-6 py-4">
-                            <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? ''    + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/'   )">English</a></div>
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/cn/')">简体中文</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/tw/')">繁體中文</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/es/')">Español</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/fr/')">Français</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/de/')">Deutsch</a></div> -->
-                            <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/ja/')">日本語</a></div>
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/ko' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/ko/')">한국어</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/pt/')">Português</a></div> -->
-                            <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/af/')">Afrikaans</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="en" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/')">English</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hans" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/cn/')">简体中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hant" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/tw/')">繁體中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es/')">Español</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es-MX" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es-mx' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es-mx/')">Español (México)</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="pt" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/pt/')">Português</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="fr" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/fr/')">Français</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="de" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/de/')">Deutsch</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="it" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/it' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/it/')">Italiano</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="nl" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/nl' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/nl/')">Nederlands</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ru" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ru' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ru/')">Русский</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ar" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ar' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ar/')">العربية</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="hi" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/hi' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/hi/')">हिन्दी</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="bn" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/bn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/bn/')">বাংলা</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ur" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ur' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ur/')">اردو</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ja" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ja/')">日本語</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="af" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/af/')">Afrikaans</a></div>
                         </div>
                         <div data-popper-arrow></div>
                     </div>
                     <a href="https://github.com/BasisVR/basis" target="_blank" class="ml-6 block text-gray-500 hover:text-gray-700">
-                        <span class="sr-only">BasisVR on GitHub</span>
+                        <span class="sr-only">GitHubのBasisVR</span>
                         <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                             <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
                         </svg>
@@ -308,17 +315,17 @@
             <div class="grid gap-8 lg:grid-cols-[1.3fr_1fr] items-center">
                 <div>
                     <h1 class="mt-4 text-4xl/tight sm:text-5xl/tight font-extrabold">
-                        Build VR Apps that <span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">scale</span>
+                        VRアプリを<span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">スケールさせよう</span>
                     </h1>
                     <p class="mt-4 max-w-xl text-sm sm:text-base text-gray-600 dark:text-gray-300">
-                        Explore what the Basis Framework has to offer today and what is to come.<br>We strive for a clean architecture, efficient systems, and a creator-first toolchain.
+                        Basis Frameworkが今提供しているもの、そしてこれから登場するものをご覧ください。<br>私たちは、クリーンなアーキテクチャ、効率的なシステム、クリエイターファーストなツールチェーンを目指しています。
                     </p>
                 </div>
 
                 <!-- Visual -->
                 <div class="relative">
                     <img width="1920" height="1080" decoding="async" loading="lazy" src="/Images/NameplateMassAmount.webp"
-                         alt="BasisVR Showcase" class="aspect-video w-full rounded-2xl border border-black/10 dark:border-white/10 object-cover shadow" />
+                         alt="BasisVRショーケース" class="aspect-video w-full rounded-2xl border border-black/10 dark:border-white/10 object-cover shadow" />
                 </div>
             </div>
         </header>
@@ -327,15 +334,15 @@
         <div class="mt-6 rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 sm:p-4">
             <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
                 <div class="flex flex-wrap items-center gap-2">
-                    <button type="button" class="chip active" data-status="all">All</button>
-                    <button type="button" class="chip" data-status="available">Available</button>
-                    <button type="button" class="chip" data-status="wip">In Progress</button>
-                    <button type="button" class="chip" data-status="planned">Planned</button>
-                    <button type="button" class="chip" data-status="addon">Add-on</button>
-                    <button type="button" class="chip" data-status="thirdparty">Third-Party</button>
+                    <button type="button" class="chip active" data-status="all">すべて</button>
+                    <button type="button" class="chip" data-status="available">利用可能</button>
+                    <button type="button" class="chip" data-status="wip">開発中</button>
+                    <button type="button" class="chip" data-status="planned">予定</button>
+                    <button type="button" class="chip" data-status="addon">アドオン</button>
+                    <button type="button" class="chip" data-status="thirdparty">サードパーティ</button>
                 </div>
                 <div class="flex flex-wrap items-center gap-3">
-                    <input id="search" type="search" placeholder="Search features…"
+                    <input id="search" type="search" placeholder="機能を検索…"
                            class="w-full sm:w-60 rounded-xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand" />
                     <span id="count" class="text-xs text-gray-500 whitespace-nowrap"></span>
                 </div>
@@ -347,20 +354,20 @@
             <!-- Sticky Sidebar -->
             <aside class="lg:sticky lg:top-4 h-fit">
                 <nav class="rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3">
-                    <p class="px-2 pb-2 text-[11px] uppercase tracking-wider text-gray-500 dark:text-gray-400">Sections</p>
+                    <p class="px-2 pb-2 text-[11px] uppercase tracking-wider text-gray-500 dark:text-gray-400">セクション</p>
                     <ol id="toc" class="space-y-1 text-sm">
-                        <li><a href="#networking" class="toc-link">Networking &amp; Sync</a></li>
-                        <li><a href="#voice" class="toc-link">Voice &amp; Audio</a></li>
-                        <li><a href="#avatars" class="toc-link">Avatars &amp; Animation</a></li>
-                        <li><a href="#interaction" class="toc-link">Interaction &amp; Movement</a></li>
-                        <li><a href="#social" class="toc-link">Social &amp; UI</a></li>
-                        <li><a href="#worlds" class="toc-link">Worlds &amp; Creator Tools</a></li>
-                        <li><a href="#devices" class="toc-link">Devices</a></li>
-                        <li><a href="#rendering" class="toc-link">Rendering &amp; Compatibility</a></li>
-                        <li><a href="#performance" class="toc-link">Performance &amp; Safety</a></li>
-                        <li><a href="#build" class="toc-link">Build &amp; Pipeline</a></li>
-                        <li><a href="#thirdparty" class="toc-link">Third-Party &amp; Open Source</a></li>
-                        <li><a href="#roadmap" class="toc-link">Roadmap</a></li>
+                        <li><a href="#networking" class="toc-link">ネットワークと同期</a></li>
+                        <li><a href="#voice" class="toc-link">ボイスとオーディオ</a></li>
+                        <li><a href="#avatars" class="toc-link">アバターとアニメーション</a></li>
+                        <li><a href="#interaction" class="toc-link">インタラクションと移動</a></li>
+                        <li><a href="#social" class="toc-link">ソーシャルとUI</a></li>
+                        <li><a href="#worlds" class="toc-link">ワールドとクリエイターツール</a></li>
+                        <li><a href="#devices" class="toc-link">デバイス</a></li>
+                        <li><a href="#rendering" class="toc-link">レンダリングと互換性</a></li>
+                        <li><a href="#performance" class="toc-link">パフォーマンスと安全性</a></li>
+                        <li><a href="#build" class="toc-link">ビルドとパイプライン</a></li>
+                        <li><a href="#thirdparty" class="toc-link">サードパーティとオープンソース</a></li>
+                        <li><a href="#roadmap" class="toc-link">ロードマップ</a></li>
                     </ol>
                 </nav>
 
@@ -369,13 +376,13 @@
                     <a href="https://docs.basisvr.org" target="_blank"
                        class="block rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 text-sm hover:ring-2 hover:ring-brand">
                         <div class="flex items-center justify-between">
-                            <span>Getting Started Guide</span><span class="text-gray-500">↗</span>
+                            <span>スタートガイド</span><span class="text-gray-500">↗</span>
                         </div>
                     </a>
                     <a href="https://github.com/BasisVR/basis/issues" target="_blank"
                        class="block rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 text-sm hover:ring-2 hover:ring-brand">
                         <div class="flex items-center justify-between">
-                            <span>Request a feature</span><span class="text-gray-500">↗</span>
+                            <span>機能をリクエスト</span><span class="text-gray-500">↗</span>
                         </div>
                     </a>
                 </div>
@@ -386,122 +393,119 @@
                 <!-- Networking & Sync -->
                 <section id="networking" class="section-card">
                     <header class="flex items-center justify-between gap-4">
-                        <h2 class="text-2xl font-bold">Networking &amp; Sync</h2>
-                        <span class="badge">Core</span>
+                        <h2 class="text-2xl font-bold">ネットワークと同期</h2>
+                        <span class="badge">コア</span>
                     </header>
 
                     <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                         <li class="card" data-status="available" data-tags="networking,sync,scalability,burst,multithreaded,litenetlib">
                             <div class="icn">🌐</div>
-                            <h3 class="mt-3 font-semibold">Networking Layer <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">ネットワーク層 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Proven into the <strong>thousands of concurrent users</strong>, with heavy Burst + multithreaded optimization throughout.
+                                <strong>数千人規模の同時接続</strong>で実証済み。全体にわたってBurstとマルチスレッドによる徹底的な最適化を施しています。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="protocols,worlds,props,avatars">
                             <div class="icn">📡</div>
-                            <h3 class="mt-3 font-semibold">World/Prop/Avatar Protocols <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">ワールド/プロップ/アバタープロトコル <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Purpose-built replication &amp; interaction protocols across worlds, props, and avatars.
+                                ワールド、プロップ、アバター向けに専用設計されたレプリケーションとインタラクションのプロトコル。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="avatars,sync,netcode,ik,tracking,blendshapes,interactions,expressions">
                             <div class="icn">🧑‍🚀</div>
-                            <h3 class="mt-3 font-semibold">Synced Avatars <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">アバター同期 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Low-latency avatar replication with eye, hand, and animation drivers,
-                                full-body <strong>IK replication</strong>, and an extensible <strong>protocol for additional tracked data</strong>
-                                (e.g., <strong>blendshapes</strong>, <strong>custom interactions</strong>, and <strong>expressions</strong>).
+                                目、手、アニメーションのドライバーを備えた低遅延のアバターレプリケーション。フルボディの<strong>IKレプリケーション</strong>と、<strong>追加のトラッキングデータ用の拡張可能なプロトコル</strong>(<strong>ブレンドシェイプ</strong>、<strong>カスタムインタラクション</strong>、<strong>表情</strong>など)に対応します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="objects,sync,ownership,replication,props,pickups,seats">
                             <div class="icn">🧱</div>
-                            <h3 class="mt-3 font-semibold">Object Sync <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">オブジェクト同期 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                <strong>Ownership replication &amp; transform sync</strong> for props, physics pickups, and seats, with more object types landing over time.
+                                <strong>所有権のレプリケーションとトランスフォーム同期</strong>をプロップ、物理ピックアップ、座席に提供。対応するオブジェクトの種類は今後も増えていきます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="p2p,peer-to-peer,nat,hole-punching,direct,latency">
                             <div class="icn">🤝</div>
-                            <h3 class="mt-3 font-semibold">Peer-to-Peer + NAT Traversal <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">P2P + NATトラバーサル <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Direct peer links for low-latency data and voice, with automatic NAT hole-punching (including port-prediction spray for hard/symmetric NATs).
+                                データとボイスを低遅延で送る直接のピア接続。自動NATホールパンチング(ハード/シンメトリックNAT向けのポート予測スプレーを含む)に対応します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="security,encryption,chacha20,poly1305,transport,privacy">
                             <div class="icn">🔐</div>
-                            <h3 class="mt-3 font-semibold">Encrypted Transport <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">暗号化トランスポート <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                ChaCha20-Poly1305 encryption on peer-to-peer / direct-connect links keeps that traffic private.
+                                P2P/直接接続のリンクではChaCha20-Poly1305暗号化により通信内容を保護します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="compression,bandwidth,lz4,deflate,optimization">
                             <div class="icn">🗜️</div>
-                            <h3 class="mt-3 font-semibold">Network Compression <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">ネットワーク圧縮 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                LZ4 and Deflate compression across avatar bundles and data channels, plus dictionary-trained <strong>Zstandard</strong> for server-side avatar bundles, trims bandwidth at scale.
+                                アバターバンドルとデータチャンネルにLZ4とDeflate圧縮を、サーバー側のアバターバンドルには辞書学習済みの<strong>Zstandard</strong>を使用し、大規模環境での帯域を削減します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="hosting,server,client-hosted,.net,dedicated,cross-platform">
                             <div class="icn">🖥️</div>
-                            <h3 class="mt-3 font-semibold">Flexible Hosting <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">柔軟なホスティング <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Host directly from the client for quick sessions, or run your own dedicated server.
-                                The dedicated server is a cross-platform <strong>.NET</strong> app with a first-boot setup wizard.
+                                手軽なセッションならクライアントから直接ホストし、本格的には専用サーバーを運用できます。専用サーバーはクロスプラットフォームの<strong>.NET</strong>アプリで、初回起動時のセットアップウィザードを備えています。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="moderation,admin,permissions,kick,block,shout,server">
                             <div class="icn">🛡️</div>
-                            <h3 class="mt-3 font-semibold">Server Admin &amp; Moderation <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">サーバー管理とモデレーション <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                UUID-based admin/permission groups, kick &amp; temp-block controls, and server-driven shout broadcasts.
+                                UUIDベースの管理者/権限グループ、キックと一時ブロックの操作、サーバーからのシャウト配信。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="crash,error,reporting,diagnostics,opt-in,telemetry">
                             <div class="icn">🐞</div>
-                            <h3 class="mt-3 font-semibold">Crash &amp; Error Reporting <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">クラッシュとエラーの報告 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Opt-in client error reports relay to the server (compressed) for diagnostics — off until a server enables it.
+                                オプトイン方式のクライアントエラーレポートを(圧縮して)サーバーに中継し、診断に役立てます。サーバーが有効にするまではオフです。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="transport,backends,pluggable,litenetlib,modular,netcode">
                             <div class="icn">🔌</div>
-                            <h3 class="mt-3 font-semibold">Swappable Network Backends <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">交換可能なネットワークバックエンド <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                The transport layer is pluggable: the default is reliable-UDP (LiteNetLib), and alternate backends can be registered without touching game code.
+                                トランスポート層はプラグイン方式です。デフォルトは信頼性のあるUDP(LiteNetLib)で、ゲームコードに手を加えずに別のバックエンドを登録できます。
                             </p>
                         </li>
                         <li class="card" data-status="addon" data-tags="websocket,transport,web,browser,udp blocked,networking">
                             <div class="icn">🕸️</div>
-                            <h3 class="mt-3 font-semibold">WebSocket Transport <em class="status addon">Add-on</em></h3>
+                            <h3 class="mt-3 font-semibold">WebSocketトランスポート <em class="status addon">アドオン</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Web builds connect through WebSocket, and native clients can use it on networks that block UDP. Installs on the client and the server from the <a href="/packages" class="underline hover:text-brand">package registry</a>.
+                                WebビルドはWebSocketで接続し、ネイティブクライアントもUDPがブロックされたネットワークで利用できます。クライアントとサーバーの両方に<a href="/ja/packages" class="underline hover:text-brand">パッケージレジストリ</a>からインストールします。
                             </p>
                         </li>
 
                         <li class="card" data-status="addon" data-tags="steam,lobby,relay,transport,friends,invites,no port forwarding">
                             <div class="icn">🎮</div>
-                            <h3 class="mt-3 font-semibold">Steam Transport &amp; Lobbies <em class="status addon">Add-on</em></h3>
+                            <h3 class="mt-3 font-semibold">Steamトランスポートとロビー <em class="status addon">アドオン</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Join a host or dedicated server by Steam ID over the Steam relay, with no port forwarding and no exposed IP address. The lobby package adds hosting, friend invites and a lobby browser. Desktop only.
+                                Steamリレー経由でSteam IDを使ってホストや専用サーバーに参加できます。ポート開放は不要で、IPアドレスも公開されません。ロビーパッケージでホスティング、フレンド招待、ロビーブラウザーが追加されます。デスクトップのみ。
                             </p>
                         </li>
 
                         <li class="card" data-status="addon" data-tags="lan,local network,discovery,mdns,dns-sd,servers">
                             <div class="icn">🏠</div>
-                            <h3 class="mt-3 font-semibold">LAN Discovery <em class="status addon">Add-on</em></h3>
+                            <h3 class="mt-3 font-semibold">LANディスカバリー <em class="status addon">アドオン</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Servers on your local network show up in the Servers panel by themselves, with no address to type. Hosted sessions and dedicated servers can both announce over mDNS/DNS-SD.
+                                ローカルネットワーク上のサーバーがサーバーパネルに自動で表示され、アドレスを入力する必要はありません。ホストしたセッションも専用サーバーもmDNS/DNS-SDで告知できます。
                             </p>
                         </li>
 
@@ -511,72 +515,72 @@
                 <!-- Voice & Audio -->
                 <section id="voice" class="section-card">
                     <header class="flex items-center justify-between gap-4">
-                        <h2 class="text-2xl font-bold">Voice &amp; Audio</h2>
-                        <span class="badge">Core</span>
+                        <h2 class="text-2xl font-bold">ボイスとオーディオ</h2>
+                        <span class="badge">コア</span>
                     </header>
 
                     <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                         <li class="card" data-status="available" data-tags="voice,opus,codec,fec,jitter,packet loss,microphone">
                             <div class="icn">🎙️</div>
-                            <h3 class="mt-3 font-semibold">Opus Voice Chat <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">Opusボイスチャット <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Real-time voice over <strong>Opus</strong> (48&nbsp;kHz) with forward error correction; a jitter buffer and packet-loss concealment keep speech smooth on lossy links.
+                                <strong>Opus</strong>(48&nbsp;kHz)によるリアルタイムボイスと前方誤り訂正。ジッターバッファーとパケットロス補完により、不安定な回線でも音声が滑らかに届きます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="noise suppression,rnnoise,denoise,microphone,neural">
                             <div class="icn">🔇</div>
-                            <h3 class="mt-3 font-semibold">Noise Suppression <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">ノイズ抑制 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                A neural <strong>RNNoise</strong> gate strips background noise from your mic before it ever leaves your machine.
+                                ニューラルネットワークの<strong>RNNoise</strong>ゲートが、音声がマシンから送られる前にマイクの背景ノイズを除去します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="microphone,agc,noise gate,vad,limiter,processing">
                             <div class="icn">🎚️</div>
-                            <h3 class="mt-3 font-semibold">Mic Processing Suite <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">マイク処理スイート <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Automatic gain control, noise gate, voice-activity detection, and an input limiter — each tunable in settings, with device selection.
+                                自動ゲイン制御、ノイズゲート、音声区間検出、入力リミッター。それぞれ設定で調整でき、デバイスも選択できます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="spatial,3d audio,proximity,positional,falloff">
                             <div class="icn">🧭</div>
-                            <h3 class="mt-3 font-semibold">Spatialized 3D Voice <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">立体的な3Dボイス <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Each speaker's voice plays from their mouth with distance attenuation and falloff for natural proximity chat.
+                                話者の声は口元から聞こえ、距離による減衰で自然な近接チャットを実現します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="talk modes,whisper,shout,private,direct,broadcast">
                             <div class="icn">🗣️</div>
-                            <h3 class="mt-3 font-semibold">Talk Modes <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">トークモード <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Normal proximity chat plus targeted, private-group, P2P-direct, and admin <strong>shout</strong> (non-spatial broadcast) modes.
+                                通常の近接チャットに加え、対象指定、プライベートグループ、P2P直接、管理者による<strong>シャウト</strong>(非立体音響の一斉配信)の各モード。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="volume,mute,block,per-player,audio">
                             <div class="icn">🔊</div>
-                            <h3 class="mt-3 font-semibold">Per-Player Volume &amp; Mute <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">プレイヤーごとの音量とミュート <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Adjust or mute any player individually; a personal block list silences someone entirely.
+                                プレイヤーごとに音量を調整したりミュートしたりできます。個人のブロックリストを使えば相手を完全に消音できます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="audiolink,audio-reactive,shaders,visuals,integration">
                             <div class="icn">🎵</div>
-                            <h3 class="mt-3 font-semibold">AudioLink <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">AudioLink <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Audio-reactive data for shaders (AudioLink) that survives Desktop/VR mode switches, for reactive worlds and avatars.
+                                シェーダー向けの音声反応データ(AudioLink)はデスクトップ/VRの切り替え後も維持され、音に反応するワールドやアバターを作れます。
                             </p>
                         </li>
 
                         <li class="card" data-status="addon" data-tags="steam audio,hrtf,spatial,occlusion,reflections,optional">
                             <div class="icn">🌐</div>
-                            <h3 class="mt-3 font-semibold">Steam Audio <em class="status addon">Add-on</em></h3>
+                            <h3 class="mt-3 font-semibold">Steam Audio <em class="status addon">アドオン</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Steam Audio is bundled for advanced HRTF, occlusion, and reflection spatialization when a world or avatar opts in.
+                                Steam Audioを同梱。ワールドやアバターが有効にすると、高度なHRTF、遮蔽、反射による立体音響を利用できます。
                             </p>
                         </li>
                     </ul>
@@ -585,167 +589,167 @@
                 <!-- Avatars & Animation -->
                 <section id="avatars" class="section-card">
                     <header class="flex items-center justify-between gap-4">
-                        <h2 class="text-2xl font-bold">Avatars &amp; Animation</h2>
-                        <span class="badge">Core</span>
+                        <h2 class="text-2xl font-bold">アバターとアニメーション</h2>
+                        <span class="badge">コア</span>
                     </header>
 
                     <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                         <li class="card" data-status="available" data-tags="avatars,customization,sdk,upload">
                             <div class="icn">🧩</div>
-                            <h3 class="mt-3 font-semibold">Custom Avatars <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">カスタムアバター <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Bring your own avatars with a streamlined <strong>build</strong>, upload hooks, and a flexible avatar SDK.
+                                効率的な<strong>ビルド</strong>、アップロードフック、柔軟なアバターSDKで、自分のアバターを持ち込めます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="ik,animation,burst,full body">
                             <div class="icn">🦵</div>
-                            <h3 class="mt-3 font-semibold">Full-Body IK (Burst) <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">フルボディIK(Burst) <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                The Eerie Movement solver drives spine, arms and legs with Burst, including chest and hip tracker support, elbow and knee trackers, shoulder shrug and soft elbow/knee limits.
+                                Eerie MovementソルバーがBurstで脊椎、腕、脚を駆動します。胸と腰のトラッカー、肘と膝のトラッカー、肩のすくめ、肘と膝のソフトリミットに対応します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="lip sync,visemes,openlipsync,onnx,neural,mpeg-4">
                             <div class="icn">🗣️</div>
-                            <h3 class="mt-3 font-semibold">Neural Lip Sync <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">ニューラルリップシンク <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                OpenLipSync runs an <strong>ONNX neural network</strong> to drive 15 MPEG-4 visemes straight from voice, with pooled inference that scales to large lobbies.
+                                OpenLipSyncが<strong>ONNXニューラルネットワーク</strong>で音声から直接15種類のMPEG-4口形素を駆動します。推論はプール化されており、大人数のロビーにも対応します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="blink,facial,simulation,eyes,expressions">
                             <div class="icn">😉</div>
-                            <h3 class="mt-3 font-semibold">Auto Blink &amp; Facial Sim <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">自動まばたきと表情シミュレーション <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Automatic blinking and facial simulation for lifelike faces, with overrides when real face-tracking is present.
+                                自動のまばたきと表情シミュレーションで生き生きとした顔を表現します。実際のフェイストラッキングがある場合はそちらが優先されます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="eyes,gaze,saccades,social,driver,eye tracking">
                             <div class="icn">👀</div>
-                            <h3 class="mt-3 font-semibold">Eye Driver &amp; Social Gaze <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">アイドライバーとソーシャル視線 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Procedural eye motion with saccades, smooth pursuit, and physiology-based social gaze toward others — with overrides for real eye-tracking input.
+                                サッカード、滑動性追従、生理学に基づく他者への視線を含むプロシージャルな目の動き。実際のアイトラッキング入力がある場合はそちらが優先されます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="hands,fingers,animation,driver">
                             <div class="icn">🤲</div>
-                            <h3 class="mt-3 font-semibold">Hand/Finger Driver <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">手/指ドライバー <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Per-finger poses and gestures for natural presence.
+                                指ごとのポーズとジェスチャーで自然な存在感を表現します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="secondary motion,physics,jiggle,jobs,burst">
                             <div class="icn">🪗</div>
-                            <h3 class="mt-3 font-semibold">Jiggle Physics (Interactive) <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">揺れ物理(インタラクティブ) <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Jobs-based squash-and-stretch jiggle physics with interaction support.
+                                Jobsベースの伸縮する揺れ物理。インタラクションにも対応します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="animation,driver,avatars,blends,state">
                             <div class="icn">🎛️</div>
-                            <h3 class="mt-3 font-semibold">Animation Driver <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">アニメーションドライバー <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Centralized animation driver for consistent blends and state.
+                                ブレンドと状態を一貫させる集中管理型のアニメーションドライバー。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="foot,ik,locomotion,placement,terrain">
                             <div class="icn">🦶</div>
-                            <h3 class="mt-3 font-semibold">Foot Placement IK <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">足の接地IK <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Procedural foot planting on uneven ground for natural stance and stride.
+                                凹凸のある地面でもプロシージャルに足を接地させ、自然な立ち姿と歩幅を実現します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="height,scale,calibration,proportions">
                             <div class="icn">📐</div>
-                            <h3 class="mt-3 font-semibold">Height &amp; Scale Calibration <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">身長とスケールのキャリブレーション <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Automatic avatar height and scale calibration from your eye height or arm span, so your avatar matches your real-world proportions.
+                                目の高さや腕の長さからアバターの身長とスケールを自動でキャリブレーションし、現実の体格に合わせます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="full body tracking,fbt,trackers,calibration,constellation,steamvr">
                             <div class="icn">🎯</div>
-                            <h3 class="mt-3 font-semibold">Full-Body Tracker Calibration <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">フルボディトラッカーのキャリブレーション <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Guided multi-stage calibration for SteamVR trackers and constellation setups, including tracker pairing. Your calibration is remembered between sessions.
+                                SteamVRトラッカーやコンステレーション方式向けの段階的なガイド付きキャリブレーション。トラッカーのペアリングにも対応します。キャリブレーションはセッションをまたいで記憶されます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="blendshapes,morphs,sync,expressions,network">
                             <div class="icn">😶</div>
-                            <h3 class="mt-3 font-semibold">Blendshape Sync <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">ブレンドシェイプ同期 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Networked blendshapes so custom expressions and morphs replicate to everyone, with packed encoding for bandwidth.
+                                ブレンドシェイプをネットワーク同期し、カスタムの表情やモーフを全員に反映します。帯域を抑えるパック形式のエンコードを使用します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="motion recording,mocap,playback,capture,tooling">
                             <div class="icn">🎥</div>
-                            <h3 class="mt-3 font-semibold">Motion Recording <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">モーション記録 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Record the local avatar&#39;s pose, root motion and extra bones to disk every frame, then convert recordings into humanoid AnimationClips.
+                                ローカルアバターのポーズ、ルートモーション、追加ボーンを毎フレームディスクに記録し、録画をヒューマノイドのAnimationClipに変換できます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="face tracking,eye tracking,comms,arkit,unified expressions,osc,hvr">
                             <div class="icn">😀</div>
-                            <h3 class="mt-3 font-semibold">Face &amp; Eye Tracking Comms <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">フェイス/アイトラッキング通信 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                HVR Comms relays eye and face-tracking data (ARKit / Unified Expressions) to remote players over the avatar protocol.
+                                HVR Commsがアイトラッキングとフェイストラッキングのデータ(ARKit / Unified Expressions)をアバタープロトコル経由でリモートプレイヤーに中継します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="webcam,mediapipe,tracking,face,body,hands,gaze,blendshapes">
                             <div class="icn">📷</div>
-                            <h3 class="mt-3 font-semibold">Webcam Face &amp; Body Tracking <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">Webカメラによる顔と体のトラッキング <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                MediaPipe-driven webcam tracking feeds head, body, hand and finger pose, gaze, and ARKit-style blendshapes as synthetic trackers (requires the MediaPipe plugin).
+                                MediaPipeを使ったWebカメラトラッキングで、頭、体、手と指のポーズ、視線、ARKit形式のブレンドシェイプを仮想トラッカーとして入力します(MediaPipeプラグインが必要)。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="avatars,ui,pedestals,selector,showcase">
                             <div class="icn">🗿</div>
-                            <h3 class="mt-3 font-semibold">Avatar Pedestals <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">アバターペデスタル <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Interactive pedestals for showcasing and selecting avatars, with spawn/preview support.
+                                アバターを展示・選択できるインタラクティブなペデスタル。スポーンとプレビューに対応します。
                             </p>
                         </li>
                         <li class="card" data-status="wip" data-tags="vrm,gltf,glb,avatars,import,license,url">
                             <div class="icn">📦</div>
-                            <h3 class="mt-3 font-semibold">VRM &amp; glTF Avatars <em class="status wip">In Progress</em></h3>
+                            <h3 class="mt-3 font-semibold">VRMとglTFのアバター <em class="status wip">開発中</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Wear VRM and glTF avatars straight from a file drop or a direct URL, and the server passes the file on to other players. Restricted VRM licenses are shown before you wear one.
+                                VRMやglTFのアバターをファイルのドロップや直接のURLからそのまま着用でき、サーバーがファイルを他のプレイヤーに渡します。制限付きのVRMライセンスは着用前に表示されます。
                             </p>
                         </li>
 
                         <li class="card" data-status="wip" data-tags="fingers,grasp,pose override,hands,props,api">
                             <div class="icn">✊</div>
-                            <h3 class="mt-3 font-semibold">Finger Overrides &amp; Grasping <em class="status wip">In Progress</em></h3>
+                            <h3 class="mt-3 font-semibold">指のオーバーライドと把持 <em class="status wip">開発中</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Scripts can override finger poses one finger or one joint at a time, and a grasp solver wraps fingers around held props and surfaces.
+                                スクリプトから指のポーズを指ごと、関節ごとにオーバーライドでき、把持ソルバーが持っているプロップや表面に指を沿わせます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="constraints,aim,look-at,parent,damped,chains,burst">
                             <div class="icn">🔗</div>
-                            <h3 class="mt-3 font-semibold">Constraint Solver <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">コンストレイントソルバー <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                A Burst solver for the SDK&#39;s position, rotation, scale, parent, aim, look-at and damped constraints, plus constraint chains.
+                                SDKの位置、回転、スケール、親、エイム、ルックアット、減衰の各コンストレイントと、コンストレイントチェーンを処理するBurstソルバー。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="authored motion,procedural,oscillation,spin,animation,burst">
                             <div class="icn">🌀</div>
-                            <h3 class="mt-3 font-semibold">Authored Motion <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">オーサリングされたモーション <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Creator-authored procedural movement (oscillations, spins, chains) on avatars and props, animated by a Burst job system.
+                                クリエイターが作成したプロシージャルな動き(振動、回転、チェーン)をアバターやプロップに適用し、Burstのジョブシステムでアニメーションします。
                             </p>
                         </li>
 
@@ -755,95 +759,95 @@
                 <!-- Interaction & Movement -->
                 <section id="interaction" class="section-card">
                     <header class="flex items-center justify-between gap-4">
-                        <h2 class="text-2xl font-bold">Interaction &amp; Movement</h2>
-                        <span class="badge">Gameplay</span>
+                        <h2 class="text-2xl font-bold">インタラクションと移動</h2>
+                        <span class="badge">ゲームプレイ</span>
                     </header>
 
                     <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                         <li class="card" data-status="wip" data-tags="locomotion,walk,fly,no-clip,movement,crouch">
                             <div class="icn">🚶</div>
-                            <h3 class="mt-3 font-semibold">Locomotion Modes <em class="status wip">In Progress</em></h3>
+                            <h3 class="mt-3 font-semibold">移動モード <em class="status wip">開発中</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Walk, fly, and no-clip movement with smooth transitions, plus crouch/stance blending.
+                                歩行、飛行、ノークリップ移動を滑らかに切り替え、しゃがみや姿勢のブレンドにも対応します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="controller,character,movement,responsive">
                             <div class="icn">🏃</div>
-                            <h3 class="mt-3 font-semibold">Fast Character Controller <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">高速キャラクターコントローラー <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Responsive movement tuned for social VR and dense sessions.
+                                ソーシャルVRや混雑したセッション向けに調整された、反応の良い移動。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="pickup,grab,physics,joints,constraints,interactables">
                             <div class="icn">✋</div>
-                            <h3 class="mt-3 font-semibold">Physics Pickups &amp; Grabbing <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">物理ピックアップとつかみ <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Grab, throw, and manipulate props with physics joints, parent constraints, and highlight feedback. On desktop, Shift + mouse wheel scales a held prop.
+                                物理ジョイント、親コンストレイント、ハイライト表示でプロップをつかむ、投げる、操作することができます。デスクトップではShift + マウスホイールで持っているプロップを拡大縮小できます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="seat,sitting,networked,pose">
                             <div class="icn">🪑</div>
-                            <h3 class="mt-3 font-semibold">Seating &amp; Sitting <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">座席と着席 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Sit on interactive seats with networked, synchronized pose.
+                                インタラクティブな座席に座ると、ポーズがネットワーク同期されます。
                             </p>
                         </li>
 
                         <li class="card" data-status="addon" data-tags="snap,knob,lever,switch,detent,interactables,controls">
                             <div class="icn">🎚️</div>
-                            <h3 class="mt-3 font-semibold">Snap Controls <em class="status addon">Add-on</em></h3>
+                            <h3 class="mt-3 font-semibold">スナップコントロール <em class="status addon">アドオン</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Rotary knobs, levers, and switches that snap to detents and fire per-position events — grab, laser, or desktop input.
+                                回転ノブ、レバー、スイッチが節度位置にスナップし、位置ごとにイベントを発火します。つかみ、レーザー、デスクトップ入力に対応します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="vehicles,physics,driving,seats,wheels,thrusters,networked">
                             <div class="icn">🚗</div>
-                            <h3 class="mt-3 font-semibold">Vehicles <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">乗り物 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                A general-purpose, physics-based vehicle system with seats, wheels/thrusters, engine audio, and networked replication.
+                                座席、車輪/スラスター、エンジン音、ネットワークレプリケーションを備えた汎用の物理ベース乗り物システム。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="camera,photo,depth of field,360,stereo,pip,streaming">
                             <div class="icn">📸</div>
-                            <h3 class="mt-3 font-semibold">Hand-Held Camera <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">ハンドヘルドカメラ <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                A grabbable in-world camera with PNG/EXR/360° capture, depth-of-field, per-camera post-processing and render passes, plus live video output to Spout (Windows), Syphon (macOS) and v4l2loopback (Linux).
+                                つかんで使えるワールド内カメラ。PNG/EXR/360°撮影、被写界深度、カメラごとのポストプロセスとレンダーパスに対応し、Spout(Windows)、Syphon(macOS)、v4l2loopback(Linux)へのライブ映像出力もできます。
                             </p>
                         </li>
 
                         <li class="card" data-status="addon" data-tags="prop,game,pool,billiards">
                             <div class="icn">🎱</div>
-                            <h3 class="mt-3 font-semibold">Pool Table (Ported) <em class="status addon">Add-on</em></h3>
+                            <h3 class="mt-3 font-semibold">ビリヤード台(移植) <em class="status addon">アドオン</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                A full multiplayer billiards table — great for social hubs and demos.
+                                マルチプレイヤー対応の本格的なビリヤード台。ソーシャルハブやデモに最適です。
                             </p>
                         </li>
                         <li class="card" data-status="available" data-tags="images,gif,drag and drop,pickup,png,jpeg">
                             <div class="icn">🖼️</div>
-                            <h3 class="mt-3 font-semibold">Image Pickups <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">画像ピックアップ <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Drop a PNG, JPEG or GIF onto the window to spawn a networked image you can grab. Animated GIFs play in sync for everyone, and image bytes are never stored on the server.
+                                PNG、JPEG、GIFをウィンドウにドロップすると、つかめるネットワーク同期された画像が出現します。アニメーションGIFは全員で同期して再生され、画像データがサーバーに保存されることはありません。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="trackers,props,bind,steamvr,openxr,pickup">
                             <div class="icn">📍</div>
-                            <h3 class="mt-3 font-semibold">Tracker-Bound Props <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">トラッカー連動プロップ <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Bind a SteamVR or OpenXR tracker to a spawned prop and its pose drives the prop every frame, streamed to remote players.
+                                SteamVRまたはOpenXRのトラッカーをスポーンしたプロップに割り当てると、そのポーズが毎フレームプロップを動かし、リモートプレイヤーにもストリーミングされます。
                             </p>
                         </li>
 
                         <li class="card" data-status="wip" data-tags="accessibility,one handed,controller,input">
                             <div class="icn">🖐️</div>
-                            <h3 class="mt-3 font-semibold">One-Handed Mode <em class="status wip">In Progress</em></h3>
+                            <h3 class="mt-3 font-semibold">片手モード <em class="status wip">開発中</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Play with a single controller. One-handed mode picks the hand automatically or can be set to left or right.
+                                コントローラー1本で遊べます。片手モードは使う手を自動で選ぶほか、左右を指定することもできます。
                             </p>
                         </li>
 
@@ -853,127 +857,127 @@
                 <!-- Social & UI -->
                 <section id="social" class="section-card">
                     <header class="flex items-center justify-between gap-4">
-                        <h2 class="text-2xl font-bold">Social &amp; UI</h2>
-                        <span class="badge">Social</span>
+                        <h2 class="text-2xl font-bold">ソーシャルとUI</h2>
+                        <span class="badge">ソーシャル</span>
                     </header>
 
                     <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                         <li class="card" data-status="available" data-tags="nameplates,chat bubble,typing,speaking,ui">
                             <div class="icn">🏷️</div>
-                            <h3 class="mt-3 font-semibold">Nameplates <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">ネームプレート <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                3D nameplates with speaking indicator, chat bubbles, and typing status above each avatar — baked and amortized for big lobbies.
+                                各アバターの上に、発話インジケーター、チャット吹き出し、入力中ステータスを表示する3Dネームプレート。大人数のロビー向けにベイクと負荷分散を行っています。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="text chat,messages,typing,history,communication">
                             <div class="icn">💬</div>
-                            <h3 class="mt-3 font-semibold">Text Chat <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">テキストチャット <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Networked text chat with typing indicators and history.
+                                入力中インジケーターと履歴を備えたネットワーク対応のテキストチャット。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="keyboard,virtual,text input,vr,layouts,mobile">
                             <div class="icn">⌨️</div>
-                            <h3 class="mt-3 font-semibold">Virtual Keyboard <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">バーチャルキーボード <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                An in-world keyboard for VR text entry with customizable layouts; desktop and mobile hardware keyboards are supported too.
+                                VRで文字入力するためのワールド内キーボード。レイアウトはカスタマイズ可能で、デスクトップやモバイルの物理キーボードにも対応します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="player list,users,roster,mute,interact">
                             <div class="icn">👥</div>
-                            <h3 class="mt-3 font-semibold">Player List <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">プレイヤーリスト <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                See everyone in the instance and act on them — mute, set volume, or block.
+                                インスタンス内の全員を確認し、ミュート、音量設定、ブロックなどの操作ができます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="mute,block,moderation,temp-block,safety">
                             <div class="icn">🔕</div>
-                            <h3 class="mt-3 font-semibold">Mute, Block &amp; Moderation <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">ミュート、ブロック、モデレーション <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Per-player mute/volume, a personal block list, and moderator temp-block controls.
+                                プレイヤーごとのミュートと音量、個人のブロックリスト、モデレーターによる一時ブロック操作。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="notifications,toast,alerts,join,leave">
                             <div class="icn">🔔</div>
-                            <h3 class="mt-3 font-semibold">Notifications <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">通知 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                An in-app notification center for joins, leaves, downloads, and system events.
+                                参加、退出、ダウンロード、システムイベントを知らせるアプリ内通知センター。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="settings,ux,players,live-apply">
                             <div class="icn">⚙️</div>
-                            <h3 class="mt-3 font-semibold">Easy Settings System <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">かんたん設定システム <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Player-friendly settings with sensible defaults that apply live as you change them.
+                                適切なデフォルト値を備え、変更するとすぐに反映される、プレイヤーにやさしい設定。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="localization,language,cjk,font fallback,i18n,accessibility">
                             <div class="icn">🌍</div>
-                            <h3 class="mt-3 font-semibold">Localization &amp; Font Fallback <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">ローカライズとフォントフォールバック <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Built-in UI localization with automatic CJK font fallback for Japanese, Chinese, and Korean text.
+                                UIのローカライズを標準搭載。日本語、中国語、韓国語のテキストにはCJKフォントへ自動でフォールバックします。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="url,deep link,prompt,safety,web">
                             <div class="icn">🔗</div>
-                            <h3 class="mt-3 font-semibold">Deep Link / URL Prompts <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">ディープリンク/URLの確認 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Safe in-world prompts before opening external URLs and deep links.
+                                外部URLやディープリンクを開く前に、ワールド内で安全に確認できます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="ui,programmatic,code,api,panels">
                             <div class="icn">🔧</div>
-                            <h3 class="mt-3 font-semibold">Programmatic UI <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">プログラムによるUI <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Build and drive in-world UI from code for fully custom interfaces.
+                                コードからワールド内UIを構築・制御し、完全にカスタムなインターフェースを作れます。
                             </p>
                         </li>
 
                         <li class="card" data-status="wip" data-tags="ui,panel,spawner,system">
                             <div class="icn">🪟</div>
-                            <h3 class="mt-3 font-semibold">Panel UI System <em class="status wip">In Progress</em></h3>
+                            <h3 class="mt-3 font-semibold">パネルUIシステム <em class="status wip">開発中</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Spawn panels and manage in-world UI workflows.
+                                パネルをスポーンし、ワールド内UIのワークフローを管理します。
                             </p>
                         </li>
                         <li class="card" data-status="available" data-tags="sharing,content share,portals,links,folders,settings,orbs">
                             <div class="icn">🔮</div>
-                            <h3 class="mt-3 font-semibold">Content Sharing <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">コンテンツ共有 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Hand avatars, props, links, text, library folders, settings and world portals to the people around you as shareable orbs.
+                                アバター、プロップ、リンク、テキスト、ライブラリフォルダー、設定、ワールドポータルを、共有できるオーブとして周りの人に渡せます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="favourites,favorites,settings,quick access">
                             <div class="icn">⭐</div>
-                            <h3 class="mt-3 font-semibold">Favourites <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">お気に入り <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Pin the settings you change most so they are one tap away.
+                                よく変更する設定をピン留めして、ワンタップで操作できます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="servers,directory,connect,host,panel,optional">
                             <div class="icn">🗂️</div>
-                            <h3 class="mt-3 font-semibold">Servers Panel <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">サーバーパネル <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                A server directory with connect and host controls. It is an optional package, so an app can ship without it.
+                                接続とホストの操作を備えたサーバー一覧。オプションのパッケージなので、アプリから外して配布することもできます。
                             </p>
                         </li>
 
                         <li class="card" data-status="wip" data-tags="freehand,radial,hand menu,props,api">
                             <div class="icn">🌸</div>
-                            <h3 class="mt-3 font-semibold">Freehand Menu <em class="status wip">In Progress</em></h3>
+                            <h3 class="mt-3 font-semibold">フリーハンドメニュー <em class="status wip">開発中</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                A radial hand menu, with a direct-call API that props can use to add their own entries.
+                                手元に出る円形メニュー。プロップが独自の項目を追加できる直接呼び出しAPIを備えています。
                             </p>
                         </li>
 
@@ -983,83 +987,83 @@
                 <!-- Worlds & Creator Tools -->
                 <section id="worlds" class="section-card">
                     <header class="flex items-center justify-between gap-4">
-                        <h2 class="text-2xl font-bold">Worlds &amp; Creator Tools</h2>
-                        <span class="badge">Creator</span>
+                        <h2 class="text-2xl font-bold">ワールドとクリエイターツール</h2>
+                        <span class="badge">クリエイター</span>
                     </header>
                     <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                         <li class="card" data-status="available" data-tags="sdk,worlds,props,avatars,developers">
                             <div class="icn">🧰</div>
-                            <h3 class="mt-3 font-semibold">SDK for Avatars, Worlds &amp; Props <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Extend BasisVR with samples, components, and hooks.</p>
+                            <h3 class="mt-3 font-semibold">アバター、ワールド、プロップ向けSDK <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">サンプル、コンポーネント、フックでBasisVRを拡張できます。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="mirrors,debug,avatars">
                             <div class="icn">🪞</div>
-                            <h3 class="mt-3 font-semibold">Mirrors <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Configurable mirrors for setup, debugging, and social spaces.</p>
+                            <h3 class="mt-3 font-semibold">ミラー <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">セットアップ、デバッグ、ソーシャルスペースに使える設定可能なミラー。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="gizmos,scene,tools,debug">
                             <div class="icn">🧭</div>
-                            <h3 class="mt-3 font-semibold">World-Space Gizmos <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Direct transform gizmos and debug primitives in world space for fast iteration.</p>
+                            <h3 class="mt-3 font-semibold">ワールド空間ギズモ <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ワールド空間で直接操作できるトランスフォームギズモとデバッグ用プリミティブで、素早く試行錯誤できます。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="bundles,build,content,loading">
                             <div class="icn">📦</div>
-                            <h3 class="mt-3 font-semibold">Bundle Management <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Organize, package, and load/unload content bundles.</p>
+                            <h3 class="mt-3 font-semibold">バンドル管理 <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">コンテンツバンドルの整理、パッケージ化、読み込みと解放。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="video,media player,rtsp,rtmp,hardware decode,streaming">
                             <div class="icn">🎬</div>
-                            <h3 class="mt-3 font-semibold">Media Player <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">メディアプレイヤー <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Live and on-demand video and audio. A Rust engine decodes on the platform&#39;s hardware decoders straight into a GPU texture, with per-speaker audio, captions and subtitles, playlists, and late-join sync. Windows, Android and Linux today. An optional yt-dlp bolt-on resolves page URLs to streams.
+                                ライブとオンデマンドの映像と音声。Rust製エンジンがプラットフォームのハードウェアデコーダーでGPUテクスチャに直接デコードし、スピーカーごとの音声、字幕、プレイリスト、途中参加時の同期に対応します。現在はWindows、Android、Linuxに対応。オプションのyt-dlpアドオンでWebページのURLをストリームに変換できます。
                             </p>
                         </li>
                         <li class="card" data-status="available" data-tags="cilbox,sandbox,scripting,security,cil,untrusted">
                             <div class="icn">🧪</div>
-                            <h3 class="mt-3 font-semibold">Sandboxed Scripting (CILBox) <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">サンドボックス化されたスクリプト(CILBox) <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                A CIL (C#) interpreter sandbox runs untrusted world/avatar/prop scripts behind a whitelisted API, so community content can ship logic safely. Shims cover input, haptics, audio, networking, saves, menus, compute shaders, renderer raycasts and more, and a built-in profiler shows what each script costs.
+                                CIL(C#)インタープリターのサンドボックスが、信頼できないワールド/アバター/プロップのスクリプトをホワイトリスト化されたAPIの内側で実行するため、コミュニティのコンテンツにも安全にロジックを組み込めます。入力、触覚フィードバック、オーディオ、ネットワーク、セーブ、メニュー、コンピュートシェーダー、レンダラーのレイキャストなどをシムでカバーし、内蔵プロファイラーで各スクリプトの負荷を確認できます。
                             </p>
                         </li>
                         <li class="card" data-status="available" data-tags="console,debug,tools,diagnostics">
                             <div class="icn">🖥️</div>
-                            <h3 class="mt-3 font-semibold">Custom Console Display <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">In-app diagnostics &amp; developer tooling.</p>
+                            <h3 class="mt-3 font-semibold">カスタムコンソール表示 <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">アプリ内の診断と開発者ツール。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="audiolink,audio-reactive,worlds,shaders">
                             <div class="icn">🎆</div>
-                            <h3 class="mt-3 font-semibold">Audio-Reactive Worlds <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">AudioLink integration lets world and avatar shaders react to music and voice.</p>
+                            <h3 class="mt-3 font-semibold">音に反応するワールド <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">AudioLink連携により、ワールドやアバターのシェーダーを音楽や声に反応させられます。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="screen share,desktop,window,h.264,streaming,audio">
                             <div class="icn">🖥️</div>
-                            <h3 class="mt-3 font-semibold">Screen Share <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">画面共有 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Share a display or window, with its sound, onto a screen in the world. Frames are hardware H.264 encoded and only sent to players looking at the screen.
+                                ディスプレイやウィンドウを音声ごとワールド内のスクリーンに共有できます。フレームはハードウェアでH.264エンコードされ、スクリーンを見ているプレイヤーにだけ送信されます。
                             </p>
                         </li>
 
                         <li class="card" data-status="wip" data-tags="capture,blender,recording,machinima,export,animation">
                             <div class="icn">🎬</div>
-                            <h3 class="mt-3 font-semibold">Scene Capture to Blender <em class="status wip">In Progress</em></h3>
+                            <h3 class="mt-3 font-semibold">Blenderへのシーンキャプチャ <em class="status wip">開発中</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Record a scene (every avatar&#39;s bones, blend shapes, eyes and jiggle, the world and props with their materials, lights, cameras and mic audio) and rebuild it in Blender 4.2+ with the bundled importer.
+                                シーン(全アバターのボーン、ブレンドシェイプ、目、揺れ物、マテリアル付きのワールドとプロップ、ライト、カメラ、マイク音声)を記録し、同梱のインポーターでBlender 4.2以降に再構築できます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="inspector,hierarchy,debug,tools,read only">
                             <div class="icn">🔍</div>
-                            <h3 class="mt-3 font-semibold">Basis Inspector <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">Basis Inspector <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                A built-in prop that shows the running scene like the Unity hierarchy and inspector. Browse every loaded scene and read component values live. It is read only.
+                                実行中のシーンをUnityのヒエラルキーやインスペクターのように表示する内蔵プロップ。読み込まれたすべてのシーンを閲覧し、コンポーネントの値をリアルタイムで確認できます。読み取り専用です。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="creator guide,editor,docs,onboarding,sdk">
                             <div class="icn">📘</div>
-                            <h3 class="mt-3 font-semibold">Creator Guide <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">クリエイターガイド <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                An in-editor guide that walks creators through setting up and building avatars, worlds and props.
+                                アバター、ワールド、プロップのセットアップとビルドをクリエイターに案内するエディター内ガイド。
                             </p>
                         </li>
 
@@ -1069,95 +1073,95 @@
                 <!-- Devices -->
                 <section id="devices" class="section-card">
                     <header class="flex items-center justify-between gap-4">
-                        <h2 class="text-2xl font-bold">Devices</h2>
-                        <span class="badge">Runtime</span>
+                        <h2 class="text-2xl font-bold">デバイス</h2>
+                        <span class="badge">ランタイム</span>
                     </header>
 
                     <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                         <li class="card" data-status="available" data-tags="runtime,vr,desktop,hot swap,mode switch,on-the-fly">
                             <div class="icn">🔥</div>
-                            <h3 class="mt-3 font-semibold">Runtime Hot-Switching <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">ランタイムのホットスイッチ <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Instantly hot-switch between Desktop and VR without restarting.
+                                再起動せずにデスクトップとVRを瞬時に切り替えられます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="steamvr,openvr,pcvr,integration">
                             <div class="icn">🕹️</div>
-                            <h3 class="mt-3 font-semibold">SteamVR / OpenVR <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">SteamVR / OpenVR <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                PCVR devices and runtimes supported.
+                                PCVRのデバイスとランタイムに対応。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="openxr,standard,integration">
                             <div class="icn">🧩</div>
-                            <h3 class="mt-3 font-semibold">OpenXR <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">OpenXR <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                The modern XR standard for broad device compatibility.
+                                幅広いデバイスに対応する最新のXR標準。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="android,standalone,builds,quest">
                             <div class="icn">🤖</div>
-                            <h3 class="mt-3 font-semibold">Android / Standalone <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">Android / スタンドアロン <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                A standalone build pipeline for mobile/standalone headsets such as Quest.
+                                Questなどのモバイル/スタンドアロンヘッドセット向けのビルドパイプライン。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="windows,linux,desktop,cross-platform">
                             <div class="icn">🐧</div>
-                            <h3 class="mt-3 font-semibold">Windows &amp; Linux Desktop <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">Windows・Linuxデスクトップ <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Desktop clients build for both Windows and Linux.
+                                デスクトップクライアントはWindowsとLinuxの両方向けにビルドできます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="devices,management,enumeration,status,drivers,controls">
                             <div class="icn">🧰</div>
-                            <h3 class="mt-3 font-semibold">Device Management System <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">デバイス管理システム <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                OS-style device management: enumerate hardware, enable/disable, and apply per-device control mappings.
+                                OSのようなデバイス管理。ハードウェアの列挙、有効化/無効化、デバイスごとの操作マッピングの適用ができます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="trackers,steamvr,full body,pucks,visual,models">
                             <div class="icn">🎯</div>
-                            <h3 class="mt-3 font-semibold">Full-Body Trackers <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">フルボディトラッカー <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                SteamVR tracker support with visual tracker models and a fallback display when pucks aren't present.
+                                トラッカーモデルの表示に対応したSteamVRトラッカーサポート。トラッカーがない場合は代替表示を行います。
                             </p>
                         </li>
 
                         <li class="card" data-status="addon" data-tags="facetracking,eye tracking,addons,hardware">
                             <div class="icn">👁️</div>
-                            <h3 class="mt-3 font-semibold">Face &amp; Eye Tracking (3rd-Party) <em class="status addon">Add-on</em></h3>
+                            <h3 class="mt-3 font-semibold">フェイス/アイトラッキング(サードパーティ) <em class="status addon">アドオン</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Hardware face/eye-tracking integrations supported by the avatar driver stack.
+                                アバタードライバースタックが対応するハードウェアのフェイス/アイトラッキング連携。
                             </p>
                         </li>
                         <li class="card" data-status="available" data-tags="meta,quest,body tracking,full body,openxr,no trackers">
                             <div class="icn">🧍</div>
-                            <h3 class="mt-3 font-semibold">Meta Body Tracking <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">Metaボディトラッキング <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Quest headsets drive full body from Meta&#39;s OpenXR body tracking, with no physical trackers. Works on standalone and over Link.
+                                QuestヘッドセットでMetaのOpenXRボディトラッキングを使い、物理トラッカーなしでフルボディを動かせます。スタンドアロンでもLink経由でも動作します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="slimevr,solarxr,trackers,measurements,calibration">
                             <div class="icn">🦴</div>
-                            <h3 class="mt-3 font-semibold">SlimeVR Integration <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">SlimeVR連携 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Reads your body measurements from a running SlimeVR server, so eye height, arm span and proportions are applied with no manual height calibration. Tracker status and battery levels come along too.
+                                実行中のSlimeVRサーバーから体の寸法を読み取り、目の高さ、腕の長さ、体格を手動の身長キャリブレーションなしで適用します。トラッカーの状態やバッテリー残量も取得できます。
                             </p>
                         </li>
 
                         <li class="card" data-status="wip" data-tags="web,webxr,webgpu,browser,player">
                             <div class="icn">🌍</div>
-                            <h3 class="mt-3 font-semibold">Web Player &amp; WebXR <em class="status wip">In Progress</em></h3>
+                            <h3 class="mt-3 font-semibold">WebプレイヤーとWebXR <em class="status wip">開発中</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                A browser build of Basis, with immersive VR through WebXR and WebGPU.
+                                ブラウザー版のBasis。WebXRとWebGPUで没入型VRに対応します。
                             </p>
                         </li>
 
@@ -1167,91 +1171,91 @@
                 <!-- Rendering & Compatibility -->
                 <section id="rendering" class="section-card">
                     <header class="flex items-center justify-between gap-4">
-                        <h2 class="text-2xl font-bold">Rendering &amp; Compatibility</h2>
-                        <span class="badge">Graphics</span>
+                        <h2 class="text-2xl font-bold">レンダリングと互換性</h2>
+                        <span class="badge">グラフィックス</span>
                     </header>
                     <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                         <li class="card" data-status="available" data-tags="urp,rendering,graphics,pipeline">
                             <div class="icn">🎨</div>
-                            <h3 class="mt-3 font-semibold">Built-in URP <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Ships with Unity’s Universal Render Pipeline tuned for VR.</p>
+                            <h3 class="mt-3 font-semibold">URPを標準搭載 <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">VR向けに調整したUnityのUniversal Render Pipelineを同梱しています。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="render pipeline,swap,customization,hdrp,built-in rp">
                             <div class="icn">🔀</div>
-                            <h3 class="mt-3 font-semibold">Swappable Render Pipeline <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">交換可能なレンダーパイプライン <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Some work involved, but it should all come together once APIs are converted over to HDRP or the Built-in RP.
+                                多少の作業は必要ですが、APIをHDRPやビルトインRPに移行すれば一通り動作するはずです。
                             </p>
                         </li>
                         <li class="card" data-status="available" data-tags="fog,volumetric,urp,lighting,shadows,cookies">
                             <div class="icn">🌫️</div>
-                            <h3 class="mt-3 font-semibold">Volumetric Fog <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">URP volumetric fog with per-light scattering, shadows, and cookies; render-graph ready on Unity 6.</p>
+                            <h3 class="mt-3 font-semibold">ボリューメトリックフォグ <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ライトごとの散乱、シャドウ、クッキーに対応したURPのボリューメトリックフォグ。Unity 6のRender Graphに対応済みです。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="shaders,prewarm,fallback,hitches,materials">
                             <div class="icn">🎛️</div>
-                            <h3 class="mt-3 font-semibold">Shader Prewarm &amp; Fallback <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Optional shader prewarming reduces in-world hitches; fallback correction keeps materials valid across render-API swaps.</p>
+                            <h3 class="mt-3 font-semibold">シェーダーのプリウォームとフォールバック <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">オプションのシェーダープリウォームでワールド内のカクつきを減らし、フォールバック補正によりレンダーAPIを切り替えてもマテリアルが正しく保たれます。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="unity,versions,compatibility,bleeding edge,lts">
                             <div class="icn">🧪</div>
-                            <h3 class="mt-3 font-semibold">Bleeding-Edge Ready <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Designed to track the latest Unity releases while <strong>mostly supporting older versions</strong> (focused on Unity 6.4).</p>
+                            <h3 class="mt-3 font-semibold">最先端に対応 <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">最新のUnityリリースに追従しつつ、<strong>旧バージョンもおおむねサポート</strong>するよう設計されています(Unity 6.4が中心)。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="performance,efficiency,burst,jobs,optimization">
                             <div class="icn">🧠</div>
-                            <h3 class="mt-3 font-semibold">Efficiency-First Systems <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">We prioritize extremely efficient systems everywhere — profiling-driven, Burst-enabled, and concurrency-aware.</p>
+                            <h3 class="mt-3 font-semibold">効率重視のシステム <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">あらゆる場所で極めて効率的なシステムを優先しています。プロファイリングに基づき、Burstを活用し、並行処理を意識した設計です。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="urp,vr,renderer,performance,bug fixes,custom pipeline">
                             <div class="icn">🥽</div>
-                            <h3 class="mt-3 font-semibold">VR-Optimized URP Renderer <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">VRに最適化したURPレンダラー <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                We've optimized the renderer for VR.
+                                レンダラーをVR向けに最適化しています。
                             </p>
                         </li>
                         <li class="card" data-status="available" data-tags="validation,upgrade guides,compatibility docs">
                             <div class="icn">📚</div>
-                            <h3 class="mt-3 font-semibold">Version Compatibility Guides <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300"><a href="https://github.com/BasisVR/Basis/blob/developer/UPGRADING.md" target="_blank" rel="noopener" class="underline hover:text-brand">UPGRADING.md</a> covers moving Basis between Unity versions, the URP fork merge, and the known traps.</p>
+                            <h3 class="mt-3 font-semibold">バージョン互換性ガイド <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300"><a href="https://github.com/BasisVR/Basis/blob/developer/UPGRADING.md" target="_blank" rel="noopener" class="underline hover:text-brand">UPGRADING.md</a>では、BasisのUnityバージョン間の移行、URPフォークのマージ、既知の落とし穴を解説しています。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="global illumination,gi,radiance cascades,ray tracing,path tracing,bounce light">
                             <div class="icn">💡</div>
-                            <h3 class="mt-3 font-semibold">Real-Time Global Illumination <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">リアルタイムグローバルイルミネーション <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Bounce light with no lightmap bake, in screen space, radiance cascades, or ray traced modes, sharing one denoiser. A path-traced mode runs in a separate process outside Unity.
+                                ライトマップのベイクなしで間接光を表現します。スクリーンスペース、ラジアンスカスケード、レイトレーシングの各モードが1つのデノイザーを共有します。パストレーシングモードはUnityの外の別プロセスで動作します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="rtao,ambient occlusion,ray tracing,gtao,specular occlusion">
                             <div class="icn">🌑</div>
-                            <h3 class="mt-3 font-semibold">Ray Traced Ambient Occlusion <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">レイトレーシングアンビエントオクルージョン <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Ray traced AO against a scene acceleration structure, with temporal denoising and one dispatch for both VR eyes.
+                                シーンのアクセラレーション構造に対するレイトレーシングAO。時間方向のデノイズに対応し、VRの両目を1回のディスパッチで処理します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="reflections,ssr,ray traced reflections,specular">
                             <div class="icn">🪞</div>
-                            <h3 class="mt-3 font-semibold">Screen-Space &amp; Ray Traced Reflections <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">スクリーンスペースとレイトレーシングの反射 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Screen-space and ray traced reflections that run through the same denoiser as global illumination.
+                                グローバルイルミネーションと同じデノイザーを通るスクリーンスペース反射とレイトレーシング反射。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="upscaling,dlss,fsr,fsr 2,fsr 3,fsr 4,temporal">
                             <div class="icn">🔼</div>
-                            <h3 class="mt-3 font-semibold">DLSS &amp; FSR Upscaling <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">DLSSとFSRのアップスケーリング <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Temporal upscaling with DLSS and FSR 2, 3 and 4.
+                                DLSSとFSR 2、3、4による時間方向のアップスケーリング。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="vrs,variable rate shading,foveated rendering,dx11,dx12,vulkan">
                             <div class="icn">🎯</div>
-                            <h3 class="mt-3 font-semibold">Foveated Rendering (VRS) <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">フォービエイテッドレンダリング(VRS) <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Variable rate shading lowers shading cost in the edges of your view, on DX11 as well as newer APIs.
+                                可変レートシェーディングで視界の周辺部のシェーディング負荷を下げます。新しいAPIだけでなくDX11でも動作します。
                             </p>
                         </li>
 
@@ -1261,39 +1265,39 @@
                 <!-- Performance & Safety -->
                 <section id="performance" class="section-card">
                     <header class="flex items-center justify-between gap-4">
-                        <h2 class="text-2xl font-bold">Performance &amp; Safety</h2>
-                        <span class="badge">Speed</span>
+                        <h2 class="text-2xl font-bold">パフォーマンスと安全性</h2>
+                        <span class="badge">速度</span>
                     </header>
                     <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                         <li class="card" data-status="available" data-tags="performance,burst,multithreaded,optimizations,jobs">
                             <div class="icn">⚡</div>
-                            <h3 class="mt-3 font-semibold">Engine Optimizations <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Hot paths rewritten with Burst and parallel patterns for high player counts.</p>
+                            <h3 class="mt-3 font-semibold">エンジンの最適化 <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">多人数に対応するため、ホットパスをBurstと並列処理で書き直しています。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="safety,performance limits,polys,bones,materials,content police">
                             <div class="icn">🛡️</div>
-                            <h3 class="mt-3 font-semibold">Avatar Performance Limits <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Client-side hard-block (pre-load) and soft-trim (post-load) caps on polys, bones, materials, lights, particles, colliders, and jiggle rigs.</p>
+                            <h3 class="mt-3 font-semibold">アバターのパフォーマンス制限 <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ポリゴン、ボーン、マテリアル、ライト、パーティクル、コライダー、揺れ物リグに対する、クライアント側のハードブロック(読み込み前)とソフトトリム(読み込み後)の上限。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="lod,distance,reduction,optimization,scaling">
                             <div class="icn">📉</div>
-                            <h3 class="mt-3 font-semibold">Distance-Based Reductions <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Automatic quality and update-rate reductions for distant avatars and objects.</p>
+                            <h3 class="mt-3 font-semibold">距離に応じた負荷軽減 <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">遠くのアバターやオブジェクトの品質と更新頻度を自動で下げます。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="compression,quantization,blendshape packing,bandwidth">
                             <div class="icn">🗜️</div>
-                            <h3 class="mt-3 font-semibold">Avatar State Compression <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Quantized transforms and packed blendshapes shrink per-avatar bandwidth at scale.</p>
+                            <h3 class="mt-3 font-semibold">アバター状態の圧縮 <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">量子化したトランスフォームとパックしたブレンドシェイプで、大規模環境でのアバターごとの帯域を削減します。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="profiler,monitoring,network,diagnostics,in-app">
                             <div class="icn">📈</div>
-                            <h3 class="mt-3 font-semibold">In-App Profiler <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Built-in profiler modules (network, event driver, direct connections) for live performance insight.</p>
+                            <h3 class="mt-3 font-semibold">アプリ内プロファイラー <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">内蔵のプロファイラーモジュール(ネットワーク、イベントドライバー、直接接続)でパフォーマンスをリアルタイムに把握できます。</p>
                         </li>
                         <li class="card" data-status="available" data-tags="tests,ci,automation,performance,regressions">
                             <div class="icn">🧪</div>
-                            <h3 class="mt-3 font-semibold">Weekly Tests <em class="status available">Available</em></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Weekly tests verify new features and validate performance to catch regressions before they hit LTS.</p>
+                            <h3 class="mt-3 font-semibold">毎週のテスト <em class="status available">利用可能</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">毎週のテストで新機能を検証し、パフォーマンスを確認して、LTSに入る前にリグレッションを見つけます。</p>
                         </li>
                     </ul>
                 </section>
@@ -1301,71 +1305,71 @@
                 <!-- Build & Pipeline -->
                 <section id="build" class="section-card">
                     <header class="flex items-center justify-between gap-4">
-                        <h2 class="text-2xl font-bold">Build &amp; Pipeline</h2>
-                        <span class="badge">Creator</span>
+                        <h2 class="text-2xl font-bold">ビルドとパイプライン</h2>
+                        <span class="badge">クリエイター</span>
                     </header>
 
                     <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                         <li class="card" data-status="available" data-tags="upload,build,pipeline">
                             <div class="icn">🚀</div>
-                            <h3 class="mt-3 font-semibold">Upload &amp; Build Process <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">アップロードとビルドのプロセス <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Straightforward content builds for creators.
+                                クリエイター向けのわかりやすいコンテンツビルド。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="build,stats,analysis,assets,size">
                             <div class="icn">📊</div>
-                            <h3 class="mt-3 font-semibold">Build Size &amp; Asset Stats <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">ビルドサイズとアセット統計 <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Inspect built file sizes with per-asset breakdowns to spot heavy files and trim your bundle.
+                                ビルドしたファイルのサイズをアセットごとの内訳で確認し、重いファイルを見つけてバンドルを軽くできます。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="validation,avatars,scenes,props,errors,pre-build">
                             <div class="icn">✅</div>
-                            <h3 class="mt-3 font-semibold">Content Validators <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">コンテンツバリデーター <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Pre-build validation for avatars, scenes, and props catches errors before you upload.
+                                アバター、シーン、プロップのビルド前検証で、アップロード前にエラーを検出します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="addressables,dependencies,groups,bundles,memory">
                             <div class="icn">🗂️</div>
-                            <h3 class="mt-3 font-semibold">Addressable Dependency Tools <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">Addressable依存関係ツール <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Editor tools to organize asset groups and report dependencies for smaller, isolated bundles.
+                                アセットグループを整理して依存関係をレポートし、より小さく独立したバンドルを作るためのエディターツール。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="ndmf,non-destructive,avatar,build hook,interop">
                             <div class="icn">🧱</div>
-                            <h3 class="mt-3 font-semibold">NDMF Avatar Pipeline <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">NDMFアバターパイプライン <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                A non-destructive avatar build hook (NDMF) with automatic viseme/eye mapping for low-friction interop — active when NDMF is installed.
+                                非破壊のアバタービルドフック(NDMF)。口形素と目の自動マッピングで手軽に相互運用できます。NDMFがインストールされている場合に有効です。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="security,password,bundles,encryption">
                             <div class="icn">🔒</div>
-                            <h3 class="mt-3 font-semibold">Password-Protected Bundles <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">パスワード保護されたバンドル <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Gate access to builds with bundle-level passwords (cache is keyed per password) to protect pre-release content.
+                                バンドル単位のパスワードでビルドへのアクセスを制限し(キャッシュはパスワードごとに管理)、リリース前のコンテンツを保護します。
                             </p>
                         </li>
 
                         <li class="card" data-status="available" data-tags="bee,basis,encryption,range requests,assets">
                             <div class="icn">🐝</div>
-                            <h3 class="mt-3 font-semibold">BEE File Support (.bee) <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">BEEファイル対応(.bee) <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Basis Encrypted Extension with support for range requests.
+                                Range Requestに対応したBasis Encrypted Extension。
                             </p>
                         </li>
                         <li class="card" data-status="available" data-tags="packages,registry,shaders,transports,community,install">
                             <div class="icn">📚</div>
-                            <h3 class="mt-3 font-semibold">Package Registry <em class="status available">Available</em></h3>
+                            <h3 class="mt-3 font-semibold">パッケージレジストリ <em class="status available">利用可能</em></h3>
                             <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
-                                Optional and community packages (shaders, transports, lighting, converters) install from the Basis <a href="/packages" class="underline hover:text-brand">package registry</a>.
+                                オプションやコミュニティのパッケージ(シェーダー、トランスポート、ライティング、コンバーター)をBasisの<a href="/ja/packages" class="underline hover:text-brand">パッケージレジストリ</a>からインストールできます。
                             </p>
                         </li>
 
@@ -1375,112 +1379,112 @@
                 <!-- Third-Party & Open Source -->
                 <section id="thirdparty" class="section-card">
                     <header class="flex items-center justify-between gap-4">
-                        <h2 class="text-2xl font-bold">Third-Party &amp; Open Source</h2>
-                        <span class="badge">Credits</span>
+                        <h2 class="text-2xl font-bold">サードパーティとオープンソース</h2>
+                        <span class="badge">クレジット</span>
                     </header>
                     <p class="mt-3 text-sm text-gray-600 dark:text-gray-300">
-                        Basis stands on the shoulders of excellent open-source work. These are the third-party packages we bundle and build on — each under a permissive license (MIT, Apache-2.0, or BSD). Unity's own packages (URP, OpenXR) are used too, and the in-app <strong>Third-Party Licenses</strong> panel carries the full texts.
+                        Basisは優れたオープンソースの成果の上に成り立っています。以下は私たちが同梱し、基盤としているサードパーティパッケージで、いずれも寛容なライセンス(MIT、Apache-2.0、BSD)で提供されています。Unity自身のパッケージ(URP、OpenXR)も使用しており、アプリ内の<strong>サードパーティライセンス</strong>パネルに全文を掲載しています。
                     </p>
                     <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                         <li class="card" data-status="thirdparty" data-tags="opus,voice,codec,audio,avionblock,bsd,mit">
                             <div class="icn">🎙️</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/AvionBlock/OpusSharp" target="_blank" rel="noopener" class="hover:text-brand">OpusSharp</a> <span class="badge">BSD / MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Opus voice codec bindings behind real-time voice chat. <span class="text-gray-400 dark:text-gray-500">by AvionBlock</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">リアルタイムボイスチャットを支えるOpus音声コーデックのバインディング。<span class="text-gray-400 dark:text-gray-500">作者: AvionBlock</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="rnnoise,noise suppression,denoise,audio,mit">
                             <div class="icn">🔇</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/Yellow-Dog-Man/RNNoise.Net" target="_blank" rel="noopener" class="hover:text-brand">RNNoise.Net</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Neural microphone noise suppression. <span class="text-gray-400 dark:text-gray-500">Yellow-Dog-Man · xiph</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ニューラルネットワークによるマイクのノイズ抑制。<span class="text-gray-400 dark:text-gray-500">Yellow-Dog-Man · xiph</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="steam audio,spatial,hrtf,audio,valve,apache">
                             <div class="icn">🔊</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/steam-audio" target="_blank" rel="noopener" class="hover:text-brand">Steam Audio</a> <span class="badge">Apache-2.0</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">HRTF spatial audio with occlusion and reflections. <span class="text-gray-400 dark:text-gray-500">by Valve</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">遮蔽と反射に対応したHRTF立体音響。<span class="text-gray-400 dark:text-gray-500">作者: Valve</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="audiolink,audio-reactive,shaders,mit,llealloo">
                             <div class="icn">🎵</div>
                             <h3 class="mt-3 font-semibold"><a href="https://audiolink.dev/" target="_blank" rel="noopener" class="hover:text-brand">AudioLink</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Audio-reactive data for shaders and effects. <span class="text-gray-400 dark:text-gray-500">by llealloo</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">シェーダーやエフェクト向けの音声反応データ。<span class="text-gray-400 dark:text-gray-500">作者: llealloo</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="steamvr,pcvr,xr,valve,bsd">
                             <div class="icn">🕹️</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/steamvr_unity_plugin" target="_blank" rel="noopener" class="hover:text-brand">SteamVR</a> <span class="badge">BSD-3-Clause</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">SteamVR runtime &amp; input (trimmed for Basis). <span class="text-gray-400 dark:text-gray-500">by Valve</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">SteamVRのランタイムと入力(Basis向けに軽量化)。<span class="text-gray-400 dark:text-gray-500">作者: Valve</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="openvr,xr,plugin,rendering,valve,bsd">
                             <div class="icn">🥽</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/unity-xr-plugin" target="_blank" rel="noopener" class="hover:text-brand">OpenVR XR Plugin</a> <span class="badge">BSD-3-Clause</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Rendering support for OpenVR devices in Unity XR. <span class="text-gray-400 dark:text-gray-500">by Valve</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Unity XRでOpenVRデバイスを描画するためのサポート。<span class="text-gray-400 dark:text-gray-500">作者: Valve</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="jiggle,physics,secondary motion,jobs,mit,naelstrof">
                             <div class="icn">🪗</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/naelstrof/UnityJigglePhysics" target="_blank" rel="noopener" class="hover:text-brand">Jiggle Physics</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Jobs-based squash-and-stretch secondary motion. <span class="text-gray-400 dark:text-gray-500">by naelstrof</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Jobsベースの伸縮するセカンダリーモーション。<span class="text-gray-400 dark:text-gray-500">作者: naelstrof</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="face tracking,eye tracking,comms,hai,mit">
                             <div class="icn">😀</div>
                             <h3 class="mt-3 font-semibold"><a href="https://docs.hai-vr.dev/docs/basis" target="_blank" rel="noopener" class="hover:text-brand">HVR Basis Comms</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Face/eye-tracking comms &amp; blendshape actuation. <span class="text-gray-400 dark:text-gray-500">by Haï~</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">フェイス/アイトラッキングの通信とブレンドシェイプの駆動。<span class="text-gray-400 dark:text-gray-500">作者: Haï~</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="ndmf,non-destructive,avatar,build,hai,mit">
                             <div class="icn">🧱</div>
                             <h3 class="mt-3 font-semibold"><a href="https://docs.hai-vr.dev/docs/basis" target="_blank" rel="noopener" class="hover:text-brand">HVR Basis NDMF Hook</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Non-destructive avatar build pipeline hook. <span class="text-gray-400 dark:text-gray-500">by Haï~</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">非破壊のアバタービルドパイプラインフック。<span class="text-gray-400 dark:text-gray-500">作者: Haï~</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="mediapipe,webcam,tracking,homuler,mit">
                             <div class="icn">📷</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/homuler/MediaPipeUnityPlugin" target="_blank" rel="noopener" class="hover:text-brand">MediaPipe Unity Plugin</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Backs optional webcam face/body tracking. <span class="text-gray-400 dark:text-gray-500">by homuler</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">オプションのWebカメラによる顔と体のトラッキングを支えます。<span class="text-gray-400 dark:text-gray-500">作者: homuler</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="fog,volumetric,urp,rendering,mit,cristian qiu">
                             <div class="icn">🌫️</div>
                             <h3 class="mt-3 font-semibold"><a href="https://cristianqiu.github.io/web" target="_blank" rel="noopener" class="hover:text-brand">URP Volumetric Fog</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Volumetric fog integrated into URP's volume system. <span class="text-gray-400 dark:text-gray-500">by Cristian Qiu Félez</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">URPのボリュームシステムに統合されたボリューメトリックフォグ。<span class="text-gray-400 dark:text-gray-500">作者: Cristian Qiu Félez</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="cilbox,sandbox,cil,scripting,cnlohr,mit">
                             <div class="icn">🧪</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/cnlohr" target="_blank" rel="noopener" class="hover:text-brand">Cilbox</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Sandboxed C# CIL interpreter for untrusted scripts. <span class="text-gray-400 dark:text-gray-500">by cnlohr</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">信頼できないスクリプト向けのサンドボックス化されたC# CILインタープリター。<span class="text-gray-400 dark:text-gray-500">作者: cnlohr</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="litenetlib,udp,networking,transport,revenantx,mit">
                             <div class="icn">📡</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/RevenantX/LiteNetLib" target="_blank" rel="noopener" class="hover:text-brand">LiteNetLib</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Lite reliable UDP — the default network backend. <span class="text-gray-400 dark:text-gray-500">by RevenantX</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">軽量で信頼性のあるUDP。デフォルトのネットワークバックエンドです。<span class="text-gray-400 dark:text-gray-500">作者: RevenantX</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="dns,mdns,discovery,networking,meamod,mit">
                             <div class="icn">🌐</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/meamod/MeaMod.DNS" target="_blank" rel="noopener" class="hover:text-brand">MeaMod.DNS</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">DNS / mDNS library for discovery. <span class="text-gray-400 dark:text-gray-500">by MeaMod</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ディスカバリー用のDNS / mDNSライブラリ。<span class="text-gray-400 dark:text-gray-500">作者: MeaMod</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="json,serialization,newtonsoft,jamesnk,mit">
                             <div class="icn">🧾</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/JamesNK/Newtonsoft.Json" target="_blank" rel="noopener" class="hover:text-brand">Newtonsoft.Json</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">High-performance JSON serialization. <span class="text-gray-400 dark:text-gray-500">by James Newton-King</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">高性能なJSONシリアライズ。<span class="text-gray-400 dark:text-gray-500">作者: James Newton-King</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="lz4,compression,bandwidth,k4os,mit">
                             <div class="icn">🗜️</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/MiloszKrajewski/K4os.Compression.LZ4" target="_blank" rel="noopener" class="hover:text-brand">K4os.Compression.LZ4</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">LZ4 compression for bundles and data. <span class="text-gray-400 dark:text-gray-500">by Milosz Krajewski</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">バンドルとデータのLZ4圧縮。<span class="text-gray-400 dark:text-gray-500">作者: Milosz Krajewski</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="base128,varint,serialization,wojmik,mit">
                             <div class="icn">🔢</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/Wojmik/Base128" target="_blank" rel="noopener" class="hover:text-brand">Base128</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Variable-length integer (varint) serialization. <span class="text-gray-400 dark:text-gray-500">by Wojmik</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">可変長整数(varint)のシリアライズ。<span class="text-gray-400 dark:text-gray-500">作者: Wojmik</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="simplebase,base32,base58,encoding,ssg,mit">
                             <div class="icn">🔡</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/ssg/SimpleBase" target="_blank" rel="noopener" class="hover:text-brand">SimpleBase</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Base16/32/58/85 encoding &amp; decoding. <span class="text-gray-400 dark:text-gray-500">by Sedat Kapanoğlu</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Base16/32/58/85のエンコードとデコード。<span class="text-gray-400 dark:text-gray-500">作者: Sedat Kapanoğlu</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="generator.equals,source generator,equality,diegofrata,mit">
                             <div class="icn">🟰</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/diegofrata/Generator.Equals" target="_blank" rel="noopener" class="hover:text-brand">Generator.Equals</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Source-generated equality from attributes. <span class="text-gray-400 dark:text-gray-500">by Diego Frata</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">属性からソース生成される等価比較。<span class="text-gray-400 dark:text-gray-500">作者: Diego Frata</span></p>
                         </li>
                         <li class="card" data-status="thirdparty" data-tags="bouncycastle,crypto,cryptography,bcgit,mit">
                             <div class="icn">🔐</div>
                             <h3 class="mt-3 font-semibold"><a href="https://github.com/bcgit/bc-csharp" target="_blank" rel="noopener" class="hover:text-brand">BouncyCastle</a> <span class="badge">MIT</span></h3>
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Cryptography primitives library. <span class="text-gray-400 dark:text-gray-500">by Legion of the Bouncy Castle</span></p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">暗号プリミティブのライブラリ。<span class="text-gray-400 dark:text-gray-500">作者: Legion of the Bouncy Castle</span></p>
                         </li>
                     </ul>
                 </section>
@@ -1488,85 +1492,85 @@
                 <!-- Roadmap -->
                 <section id="roadmap" class="section-card">
                     <header class="flex items-center justify-between gap-4">
-                        <h2 class="text-2xl font-bold">Roadmap</h2>
-                        <span class="badge">Evolving</span>
+                        <h2 class="text-2xl font-bold">ロードマップ</h2>
+                        <span class="badge">進化中</span>
                     </header>
 
                     <div class="mt-5 space-y-3">
                         <!-- Recently Shipped -->
                         <details class="accordion" open>
-                            <summary>Recently Shipped</summary>
+                            <summary>最近のリリース</summary>
                             <ul class="mt-3 grid gap-3 sm:grid-cols-2">
                                 <li class="mini-card" data-status="available" data-tags="objects,sync,ownership,replication,props,pickups,seats">
-                                    Object sync <em class="status available">Shipped</em>
+                                    オブジェクト同期 <em class="status available">リリース済み</em>
                                 </li>
                                 <li class="mini-card" data-status="available" data-tags="objects,sync,ownership,expanded,object types">
-                                    Expanded object sync <em class="status available">Shipped</em>
+                                    オブジェクト同期の拡張 <em class="status available">リリース済み</em>
                                 </li>
                                 <li class="mini-card" data-status="available" data-tags="modules,packages,architecture">
-                                    Modular packages <em class="status available">Shipped</em>
+                                    モジュール化されたパッケージ <em class="status available">リリース済み</em>
                                 </li>
                                 <li class="mini-card" data-status="available" data-tags="global illumination,gi,ray tracing,rendering">
-                                    Real-time global illumination <em class="status available">Shipped</em>
+                                    リアルタイムグローバルイルミネーション <em class="status available">リリース済み</em>
                                 </li>
                                 <li class="mini-card" data-status="available" data-tags="screen share,media,video">
-                                    Screen share &amp; new media engine <em class="status available">Shipped</em>
+                                    画面共有と新メディアエンジン <em class="status available">リリース済み</em>
                                 </li>
                                 <li class="mini-card" data-status="available" data-tags="meta,slimevr,body tracking,webcam">
-                                    Meta body, SlimeVR &amp; webcam body tracking <em class="status available">Shipped</em>
+                                    Metaボディ、SlimeVR、Webカメラによるボディトラッキング <em class="status available">リリース済み</em>
                                 </li>
                                 <li class="mini-card" data-status="available" data-tags="docs,compatibility,guides,upgrade">
-                                    Unity upgrade &amp; compatibility guide <em class="status available">Shipped</em>
+                                    Unityアップグレードと互換性ガイド <em class="status available">リリース済み</em>
                                 </li>
                             </ul>
                         </details>
 
                         <!-- In Progress -->
                         <details class="accordion" open>
-                            <summary>In Progress</summary>
+                            <summary>開発中</summary>
                             <ul class="mt-3 grid gap-3 sm:grid-cols-2">
                                 <li class="mini-card" data-status="wip" data-tags="web,webxr,webgpu,browser">
-                                    Web player &amp; WebXR <em class="status wip">WIP</em>
+                                    WebプレイヤーとWebXR <em class="status wip">開発中</em>
                                 </li>
                                 <li class="mini-card" data-status="wip" data-tags="vrm,gltf,avatars">
-                                    VRM &amp; glTF avatars <em class="status wip">WIP</em>
+                                    VRMとglTFのアバター <em class="status wip">開発中</em>
                                 </li>
                                 <li class="mini-card" data-status="wip" data-tags="capture,blender">
-                                    Scene capture to Blender <em class="status wip">WIP</em>
+                                    Blenderへのシーンキャプチャ <em class="status wip">開発中</em>
                                 </li>
                                 <li class="mini-card" data-status="wip" data-tags="fingers,grasp,hinge,pickups,one handed">
-                                    Finger grasping, pickup hinges &amp; one-handed mode <em class="status wip">WIP</em>
+                                    指の把持、ピックアップのヒンジ、片手モード <em class="status wip">開発中</em>
                                 </li>
                                 <li class="mini-card" data-status="wip" data-tags="locomotion,movement,walk,fly">
-                                    Locomotion modes <em class="status wip">WIP</em>
+                                    移動モード <em class="status wip">開発中</em>
                                 </li>
                                 <li class="mini-card" data-status="wip" data-tags="ui,panel,system">
-                                    Panel UI system <em class="status wip">WIP</em>
+                                    パネルUIシステム <em class="status wip">開発中</em>
                                 </li>
                                 <li class="mini-card" data-status="wip" data-tags="steam frame,android,target,platform">
-                                    Steam Frame target profile <em class="status wip">WIP</em>
+                                    Steam Frameターゲットプロファイル <em class="status wip">開発中</em>
                                 </li>
                             </ul>
                         </details>
 
                         <!-- Planned -->
                         <details class="accordion" open>
-                            <summary>Planned</summary>
+                            <summary>予定</summary>
                             <ul class="mt-3 grid gap-3 sm:grid-cols-2">
                                 <li class="mini-card" data-status="planned" data-tags="ik,animation,improvements">
-                                    Further IK improvements <em class="status planned">Planned</em>
+                                    IKのさらなる改善 <em class="status planned">予定</em>
                                 </li>
                                 <li class="mini-card" data-status="planned" data-tags="samples,templates">
-                                    Expanded avatar/world samples <em class="status planned">Planned</em>
+                                    アバター/ワールドのサンプル拡充 <em class="status planned">予定</em>
                                 </li>
                                 <li class="mini-card" data-status="planned" data-tags="demo,scene,showcase">
-                                    Showroom (example demo) <em class="status planned">Planned</em>
+                                    ショールーム(デモ例) <em class="status planned">予定</em>
                                 </li>
                                 <li class="mini-card" data-status="planned" data-tags="testing,community">
-                                    Community testbed <em class="status planned">Planned</em>
+                                    コミュニティのテストベッド <em class="status planned">予定</em>
                                 </li>
                                 <li class="mini-card" data-status="planned" data-tags="docs,getting-started">
-                                    5-minute start guide <em class="status planned">Planned</em>
+                                    5分でわかるスタートガイド <em class="status planned">予定</em>
                                 </li>
                             </ul>
                         </details>
@@ -1578,7 +1582,7 @@
 
         <!-- Footer -->
         <footer class="mt-16 border-t border-black/5 dark:border-white/10 py-6 text-center text-sm text-gray-500">
-            <p>&copy; <span id="year"></span> BasisVR. MIT Licensed.</p>
+            <p>&copy; <span id="year"></span> BasisVR. MITライセンス。</p>
         </footer>
     </div>
 
@@ -1616,7 +1620,7 @@
                     if (show) visible++;
                 });
 
-                if (count) count.textContent = visible + ' item' + (visible === 1 ? '' : 's') + ' shown';
+                if (count) count.textContent = (visible === 1 ? "{n} 件を表示" : "{n} 件を表示").replace('{n}', visible);
             }
 
             chips.forEach(chip => chip.addEventListener('click', () => {

@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Basis کا فلسفہ: تخلیق کار پہلے، تخلیقی آزادی</title>
+
+    <meta name="description" content="Basis ایک تخلیق کار پہلے، اوپن سورس VR فریم ورک ہے جس کی توجہ تخلیقی آزادی پر ہے۔ ہمارا مقصد ڈیولپرز اور کمیونٹیز کو کسی پابندی کے بغیر تعمیر کرنے کا اختیار دینا ہے، اور ہم شفافیت سے بتاتے ہیں کہ آج کیا دستیاب ہے اور کیا زیر تکمیل ہے۔" />
+    <meta property="og:title" content="Basis کا فلسفہ: تخلیق کار پہلے، تخلیقی آزادی والا VR فریم ورک" />
+    <meta property="og:description" content="Basis ایک فریم ورک ہے، پلیٹ فارم نہیں۔ تخلیق کار پہلے، آزادی پر مرکوز، اور موجودہ صلاحیتوں اور روڈ میپ کے بارے میں دیانت دار۔" />
+    <meta property="og:image" content="https://basisvr.org/Images/basisdiscord2-og.jpg" />
+    <meta name="theme-color" content="#ef1237" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#100f27" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark" />
+    <meta name="robots" content="index,follow" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- JSON-LD schema -->
+    <script src="/schema.js" type="application/ld+json"></script>
+
+    <!-- Fonts & Tailwind -->
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/dist/tailwind.css" />
+
+    <!-- Theme & Custom JS -->
+    <script src="/theme.js" defer></script>
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="bg-white text-gray-800 dark:bg-basisbg dark:text-gray-100 antialiased">
+
+    <!-- Global mesh gradient backdrop -->
+    <div id="site-bg" aria-hidden="true" class="site-bg">
+        <!-- existing outline ring -->
+        <svg class="absolute bottom-[-20%] right-[-10%] h-[40rem] w-[40rem] opacity-20 dark:opacity-10" viewBox="0 0 100 100" fill="none">
+            <defs>
+                <linearGradient id="g" x1="0" y1="0" x2="100" y2="100">
+                    <stop offset="0%" stop-color="#ef1237" />
+                    <stop offset="100%" stop-color="#9333ea" />
+                </linearGradient>
+            </defs>
+            <circle cx="50" cy="50" r="46" stroke="url(#g)" stroke-width="1.5" />
+        </svg>
+    </div>
+
+    <div class="mx-auto max-w-7xl px-6 pt-8 sm:pt-12">
+        <!-- Top bar -->
+        <div class="flex items-center justify-between">
+            <a href="/ur/" class="inline-flex items-center gap-3">
+                <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
+                     alt="BasisVR لوگو"
+                     class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
+                <span class="font-semibold text-lg">BasisVR</span>
+            </a>
+            <div class="flex items-center">
+                <!-- Nav -->
+                <nav class="flex items-center gap-3 md:gap-6">
+                    <a href="/ur/"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">ہوم</a>
+                    <a href="/ur/features"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">خصوصیات</a>
+                    <a href="https://docs.basisvr.org" target="_blank"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">دستاویزات</a>
+                    <a href="/ur/funding"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">فنڈنگ</a>
+                    <a href="/ur/philosophy"
+                        class="hidden sm:inline text-sm font-semibold text-brand" aria-current="page">فلسفہ</a>
+                    <a href="/ur/packages"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">پیکجز</a>
+                </nav>
+                <!-- Language and github -->
+                <div class="flex items-center sm:border-l border-slate-100 ml-6 pl-6">
+                    <button data-popover-target="chg-lang" data-popover-trigger="click" type="button" class="text-gray-500 hover:text-gray-700">
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M4.545 6.714 4.11 8H3l1.862-5h1.284L8 8H6.833l-.435-1.286zm1.634-.736L5.5 3.956h-.049l-.679 2.022z"/>
+                            <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31"/>
+                        </svg>
+                    </button>
+                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-44 max-h-[70vh] overflow-y-auto text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
+                        <div class="px-6 py-4">
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="en" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/')">English</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hans" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/cn/')">简体中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hant" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/tw/')">繁體中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es/')">Español</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es-MX" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es-mx' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es-mx/')">Español (México)</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="pt" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/pt/')">Português</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="fr" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/fr/')">Français</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="de" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/de/')">Deutsch</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="it" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/it' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/it/')">Italiano</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="nl" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/nl' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/nl/')">Nederlands</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ru" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ru' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ru/')">Русский</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ar" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ar' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ar/')">العربية</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="hi" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/hi' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/hi/')">हिन्दी</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="bn" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/bn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/bn/')">বাংলা</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ur" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ur' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ur/')">اردو</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ja" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ja/')">日本語</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="af" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/af/')">Afrikaans</a></div>
+                        </div>
+                        <div data-popper-arrow></div>
+                    </div>
+                    <a href="https://github.com/BasisVR/basis" target="_blank" class="ml-6 block text-gray-500 hover:text-gray-700">
+                        <span class="sr-only">GitHub پر BasisVR</span>
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mx-auto max-w-5xl px-6 pb-8 sm:pb-12">
+        <!-- Header -->
+        <header class="mt-12 text-center">
+            <h1 class="text-4xl font-extrabold sm:text-6xl">
+                Basis کا فلسفہ: <span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">تخلیق کار پہلے، تخلیقی آزادی</span>
+            </h1>
+            <p class="mt-5 max-w-2xl mx-auto text-base text-gray-600 dark:text-gray-300">
+                Basis ایک <strong>فریم ورک</strong> ہے، پلیٹ فارم نہیں۔ ہمارا مقصد طاقتور VR بلڈنگ بلاکس ہر کسی کے ہاتھ میں دینا ہے، کسی پابندی میں جکڑے بغیر۔
+            </p>
+        </header>
+
+        <!-- What is Basis -->
+        <section id="what-is-basis" class="mx-auto mt-12 max-w-3xl">
+            <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                <h2 class="text-2xl font-bold">Basis کیا ہے؟</h2>
+                <p class="mt-3 text-gray-700 dark:text-gray-300">
+                    <strong>Basis آپ کے VR پروجیکٹ کی بنیاد ہے۔</strong>
+                </p>
+                <p class="mt-3 text-gray-700 dark:text-gray-300">
+                    اگر آپ کے پاس کسی VR ایپلیکیشن کا خیال ہے مگر VR سپورٹ کے لیے درکار بے پناہ کام دیکھ کر آپ گھبرا جاتے ہیں، تو مزید تلاش کی ضرورت نہیں۔
+                    ہم آپ کے لیے بنیادی چیزیں سنبھالتے ہیں: XR ان پٹ، آڈیو، پلیئر کنٹرولر، نیٹ ورکنگ، ایسیٹ بنڈل لوڈنگ، اور بہت کچھ۔
+                </p>
+                <ul class="mt-4 space-y-2 text-gray-700 dark:text-gray-300 list-disc pl-5">
+                    <li><strong>گیم بنا رہے ہیں؟</strong> آرٹ اور گیم پلے پر توجہ دیں۔</li>
+                    <li><strong>ایونٹ منعقد کر رہے ہیں؟</strong> مقام اور اس کا بہاؤ ڈیزائن کریں۔</li>
+                    <li><strong>خیال ہے مگر VR کی اندرونی پیچیدگیوں سے پریشان ہیں؟</strong> Basis کو نقطۂ آغاز بنائیں۔</li>
+                </ul>
+                <details class="mt-5 group">
+                    <summary class="cursor-pointer font-semibold text-gray-900 dark:text-gray-100">تکنیکی طور پر…</summary>
+                    <div class="mt-3 text-gray-700 dark:text-gray-300 space-y-3">
+                        <p><strong>فریم ورک</strong> سے مراد Unity/C# لائبریریوں کا ایک مجموعہ اور ایک ڈیمو ہے جو دکھاتا ہے کہ اجزا آپس میں کیسے جڑتے ہیں۔ URP کے ساتھ بنایا گیا، IL2CPP کو ہدف بناتے ہوئے۔</p>
+                        <p>یہ اچھے VR کے تین بنیادی اجزا پر توجہ دیتا ہے:</p>
+                        <ol class="list-decimal pl-5 space-y-1">
+                            <li><strong>موجودگی (Presence)</strong>: یہ احساس کہ آپ کسی جگہ میں موجود ہیں۔</li>
+                            <li><strong>مکانیت (Spatialization)</strong>: آپ کے اعمال طبعی جگہ میں اشیا پر اثر ڈالتے ہیں۔</li>
+                            <li><strong>تجسیم (Embodiment)</strong>: آپ کے جسم اور اس کی نمائندگی کے درمیان ایک مربوط، مسلسل تعلق۔</li>
+                        </ol>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Sustainability & Governance -->
+        <section id="sustainability" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">پائیداری اور انتظام</h2>
+            <p class="mt-4 text-gray-700 dark:text-gray-300">
+                Basis <strong>کمیونٹی کے عطیات</strong> اور فریم ورک پر پروڈکٹس بنانے والی <strong>کمپنیوں کے ساتھ اشتراک</strong> کے امتزاج سے قائم ہے۔
+                <strong>متعدد اداروں کے فنڈز یکجا کر کے</strong>
+                ہم ایسے مشکل مسائل حل کرتے ہیں جن سے سب کو فائدہ ہوتا ہے، مثلاً <em>jiggle سسٹم</em> اور <em>QUIC انٹیگریشن</em> جیسا کام۔
+            </p>
+            <p class="mt-4 text-gray-700 dark:text-gray-300">
+                فی الحال <strong>Dooly کل وقتی طور پر Basis پر کام کرتے ہیں</strong>، اور عطیات براہ راست ان کے روزگار اور پروجیکٹ کی رفتار کو سہارا دیتے ہیں۔
+            </p>
+            <p class="mt-4 text-gray-700 dark:text-gray-300">
+                Basis کو <strong>the Pillars</strong> چلاتے ہیں، یعنی قابل اعتماد شراکت دار جو کوشش کو سیدھے راستے پر رکھتے ہیں،
+                تاکہ پروجیکٹ ہم آہنگ رہے اور پٹری سے نہ اترے۔
+            </p>
+            <div class="mt-6 flex flex-wrap gap-3">
+                <a href="https://opencollective.com/basis" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    OpenCollective کے ذریعے مدد کریں
+                </a>
+                <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    Discord میں شامل ہوں
+                </a>
+            </div>
+        </section>
+
+        <!-- Why Basis vs. Toolkits -->
+        <section id="why-basis" class="mx-auto mt-12 max-w-3xl">
+            <h2 class="text-3xl font-bold">کسی اور XR ٹول کٹ کے بجائے Basis کیوں؟</h2>
+            <div class="mt-6 grid gap-5">
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">ڈیزائن ہی سے نیٹ ورکڈ اور ملٹی یوزر</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        ہر پروجیکٹ کو ملٹی پلیئر کو مدنظر رکھ کر ڈیزائن کرنے کی ضرورت نہیں، لیکن ہر وہ پروجیکٹ جو
+                        اسٹینڈ الون سے نیٹ ورکڈ تجربے کی طرف جاتا ہے، شروع سے نیٹ ورکنگ کے بنیادی اجزا دستیاب ہونے سے
+                        فائدہ اٹھا سکتا ہے۔ <strong>Basis بہترین درجے کی نیٹ ورکنگ سپورٹ فراہم کرتا ہے</strong>، تاکہ آپ کو
+                        الگ الگ سسٹمز کو جوڑنا نہ پڑے۔
+                    </p>
+                </article>
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">ہمارا XR سسٹم</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        ہم زیادہ ماڈیولریٹی کی طرف بڑھ رہے ہیں، لیکن XR Interaction Toolkit جیسے متبادلات کے مقابلے میں
+                        اپنے XR سسٹم کے پیچھے مضبوطی سے کھڑے ہیں۔ یہ مختلف قسم کے ہارڈویئر پر ٹیسٹنگ سے
+                        محنت سے حاصل کیے گئے حقیقی تجربے کی بنیاد پر بنایا گیا ہے۔
+                    </p>
+                </article>
+                <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">ماڈیولریٹی: زیر تکمیل</h3>
+                    <p class="mt-2 text-amber-900 dark:text-amber-100">
+                        ہم چاہتے ہیں کہ Basis ماڈیولر ہو تاکہ ٹیمیں دوسرے اسٹیکس کے ساتھ اس کے الگ الگ حصے (مثلاً نیٹ ورکنگ، تجسیم)
+                        اپنا سکیں۔ <strong>یہ روڈ میپ کا ہدف ہے، ابھی مکمل طور پر حاصل نہیں ہوا۔</strong>
+                    </p>
+                </article>
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">موجودگی، مکانیت، تجسیم</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        VR ڈیولپرز کو دستیاب عام اسٹیک کنٹرولرز جوڑنے پر توجہ دیتا ہے، لیکن ورچوئل ماحول کو مکمل طور پر
+                        حقیقت کا روپ دینے میں براہ راست بہت کم مدد کرتا ہے۔
+                    </p>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        ہم VR تعامل کی اگلی سطح کو یکجا کرنے کے لیے ٹولز پیش کرتے ہیں۔ عملی طور پر اس کا مطلب ہے کہ ہم VR تجربے کے بنیادی اجزا کے طور پر
+                        ایک <strong>اوتار سسٹم</strong> اور <strong>اشیا کے ساتھ تعامل کا سسٹم</strong>
+                        فراہم کرتے ہیں۔
+                    </p>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        مختصراً، ہم اس قدر کو تین چیزوں کے لحاظ سے دیکھتے ہیں جو ہمارے خیال میں ورچوئل ماحول کے لیے ضروری ہیں:
+                    </p>
+                    <ol class="list-decimal pl-5 space-y-1 text-gray-700 dark:text-gray-300">
+                        <li><strong>موجودگی (Presence)</strong>: یہ احساس کہ آپ کسی جگہ میں موجود ہیں۔</li>
+                        <li><strong>مکانیت (Spatialization)</strong>: آپ کے اعمال طبعی جگہ میں اشیا پر اثر ڈالتے ہیں۔</li>
+                        <li><strong>تجسیم (Embodiment)</strong>: آپ کے جسم اور اس کی نمائندگی کے درمیان ایک مربوط، مسلسل تعلق۔</li>
+                    </ol>
+                </article>
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">تخلیقی آزادی اور کھلا پن</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        ہمارا قطبی ستارہ تخلیق کاروں کے اختیار اور آزادی کو زیادہ سے زیادہ بڑھانا ہے۔ ہم اوپن سورس اور بلا پابندی رہنے کے لیے
+                        پرعزم ہیں: ہم چاہتے ہیں کہ لوگ اپنے تخیل کی حدوں تک تخلیق کر سکیں۔
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Principles -->
+        <section id="principles" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">اصول</h2>
+            <div class="mt-6 grid gap-5">
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">1) تخلیق کار پہلے</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Basis بنیادی بوجھ کم کرتا ہے تاکہ آپ اپنا وقت ڈھانچہ کھڑا کرنے پر نہیں، فن پر صرف کر سکیں۔
+                    </p>
+                </article>
+
+                <!-- Principle #2 updated previously -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">2) ڈیزائن ہی سے تخلیقی آزادی</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        ہم Basis کو تخلیقی آزادی زیادہ سے زیادہ کرنے کے لیے بنا رہے ہیں۔ فریم ورک کو کھلا رکھ کر اور ماڈیولر حدود کی طرف بڑھ کر،
+                        ہم ڈیولپرز اور کمیونٹیز کو کسی پابندی یا تخلیقی سمجھوتے کے بغیر تعمیر کرنے کا اختیار دیتے ہیں۔
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">3) ابلاغ ہی اظہار ہے</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        VR کا مستقبل <b>صرف</b> اسے ممکن بنانے والی ٹیکنالوجی کے بارے میں نہیں ہے۔
+                        پُرکشش اور دلچسپ تجربات دوسرے لوگوں کے ساتھ مل کر زیادہ بہتر ہوتے ہیں۔ اسی لیے ہم نہ صرف یہ تجربات بنانے اور ان سے لطف اٹھانے کے ذرائع فراہم کرتے ہیں، بلکہ انہیں شیئر کرنے کے بھی۔
+                    </p>
+                </article>
+
+                <!-- Principle #4 updated -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">4) فریم ورک، پلیٹ فارم نہیں</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Basis کوئی سوشل VR پلیٹ فارم نہیں ہے۔ اس میں مفید بنیادی اجزا شامل ہیں، لیکن بنیادی پروجیکٹ کا مقصد
+                        وہ قابل توسیع سوشل انفراسٹرکچر بنانا نہیں جو سوشل VR پلیٹ فارمز کو درکار ہوتا ہے۔ یہ اپنا پلیٹ فارم بنانے کے خواہشمند
+                        تخلیق کاروں کی راہ میں رکاوٹ نہیں بنتا، لیکن پروجیکٹ خود <em>فریم ورکس اور ڈیموز</em> فراہم کرتا ہے۔
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Community Feedback / Testimonials -->
+        <section id="community-feedback" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">کمیونٹی کی آرا جنہیں ہم اپناتے ہیں</h2>
+            <div class="mt-6 space-y-5">
+                <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
+                    <blockquote class="text-gray-800 dark:text-gray-200 italic">
+                        “اگر آپ ایک محدود حلقے سے آگے پہنچنا چاہتے ہیں تو آپ کو برانڈ سے آگاہ پیغام رسانی کی ضرورت ہے… VR کا مستقبل سماجی اور ثقافتی ہے۔”
+                    </blockquote>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">ہمارے بیرونی مؤقف کی رہنمائی کرنے والی رائے</figcaption>
+                </figure>
+
+                <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
+                    <blockquote class="text-gray-800 dark:text-gray-200 italic">
+                        “اپنے کردار کے بارے میں سچ بولنا ٹھیک ہے۔ آپ کی پروڈکٹ صنعت کے لیے اچھی بھی ہو سکتی ہے اور ڈیولپرز کی توجہ کے لیے مقابلہ بھی کر سکتی ہے۔”
+                    </blockquote>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">مقابلے کے بارے میں ہماری دیانت داری کی رہنمائی کرنے والی رائے</figcaption>
+                </figure>
+
+                <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
+                    <blockquote class="text-gray-800 dark:text-gray-200 italic">
+                        “لوگ سمجھتے ہیں کہ Basis ایک پلیٹ فارم ہے کیونکہ ٹیسٹ سرورز پر چلتے ہیں۔ اس کے فریم ورک ہونے پر سختی سے توجہ رکھیں۔”
+                    </blockquote>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">ہماری پوزیشن واضح کرنے والی رائے</figcaption>
+                </figure>
+
+                <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
+                    <blockquote class="text-gray-800 dark:text-gray-200 italic">
+                        “Basis کو فریم ورک ہی رہنا چاہیے؛ تخلیق کاروں کو سب سے زیادہ ٹولز کی ضرورت ہے۔”
+                    </blockquote>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">پلیٹ فارم بنانے پر تخلیق کار ٹولز کو ترجیح دینے والی رائے</figcaption>
+                </figure>
+
+                <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
+                    <blockquote class="text-gray-800 dark:text-gray-200 italic">
+                        “Basis میں صارفین کے لیے اپنے اوتار لانا ہمیشہ آسان ہونا چاہیے۔”
+                    </blockquote>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">تخلیق کاروں اور کھلاڑیوں کے لیے رسائی پر زور دینے والی رائے</figcaption>
+                </figure>
+            </div>
+        </section>
+
+
+
+        <!-- Scope Separation -->
+        <section id="scope-separation" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">ہم کیا فراہم کرتے ہیں (اور یہ الگ کیوں ہے)</h2>
+            <div class="mt-6 grid gap-5">
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="font-semibold text-xl">Basis Framework</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Unity/C# لائبریریاں (MIT) جو نیٹ ورکنگ، تجسیم، مکانیت اور بنیادی VR سہولیات فراہم کرتی ہیں۔
+                        وقت کے ساتھ اسے <strong>زیادہ سے زیادہ غیر جانبدار</strong> بنانے کا ارادہ ہے۔
+                    </p>
+                </div>
+                <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="font-semibold text-xl">Showroom (مثالی ڈیمو): <span class="font-normal">منصوبہ بند</span></h3>
+                    <p class="mt-2 text-amber-900 dark:text-amber-100">
+                        ایک غیر جانبدار مثالی سین جو قابل استعمال خصوصیات دکھاتا ہے (پراپس اسپان کرنا، ہم آہنگ تعاملات، اوتار کی بنیادی باتیں)،
+                        عجائب گھروں، ڈیٹا ویژولائزیشن، تھیٹر، انٹرپرائز اور “سنجیدہ” ایپلیکیشنز کے لیے۔ <strong>زیر تکمیل۔</strong>
+                    </p>
+                </div>
+                <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="font-semibold text-xl">Community Testbed: <span class="font-normal">منصوبہ بند</span></h3>
+                    <p class="mt-2 text-amber-900 dark:text-amber-100">
+                        ایک تجرباتی کلائنٹ جسے ہم مل کر کام کرنے اور خصوصیات کی سخت جانچ کے لیے استعمال کریں گے (آج کے عارضی ٹیسٹس کا جانشین)۔
+                        یہ عوامی نمائش <em>نہیں</em> ہے اور تیزی سے بدل سکتا ہے۔ <strong>زیر تکمیل۔</strong>
+                    </p>
+                </div>
+            </div>
+            <p class="mt-5 text-sm text-gray-600 dark:text-gray-400">
+                وضاحت کے لیے ہم کوڈ کو الگ ریپوزٹریز میں تقسیم کر سکتے ہیں (Framework ↔ Showroom ↔ Testbed)، جبکہ مثال/ڈیمو کوڈ کو تلاش کرنا آسان رکھیں گے۔
+            </p>
+        </section>
+
+        <!-- Developer Experience -->
+        <section id="dev-experience" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">ڈیولپر تجربہ: ہمارے وعدے</h2>
+            <div class="mt-6 grid gap-5">
+                <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">مثالی سینز (منصوبہ بند)</h3>
+                    <ul class="mt-2 list-disc pl-5 text-amber-900 dark:text-amber-100 space-y-1">
+                        <li><strong>Showroom سین:</strong> سادہ پراپس (مثلاً کار، روبوٹس)، محتاط ڈیفالٹس، ملٹی یوزر کی بنیادی باتیں۔</li>
+                        <li><strong>خصوصیات کا دورہ:</strong> موجودگی، تعامل، نیٹ ورکنگ، بنیادی UI، اسپان/ڈی اسپان۔</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">“5 منٹ میں چلائیں” فوری آغاز (زیر تکمیل)</h3>
+                    <p class="mt-2 text-amber-900 dark:text-amber-100">
+                        ایک مختصر دستاویز جو آپ کو کلون ← پروجیکٹ کھولیں ← کسی مثالی سین میں Play دبائیں تک لے جاتی ہے، اور بتاتی ہے کہ اصل جادو کہاں ہے۔
+                    </p>
+                </div>
+                <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">ماڈیولر پیکجز (روڈ میپ)</h3>
+                    <p class="mt-2 text-amber-900 dark:text-amber-100">
+                        ہمارا ارادہ Basis ماڈیولز کو Unity پیکجز کے طور پر فراہم کرنا ہے تاکہ آپ پورا اسٹیک لائے بغیر اس کے حصے (مثلاً نیٹ ورکنگ) اپنا سکیں۔
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- What Makes Basis Awesome -->
+        <section id="awesome" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">Basis کو شاندار کیا بناتا ہے</h2>
+            <div class="mt-6 space-y-5">
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">وائٹ لیبل اور سیلف ہوسٹ کے قابل</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Basis ایک <strong>وائٹ لیبل، سیلف ہوسٹ کے قابل VR فریم ورک</strong> ہے جو لچک کے لیے بنایا گیا ہے۔
+                        آپ اسے مکمل طور پر اپنے برانڈ میں ڈھال کر اپنی مخصوص VR جگہ بنا سکتے ہیں، چاہے وہ
+                        سماجی میل جول کے لیے ایک آرام دہ مقام ہو یا ایک بڑے پیمانے کی ملٹی پلیئر دنیا۔
+                        کھلاڑیوں کے ایسیٹس مختلف انسٹینسز میں مطابقت رکھتے ہیں، جس سے ڈیولپرز کو
+                        پھلتے پھولتے، باہم جڑے تخلیقی ماحولیاتی نظام شروع کرنے کے ٹولز ملتے ہیں۔
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">ثابت شدہ پیمانہ</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Basis کمیونٹی کے وسیع لوڈ ٹیسٹس کے ذریعے سنگل انسٹینس ماحول میں پہلے ہی
+                        <strong>بیک وقت بہت سے صارفین کے ساتھ اعلیٰ کارکردگی</strong> دکھا چکا ہے۔ جاری اسٹریس سیشنز
+                        یقینی بناتے ہیں کہ ہم نیٹ ورکڈ VR میں ممکنات کا معیار بلند کرتے رہیں۔
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">کمیونٹی ایونٹس اور لوڈ ٹیسٹس</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        ہمارے <strong>گپ شپ اور آرام والے لوڈ ٹیسٹس</strong> ڈیولپرز، تخلیق کاروں
+                        اور متجسس کھوجیوں کو میل جول، اشتراک اور بیک وقت صارفین کی حدیں آزمانے کے لیے اکٹھا کرتے ہیں۔
+                        یہ ایونٹس جتنے تفریحی ہیں، بڑے پیمانے پر Basis کی اسٹریس ٹیسٹنگ کے لیے اتنے ہی اہم ہیں،
+                        اور ہمیں نیٹ ورکڈ VR کی اگلی نسل کے لیے تیار کرتے ہیں۔
+                    </p>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        شامل ہونے میں دلچسپی ہے؟ <strong>Basis ابھی Steam پر عوامی طور پر دستیاب نہیں ہے</strong>،
+                        لیکن آپ Discord میں ہماری ایڈمن ٹیم سے کی کی درخواست کر سکتے ہیں۔ منظوری کے بعد Steam سے
+                        Basis پروجیکٹ ڈاؤن لوڈ کریں اور آن بورڈنگ، سپورٹ اور Unity پر مبنی ایسیٹس کے
+                        اوتار پورٹ کرنے میں مدد کے لیے ہماری کمیونٹی سے جڑیں۔
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Rising Tide Lifts All Boats -->
+        <section id="open-infra" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">چڑھتا پانی سب کشتیوں کو اٹھاتا ہے</h2>
+            <div class="mt-6 grid gap-5">
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">کسی وینڈر کی پابندی نہیں</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        ہمارا ارادہ مرکزی رکاوٹوں سے بچنا ہے۔ آپ کو اپنی خدمات خود ہوسٹ کرنے اور اپنی ضروریات کے مطابق ڈسکوری کے طریقے چننے کے قابل ہونا چاہیے۔
+                    </p>
+                </article>
+                <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">وفاقی ڈسکوری (تجرباتی / Contrib)</h3>
+                    <p class="mt-2 text-amber-900 dark:text-amber-100">
+                        ہم دیگر <em>contrib</em> فائلوں اور کمیونٹی کی رائے کے ساتھ ڈسکوری کو آزما رہے ہیں۔ طویل مدتی سمت وفاقیت اور مشترکہ یکجائی ہے، جو <strong>ابھی زیر تکمیل</strong> ہے۔
+                    </p>
+                </article>
+                <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">باہمی مطابقت اور واضح حدود (مستقبل)</h3>
+                    <p class="mt-2 text-amber-900 dark:text-amber-100">
+                        ہمارا ہدف دستاویزی پروٹوکولز اور کلائنٹ کے بارے میں کم سے کم مفروضے ہیں تاکہ مختلف ایپس شریک ہو سکیں۔ <strong>یہ ایک خواہش ہے؛ مکمل طور پر نافذ نہیں۔</strong>
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Positioning & Scope -->
+        <section id="positioning" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">پوزیشن اور دائرہ کار</h2>
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="font-semibold">Basis کیا ہے</h3>
+                    <ul class="mt-3 text-gray-700 dark:text-gray-300 space-y-2 list-disc pl-5">
+                        <li>لائبریریوں اور ایک ڈیمو کے ساتھ Unity/C# فریم ورک</li>
+                        <li>موجودگی، مکانیت اور تجسیم کی بنیاد فراہم کرتا ہے</li>
+                        <li>MIT لائسنس یافتہ، کھلی ڈیولپمنٹ</li>
+                        <li>گیمز، ایونٹس، ٹولز یا پلیٹ فارم بنانے کے لیے قابل استعمال</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="font-semibold">Basis کیا نہیں ہے</h3>
+                    <ul class="mt-3 text-gray-700 dark:text-gray-300 space-y-2 list-disc pl-5">
+                        <li>سوشل VR پلیٹ فارم یا “دنیا” نہیں</li>
+                        <li>بند باغ یا ایپ اسٹور نہیں</li>
+                        <li>کوئی مقررہ جمالیاتی انداز نہیں</li>
+                        <li>آپ کی کمیونٹی حکمت عملی کا متبادل بننے کا وعدہ نہیں</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">عمومی سوالات</h2>
+            <div class="mt-6 divide-y divide-gray-200/70 dark:divide-white/10 rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft">
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">کیا Basis ایک پلیٹ فارم ہے؟</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">نہیں۔ Basis ایک <strong>فریم ورک</strong> ہے، یعنی لائبریریوں کا ایک مجموعہ اور ایک ڈیمو جسے آپ بڑھا سکتے ہیں۔ آپ اس سے پلیٹ فارم بنا سکتے ہیں، لیکن Basis خود کوئی پلیٹ فارم نہیں چلاتا۔</p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">کیا آپ XR ITK کو سپورٹ کرتے ہیں؟</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        فی الحال ہم ڈیفالٹ کے طور پر اپنا XR سسٹم تجویز کرتے ہیں۔ دوسرے اسٹیکس کے ساتھ ملا کر استعمال کرنے کے لیے وسیع تر ماڈیولریٹی <strong>روڈ میپ کا ہدف</strong> ہے۔
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">کیا میں ڈیمو کا انداز بدل سکتا ہوں؟</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">بالکل۔ ڈیمو جان بوجھ کر غیر جانبدار اور قابل تبدیل رکھا گیا ہے۔ اپنے ناظرین کے مطابق اپنے اوتار، جگہیں اور انداز استعمال کریں۔</p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">Basis کی فنڈنگ کیسے ہوتی ہے؟</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        کمیونٹی کے عطیات (OpenCollective) اور مشترکہ انفراسٹرکچر کی فنڈنگ کرنے والی کمپنیوں کے ذریعے۔ عطیات فی الحال ایک کل وقتی مینٹینر (Dooly) کی مدد کرتے ہیں۔
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">Basis کون چلاتا ہے؟</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        Basis کو <strong>the Pillars</strong> چلاتے ہیں، یعنی قابل اعتماد شراکت دار جو پروجیکٹ کو مرکوز اور ہم آہنگ رکھتے ہیں۔
+                    </p>
+                </details>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section id="cta" class="mx-auto mt-16 max-w-3xl text-center">
+            <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-8">
+                <h2 class="text-2xl font-bold">Basis کے ساتھ بنائیں</h2>
+                <p class="mt-3 text-gray-700 dark:text-gray-300">فریم ورک استعمال کریں۔ اپنی آزادی برقرار رکھیں۔ ہمارے ساتھ آگے بڑھیں۔</p>
+                <div class="mt-6 flex flex-wrap justify-center gap-3">
+                    <a href="https://github.com/BasisVR/basis" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-gray-900 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg hover:ring-2 hover:ring-brand focus:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+                       aria-label="Basis کی GitHub ریپوزٹری کھولیں">
+                        GitHub
+                    </a>
+                    <a href="https://docs.basisvr.org" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-gray-900 shadow ring-1 ring-gray-200 hover:bg-gray-50 dark:bg-white/10 dark:text-white dark:ring-white/10"
+                       aria-label="Basis کی دستاویزات پڑھیں">
+                        دستاویزات پڑھیں
+                    </a>
+                    <a href="https://opencollective.com/basis" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+                       aria-label="OpenCollective کے ذریعے Basis کی مدد کریں">
+                        Basis کی مدد کریں
+                    </a>
+                    <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+                       aria-label="Basis کے Discord میں شامل ہوں">
+                        Discord میں شامل ہوں
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mx-auto mt-16 max-w-5xl border-t border-gray-200 pt-6 text-sm text-gray-500 dark:border-white/10 dark:text-gray-400 text-center">
+            <p>&copy; <span id="year"></span> BasisVR۔ MIT لائسنس یافتہ۔</p>
+        </footer>
+    </div>
+
+    <!-- Footer Year -->
+    <script src="/footer.js" defer></script>
+    <!-- Flowbite -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js" defer></script>
+</body>
+</html>

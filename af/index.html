@@ -3,11 +3,11 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>BasisVR - Creator-First, Creative Freedom</title>
+    <title>BasisVR - Skepper eerste, kreatiewe vryheid</title>
 
-    <meta name="description" content="Basis lets you set up your own Social VR and Networked VR games with ease. MIT-licensed, open development, optional mods, and tools to equip VR creators." />
-    <meta property="og:title" content="BasisVR - Open-Source Social & Networked VR" />
-    <meta property="og:description" content="Set up your own Social VR and Networked VR games with ease." />
+    <meta name="description" content="Basis laat jou maklik jou eie sosiale VR- en netwerk-VR-speletjies opstel. MIT-gelisensieer, oop ontwikkeling, opsionele mods en gereedskap vir VR-skeppers." />
+    <meta property="og:title" content="BasisVR - Oopbron sosiale &amp; netwerk-VR" />
+    <meta property="og:description" content="Stel maklik jou eie sosiale VR- en netwerk-VR-speletjies op." />
     <meta property="og:image" content="https://basisvr.org/Images/basisdiscord2-og.jpg" />
     <meta name="theme-color" content="#ef1237" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#100f27" media="(prefers-color-scheme: dark)">
@@ -48,7 +48,7 @@
         <div class="flex items-center justify-between">
             <a href="/af/" class="inline-flex items-center gap-3">
                 <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
-                     alt="BasisVR Logo"
+                     alt="BasisVR-logo"
                      class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
                 <span class="font-semibold text-lg">BasisVR</span>
             </a>
@@ -76,23 +76,30 @@
                             <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31"/>
                         </svg>
                     </button>
-                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-32 text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
+                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-44 max-h-[70vh] overflow-y-auto text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
                         <div class="px-6 py-4">
-                            <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? ''    + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/'   )">English</a></div>
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/cn/')">简体中文</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/tw/')">繁體中文</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/es/')">Español</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/fr/')">Français</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/de/')">Deutsch</a></div> -->
-                            <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/ja/')">日本語</a></div>
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/ko' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/ko/')">한국어</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/pt/')">Português</a></div> -->
-                            <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/af/')">Afrikaans</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="en" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/')">English</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hans" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/cn/')">简体中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hant" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/tw/')">繁體中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es/')">Español</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es-MX" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es-mx' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es-mx/')">Español (México)</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="pt" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/pt/')">Português</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="fr" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/fr/')">Français</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="de" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/de/')">Deutsch</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="it" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/it' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/it/')">Italiano</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="nl" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/nl' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/nl/')">Nederlands</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ru" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ru' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ru/')">Русский</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ar" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ar' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ar/')">العربية</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="hi" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/hi' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/hi/')">हिन्दी</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="bn" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/bn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/bn/')">বাংলা</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ur" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ur' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ur/')">اردو</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ja" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ja/')">日本語</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="af" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/af/')">Afrikaans</a></div>
                         </div>
                         <div data-popper-arrow></div>
                     </div>
                     <a href="https://github.com/BasisVR/basis" target="_blank" class="ml-6 block text-gray-500 hover:text-gray-700">
-                        <span class="sr-only">BasisVR on GitHub</span>
+                        <span class="sr-only">BasisVR op GitHub</span>
                         <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                             <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
                         </svg>
@@ -104,10 +111,10 @@
         <!-- Hero -->
         <header class="mt-12 text-center">
             <h1 class="text-4xl font-extrabold sm:text-6xl">
-                <span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">Creator-First, Creative Freedom</span>
+                <span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">Skepper eerste, kreatiewe vryheid</span>
             </h1>
             <p class="mt-5 max-w-2xl mx-auto text-base text-gray-600 dark:text-gray-300">
-                <strong>Basis</strong> lets you set up your own VR games with ease.<br> Open-Source, under the MIT-License, it is designed for creators. Featuring strong systems for networking, user inputs and user presence.
+                <strong>Basis</strong> laat jou maklik jou eie VR-speletjies opstel.<br> Oopbron, onder die MIT-lisensie, en ontwerp vir skeppers. Met sterk stelsels vir netwerke, gebruikersinvoer en gebruikersteenwoordigheid.
             </p>
             <div class="mt-8 flex flex-wrap justify-center gap-3">
                 <a href="https://github.com/BasisVR/basis" target="_blank"
@@ -149,7 +156,7 @@
         <section class="mx-auto mt-14 max-w-5xl">
             <div class="relative overflow-hidden rounded-2xl ring-1 ring-black/10 dark:ring-white/10">
                 <img width="1280" height="640" decoding="async" loading="lazy" src="/Images/basisdiscord2.webp"
-                     alt="BasisVR Banner"
+                     alt="BasisVR-banier"
                      class="w-full object-cover" />
                 <div class="absolute inset-0 bg-gradient-to-t from-basisbg/70 to-transparent"></div>
             </div>
@@ -157,52 +164,52 @@
 
         <!-- Basis is a foundation for your VR project. -->
         <section id="sustainability" class="mx-auto mt-16 max-w-3xl">
-            <h2 class="text-3xl font-bold">Basis is the foundation for your VR project</h2>
+            <h2 class="text-3xl font-bold">Basis is die fondament vir jou VR-projek</h2>
             <p class="mt-4 text-gray-700 dark:text-gray-300">
-                If you have an idea for a VR application, but are overwhelmed by the massive amount of work it takes to support VR,
-                look no further. We cover all the basics for you: XR input, audio, player controller, networking, asset bundle loading, and more.
+                As jy 'n idee vir 'n VR-toepassing het, maar oorweldig voel deur die enorme hoeveelheid werk wat nodig is om VR te ondersteun,
+                hoef jy nie verder te soek nie. Ons dek al die basiese dinge vir jou: XR-invoer, klank, spelerbeheerder, netwerke, laai van asset bundles, en meer.
             </p>
         </section>
 
 
         <!-- Sustainability & Governance -->
         <section id="sustainability" class="mx-auto mt-16 max-w-3xl">
-            <h2 class="text-3xl font-bold">Sustainability & Governance</h2>
+            <h2 class="text-3xl font-bold">Volhoubaarheid &amp; bestuur</h2>
             <p class="mt-4 text-gray-700 dark:text-gray-300">
-                Basis survives thanks to a mix of <strong>community donations</strong> and <strong>collaborations with companies</strong>
-                who build products on top of the framework. By <strong>bundling funds from multiple organizations</strong>,
-                we tackle hard problems that benefit everyone. Some examples include work like integrating the <em>jiggle system</em> and <em>QUIC integration</em>.
+                Basis bestaan danksy 'n mengsel van <strong>gemeenskapskenkings</strong> en <strong>samewerking met maatskappye</strong>
+                wat produkte bo-op die raamwerk bou. Deur <strong>fondse van verskeie organisasies saam te voeg</strong>,
+                pak ons moeilike probleme aan wat almal bevoordeel. Voorbeelde sluit werk in soos die integrasie van die <em>jiggle-stelsel</em> en <em>QUIC-integrasie</em>.
             </p>
             <div class="mt-6 flex flex-wrap gap-3">
                 <a href="https://opencollective.com/basis" target="_blank"
                    class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
-                    Support via OpenCollective
+                    Ondersteun via OpenCollective
                 </a>
                 <a href="https://discord.gg/v6ve6WT562" target="_blank"
                    class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
-                    Join the Discord
+                    Sluit aan by die Discord
                 </a>
             </div>
         </section>
         <!-- Showcase -->
         <section class="mx-auto mt-20 max-w-5xl text-center">
-            <h2 class="text-3xl font-bold sm:text-4xl">Load Test Showcase</h2>
+            <h2 class="text-3xl font-bold sm:text-4xl">Lastoets-uitstalling</h2>
             <p class="mt-3 text-gray-600 dark:text-gray-400">
-                Join us weekly for our <strong>Talk & Test</strong> sessions - connect, create, and stress-test VR together.
+                Sluit weekliks by ons aan vir ons <strong>Talk &amp; Test</strong>-sessies: kom kuier, skep en druktoets VR saam.
             </p>
             <div class="mt-8 rounded-2xl overflow-hidden shadow-xl ring-1 ring-black/10 dark:ring-white/10">
                 <img width="1920" height="1080" decoding="async" loading="lazy" src="/Images/NameplateMassAmount.webp"
-                     alt="BasisVR Mass Load Test"
+                     alt="BasisVR massa-lastoets"
                      class="w-full object-cover aspect-video" />
             </div>
             <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">
-                We run load tests regularly on the Basis demo build to push limits and improve stability. join our discord for more information!
+                Ons voer gereeld lastoetse uit op die Basis-demobou om grense te verskuif en stabiliteit te verbeter. Sluit by ons Discord aan vir meer inligting!
             </figcaption>
         </section>
 
         <!-- Project Links -->
         <section class="mx-auto mt-16 max-w-4xl">
-            <h2 class="text-2xl font-semibold">Project Links</h2>
+            <h2 class="text-2xl font-semibold">Projekskakels</h2>
             <ul class="mt-6 grid gap-4 sm:grid-cols-2">
                 <li>
                     <a href="https://github.com/BasisVR/basis"
@@ -210,8 +217,8 @@
                         <div class="flex items-center gap-3">
                             <div class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-gray-900 text-white">💻</div>
                             <div class="min-w-0">
-                                <h3 class="font-semibold">GitHub Repository</h3>
-                                <p class="text-sm text-gray-600 dark:text-gray-400">Source, Issues, PRs, and Discussions.</p>
+                                <h3 class="font-semibold">GitHub-bewaarplek</h3>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Bronkode, issues, PRs en besprekings.</p>
                             </div>
                         </div>
                     </a>
@@ -223,8 +230,8 @@
                         <div class="flex items-center gap-3">
                             <div class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brand text-white">📘</div>
                             <div class="min-w-0">
-                                <h3 class="font-semibold">Documentation</h3>
-                                <p class="text-sm text-gray-600 dark:text-gray-400">Get started, API, Guides & Examples.</p>
+                                <h3 class="font-semibold">Dokumentasie</h3>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Aan die gang, API, gidse &amp; voorbeelde.</p>
                             </div>
                         </div>
                     </a>
@@ -237,7 +244,7 @@
                             <div class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-sky-500 text-white">🦋</div>
                             <div class="min-w-0">
                                 <h3 class="font-semibold">Bluesky</h3>
-                                <p class="text-sm text-gray-600 dark:text-gray-400">Updates and Community posts.</p>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Nuus en gemeenskapsplasings.</p>
                             </div>
                         </div>
                     </a>
@@ -250,7 +257,7 @@
                             <div class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-gray-900 text-white">𝕏</div>
                             <div class="min-w-0">
                                 <h3 class="font-semibold">Twitter</h3>
-                                <p class="text-sm text-gray-600 dark:text-gray-400">Short news & Release notes.</p>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Kort nuus &amp; vrystellingsnotas.</p>
                             </div>
                         </div>
                     </a>
@@ -262,8 +269,8 @@
                         <div class="flex items-center gap-3">
                             <div class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-600 text-white">💬</div>
                             <div class="min-w-0">
-                                <h3 class="font-semibold">Join the Basis Discord</h3>
-                                <p class="text-sm text-gray-600 dark:text-gray-400">Hang out with other VR creators, ask questions, and share what you are building.</p>
+                                <h3 class="font-semibold">Sluit aan by die Basis Discord</h3>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Kuier saam met ander VR-skeppers, vra vrae en deel waaraan jy bou.</p>
                             </div>
                         </div>
                     </a>
@@ -276,7 +283,7 @@
                             <div class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500 text-white">💰</div>
                             <div class="min-w-0">
                                 <h3 class="font-semibold">Open Collective</h3>
-                                <p class="text-sm text-gray-600 dark:text-gray-400">Support our Development.</p>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Ondersteun ons ontwikkeling.</p>
                             </div>
                         </div>
                     </a>
@@ -289,8 +296,8 @@
                         <div class="flex items-center gap-3">
                             <div class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-pink-600 text-white">🤝</div>
                             <div class="min-w-0">
-                                <h3 class="font-semibold">Funding & Support</h3>
-                                <p class="text-sm text-gray-600 dark:text-gray-400">Learn how you can contribute to BasisVR.</p>
+                                <h3 class="font-semibold">Befondsing &amp; ondersteuning</h3>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Leer hoe jy tot BasisVR kan bydra.</p>
                             </div>
                         </div>
                     </a>
@@ -303,8 +310,8 @@
                         <div class="flex items-center gap-3">
                             <div class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-white">✨</div>
                             <div class="min-w-0">
-                                <h3 class="font-semibold">Features</h3>
-                                <p class="text-sm text-gray-600 dark:text-gray-400">Explore built-in Systems & Capabilities.</p>
+                                <h3 class="font-semibold">Kenmerke</h3>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Verken ingeboude stelsels &amp; vermoëns.</p>
                             </div>
                         </div>
                     </a>
@@ -315,7 +322,7 @@
 
         <!-- Footer -->
         <footer class="mx-auto mt-16 max-w-7xl border-t border-gray-200 pt-6 text-sm text-gray-500 dark:border-white/10 dark:text-gray-400 text-center">
-            <p>&copy; <span id="year"></span> BasisVR. MIT Licensed.</p>
+            <p>&copy; <span id="year"></span> BasisVR. MIT-gelisensieer.</p>
         </footer>
     </div>
 

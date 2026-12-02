@@ -3,11 +3,11 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Basis Philosophy — Creator-First, Creative Freedom</title>
+    <title>Basis-filosofie: skepper eerste, kreatiewe vryheid</title>
 
-    <meta name="description" content="Basis is a creator-first, open-source VR framework focused on Creative Freedom. We aim to empower developers and communities to build without lock-in, and we’re transparent about what’s shipped today versus what’s in development." />
-    <meta property="og:title" content="Basis Philosophy — Creator-First, Creative Freedom VR Framework" />
-    <meta property="og:description" content="Basis is a framework, not a platform. Creator-first, freedom-focused, and honest about current capabilities and roadmap." />
+    <meta name="description" content="Basis is 'n oopbron-VR-raamwerk wat skeppers eerste stel en op kreatiewe vryheid fokus. Ons wil ontwikkelaars en gemeenskappe bemagtig om sonder lock-in te bou, en ons is deursigtig oor wat vandag gelewer is teenoor wat nog in ontwikkeling is." />
+    <meta property="og:title" content="Basis-filosofie: VR-raamwerk met skepper eerste en kreatiewe vryheid" />
+    <meta property="og:description" content="Basis is 'n raamwerk, nie 'n platform nie. Skepper eerste, gefokus op vryheid en eerlik oor huidige vermoëns en die padkaart." />
     <meta property="og:image" content="https://basisvr.org/Images/basisdiscord2-og.jpg" />
     <meta name="theme-color" content="#ef1237" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#100f27" media="(prefers-color-scheme: dark)">
@@ -48,7 +48,7 @@
         <div class="flex items-center justify-between">
             <a href="/af/" class="inline-flex items-center gap-3">
                 <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
-                     alt="BasisVR Logo"
+                     alt="BasisVR-logo"
                      class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
                 <span class="font-semibold text-lg">BasisVR</span>
             </a>
@@ -76,23 +76,30 @@
                             <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31"/>
                         </svg>
                     </button>
-                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-32 text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
+                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-44 max-h-[70vh] overflow-y-auto text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
                         <div class="px-6 py-4">
-                            <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? ''    + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/'   )">English</a></div>
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/cn/')">简体中文</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/tw/')">繁體中文</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/es/')">Español</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/fr/')">Français</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/de/')">Deutsch</a></div> -->
-                            <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/ja/')">日本語</a></div>
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/ko' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/ko/')">한국어</a></div> -->
-                            <!-- <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/pt/')">Português</a></div> -->
-                            <div class="px-2 py-1"><a href="javascript:void(0)" onclick="this.href=location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(cn|tw|es|fr|de|ja|ko|pt|af)\//, '/af/')">Afrikaans</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="en" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/')">English</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hans" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/cn/')">简体中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hant" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/tw/')">繁體中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es/')">Español</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es-MX" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es-mx' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es-mx/')">Español (México)</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="pt" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/pt/')">Português</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="fr" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/fr/')">Français</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="de" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/de/')">Deutsch</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="it" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/it' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/it/')">Italiano</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="nl" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/nl' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/nl/')">Nederlands</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ru" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ru' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ru/')">Русский</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ar" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ar' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ar/')">العربية</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="hi" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/hi' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/hi/')">हिन्दी</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="bn" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/bn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/bn/')">বাংলা</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ur" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ur' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ur/')">اردو</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ja" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ja/')">日本語</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="af" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/af/')">Afrikaans</a></div>
                         </div>
                         <div data-popper-arrow></div>
                     </div>
                     <a href="https://github.com/BasisVR/basis" target="_blank" class="ml-6 block text-gray-500 hover:text-gray-700">
-                        <span class="sr-only">BasisVR on GitHub</span>
+                        <span class="sr-only">BasisVR op GitHub</span>
                         <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                             <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
                         </svg>
@@ -106,38 +113,38 @@
         <!-- Header -->
         <header class="mt-12 text-center">
             <h1 class="text-4xl font-extrabold sm:text-6xl">
-                Basis Philosophy: <span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">Creator-First, Creative Freedom</span>
+                Basis-filosofie: <span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">skepper eerste, kreatiewe vryheid</span>
             </h1>
             <p class="mt-5 max-w-2xl mx-auto text-base text-gray-600 dark:text-gray-300">
-                Basis is a <strong>framework</strong>, not a platform. We aim to put powerful VR building blocks in everyone’s hands without lock-in.
+                Basis is 'n <strong>raamwerk</strong>, nie 'n platform nie. Ons wil kragtige VR-boustene in almal se hande sit, sonder lock-in.
             </p>
         </header>
 
         <!-- What is Basis -->
         <section id="what-is-basis" class="mx-auto mt-12 max-w-3xl">
             <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
-                <h2 class="text-2xl font-bold">What is Basis?</h2>
+                <h2 class="text-2xl font-bold">Wat is Basis?</h2>
                 <p class="mt-3 text-gray-700 dark:text-gray-300">
-                    <strong>Basis is a foundation for your VR project.</strong>
+                    <strong>Basis is 'n fondament vir jou VR-projek.</strong>
                 </p>
                 <p class="mt-3 text-gray-700 dark:text-gray-300">
-                    If you have an idea for a VR application but are overwhelmed by the massive amount of work it takes to support VR, look no further.
-                    We cover the basics for you: XR input, audio, player controller, networking, asset bundle loading, and more.
+                    As jy 'n idee vir 'n VR-toepassing het, maar oorweldig voel deur die enorme hoeveelheid werk wat nodig is om VR te ondersteun, hoef jy nie verder te soek nie.
+                    Ons dek die basiese dinge vir jou: XR-invoer, klank, spelerbeheerder, netwerke, laai van asset bundles, en meer.
                 </p>
                 <ul class="mt-4 space-y-2 text-gray-700 dark:text-gray-300 list-disc pl-5">
-                    <li><strong>Making a game?</strong> Focus on art and gameplay.</li>
-                    <li><strong>Hosting an event?</strong> Design the venue and the flow.</li>
-                    <li><strong>Have an idea but overwhelmed by VR plumbing?</strong> Use Basis as the starting point.</li>
+                    <li><strong>Maak jy 'n speletjie?</strong> Fokus op kuns en spelverloop.</li>
+                    <li><strong>Bied jy 'n geleentheid aan?</strong> Ontwerp die venue en die vloei.</li>
+                    <li><strong>Het jy 'n idee, maar oorweldig deur die VR-loodgieterswerk?</strong> Gebruik Basis as beginpunt.</li>
                 </ul>
                 <details class="mt-5 group">
-                    <summary class="cursor-pointer font-semibold text-gray-900 dark:text-gray-100">Technically…</summary>
+                    <summary class="cursor-pointer font-semibold text-gray-900 dark:text-gray-100">Tegnies gesproke…</summary>
                     <div class="mt-3 text-gray-700 dark:text-gray-300 space-y-3">
-                        <p><strong>Framework</strong> = a set of Unity/C# libraries and a demo showing how components fit together. Built with URP, targeting IL2CPP.</p>
-                        <p>It focuses on the three building blocks of good VR:</p>
+                        <p><strong>Raamwerk</strong> = 'n stel Unity/C#-biblioteke en 'n demo wat wys hoe komponente inmekaar pas. Gebou met URP, gemik op IL2CPP.</p>
+                        <p>Dit fokus op die drie boustene van goeie VR:</p>
                         <ol class="list-decimal pl-5 space-y-1">
-                            <li><strong>Presence</strong> — feeling like you exist in a space.</li>
-                            <li><strong>Spatialization</strong> — your actions affect objects in physical space.</li>
-                            <li><strong>Embodiment</strong> — a tight, continuous loop between your body and its representation.</li>
+                            <li><strong>Teenwoordigheid</strong>: die gevoel dat jy in 'n ruimte bestaan.</li>
+                            <li><strong>Ruimtelikheid</strong>: jou aksies beïnvloed voorwerpe in die fisiese ruimte.</li>
+                            <li><strong>Beliggaming</strong>: 'n stywe, deurlopende lus tussen jou liggaam en die voorstelling daarvan.</li>
                         </ol>
                     </div>
                 </details>
@@ -146,84 +153,84 @@
 
         <!-- Sustainability & Governance -->
         <section id="sustainability" class="mx-auto mt-16 max-w-3xl">
-            <h2 class="text-3xl font-bold">Sustainability & Governance</h2>
+            <h2 class="text-3xl font-bold">Volhoubaarheid &amp; bestuur</h2>
             <p class="mt-4 text-gray-700 dark:text-gray-300">
-                Basis survives thanks to a mix of <strong>community donations</strong> and <strong>collaborations with companies</strong>
-                who build products on top of the framework. By <strong>bundling funds from multiple organizations</strong>,
-                we tackle hard problems that benefit everyone: examples include work like the <em>jiggle system</em> and <em>QUIC integration</em>.
+                Basis bestaan danksy 'n mengsel van <strong>gemeenskapskenkings</strong> en <strong>samewerking met maatskappye</strong>
+                wat produkte bo-op die raamwerk bou. Deur <strong>fondse van verskeie organisasies saam te voeg</strong>,
+                pak ons moeilike probleme aan wat almal bevoordeel, byvoorbeeld werk soos die <em>jiggle-stelsel</em> en <em>QUIC-integrasie</em>.
             </p>
             <p class="mt-4 text-gray-700 dark:text-gray-300">
-                Today, <strong>Dooly works full-time on Basis</strong>, and donations directly support their livelihood and the project’s momentum.
+                Tans <strong>werk Dooly voltyds aan Basis</strong>, en skenkings ondersteun direk hul lewensbestaan en die projek se momentum.
             </p>
             <p class="mt-4 text-gray-700 dark:text-gray-300">
-                Basis is operated by <strong>the Pillars</strong>, trusted contributors who keep the effort on the narrow straight,
-                ensuring the project stays aligned and does not get derailed.
+                Basis word bedryf deur <strong>die Pilare</strong>, betroubare bydraers wat die werk op die regte pad hou
+                en verseker dat die projek in lyn bly en nie ontspoor nie.
             </p>
             <div class="mt-6 flex flex-wrap gap-3">
                 <a href="https://opencollective.com/basis" target="_blank"
                    class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
-                    Support via OpenCollective
+                    Ondersteun via OpenCollective
                 </a>
                 <a href="https://discord.gg/v6ve6WT562" target="_blank"
                    class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
-                    Join the Discord
+                    Sluit aan by die Discord
                 </a>
             </div>
         </section>
 
         <!-- Why Basis vs. Toolkits -->
         <section id="why-basis" class="mx-auto mt-12 max-w-3xl">
-            <h2 class="text-3xl font-bold">Why Basis over another XR toolkit?</h2>
+            <h2 class="text-3xl font-bold">Hoekom Basis bo 'n ander XR-toolkit?</h2>
             <div class="mt-6 grid gap-5">
                 <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
-                    <h3 class="text-xl font-semibold">Networked and Multi-user Capable by Design</h3>
+                    <h3 class="text-xl font-semibold">Van die begin af ontwerp vir netwerke en meerdere gebruikers</h3>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        Not every project needs to be designed with multiplayer in mind, but every project that transitions
-                        from a standalone to a networked experience can benefit from having networked primitives available
-                        to them from the start. <strong>Basis offers best-in-class networking support</strong>, so you don’t
-                        have to stitch together disparate systems.
+                        Nie elke projek hoef met multispeler in gedagte ontwerp te word nie, maar elke projek wat oorgaan
+                        van 'n alleenstaande na 'n genetwerkte ervaring baat daarby om van die begin af
+                        genetwerkte primitiewe beskikbaar te hê. <strong>Basis bied voortreflike netwerkondersteuning</strong>, sodat jy nie
+                        uiteenlopende stelsels aanmekaar hoef te las nie.
                     </p>
                 </article>
                 <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
-                    <h3 class="text-xl font-semibold">Our XR System</h3>
+                    <h3 class="text-xl font-semibold">Ons XR-stelsel</h3>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        We are designing towards more modularity, but stand strongly behind our own XR system over alternatives
-                        such as XR Interaction Toolkit. It’s built with real, hard-won experience from testing against a wide
-                        range of hardware.
+                        Ons ontwerp na meer modulariteit toe, maar staan sterk agter ons eie XR-stelsel bo alternatiewe
+                        soos XR Interaction Toolkit. Dit is gebou met werklike, swaarverdiende ervaring van toetse op 'n wye
+                        reeks hardeware.
                     </p>
                 </article>
                 <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 shadow-soft p-6">
-                    <h3 class="text-xl font-semibold">Modularity: In Development</h3>
+                    <h3 class="text-xl font-semibold">Modulariteit: in ontwikkeling</h3>
                     <p class="mt-2 text-amber-900 dark:text-amber-100">
-                        We want Basis to be modular so teams can adopt individual parts (e.g., networking, embodiment) alongside
-                        other stacks. <strong>This is a roadmap goal, not fully realized yet.</strong>
+                        Ons wil hê Basis moet modulêr wees sodat spanne individuele dele (bv. netwerke, beliggaming) saam met
+                        ander stacks kan gebruik. <strong>Dit is 'n padkaartdoelwit, nog nie ten volle verwesenlik nie.</strong>
                     </p>
                 </article>
                 <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
-                    <h3 class="text-xl font-semibold">Presence, Spatialization, Embodiment</h3>
+                    <h3 class="text-xl font-semibold">Teenwoordigheid, ruimtelikheid, beliggaming</h3>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        The usual stack available to VR developers focuses on wiring up controllers, but offers very little direct
-                        help to fully realize virtual environments.
+                        Die gewone stack wat VR-ontwikkelaars tot hul beskikking het, fokus op die bedrading van beheerders, maar bied baie min direkte
+                        hulp om virtuele omgewings ten volle te verwesenlik.
                     </p>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        We offer tools to help unify the next layer of VR interaction. Concretely this means we provide an
-                        <strong>avatar system</strong> and <strong>object interaction system</strong> as basic building blocks
-                        for the VR experience.
+                        Ons bied gereedskap om die volgende laag van VR-interaksie te verenig. Konkreet beteken dit dat ons 'n
+                        <strong>avatarstelsel</strong> en <strong>voorwerpinteraksiestelsel</strong> as basiese boustene
+                        vir die VR-ervaring verskaf.
                     </p>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        In essence, we frame this value in terms of three things we feel are necessary for virtual environments:
+                        In wese beskou ons hierdie waarde in terme van drie dinge wat ons as noodsaaklik vir virtuele omgewings ag:
                     </p>
                     <ol class="list-decimal pl-5 space-y-1 text-gray-700 dark:text-gray-300">
-                        <li><strong>Presence</strong> — feeling like you exist in a space.</li>
-                        <li><strong>Spatialization</strong> — your actions affect objects in physical space.</li>
-                        <li><strong>Embodiment</strong> — a tight, continuous loop between your body and its representation.</li>
+                        <li><strong>Teenwoordigheid</strong>: die gevoel dat jy in 'n ruimte bestaan.</li>
+                        <li><strong>Ruimtelikheid</strong>: jou aksies beïnvloed voorwerpe in die fisiese ruimte.</li>
+                        <li><strong>Beliggaming</strong>: 'n stywe, deurlopende lus tussen jou liggaam en die voorstelling daarvan.</li>
                     </ol>
                 </article>
                 <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
-                    <h3 class="text-xl font-semibold">Creative Freedom & Openness</h3>
+                    <h3 class="text-xl font-semibold">Kreatiewe vryheid &amp; oopheid</h3>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        Our north star is maximizing creator agency and freedom. We are committed to remaining open-source and
-                        unrestricted: we want to enable people to build to the limits of their imagination.
+                        Ons noordster is om skeppers se seggenskap en vryheid te maksimeer. Ons is daartoe verbind om oopbron en
+                        onbeperk te bly: ons wil mense in staat stel om tot by die grense van hul verbeelding te bou.
                     </p>
                 </article>
             </div>
@@ -231,39 +238,39 @@
 
         <!-- Principles -->
         <section id="principles" class="mx-auto mt-16 max-w-3xl">
-            <h2 class="text-3xl font-bold">Principles</h2>
+            <h2 class="text-3xl font-bold">Beginsels</h2>
             <div class="mt-6 grid gap-5">
                 <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
-                    <h3 class="text-xl font-semibold">1) Creator-First</h3>
+                    <h3 class="text-xl font-semibold">1) Skepper eerste</h3>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        Basis reduces foundational lift so you can spend time on craft, not scaffolding.
+                        Basis verminder die grondwerk sodat jy tyd aan vakmanskap kan bestee, nie aan steierwerk nie.
                     </p>
                 </article>
 
                 <!-- Principle #2 updated previously -->
                 <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
-                    <h3 class="text-xl font-semibold">2) Creative Freedom by Design</h3>
+                    <h3 class="text-xl font-semibold">2) Kreatiewe vryheid deur ontwerp</h3>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        We’re building Basis to maximize creative freedom. By keeping the framework open and moving toward modular boundaries,
-                        we empower developers and communities to build without lock-in or creative compromise.
+                        Ons bou Basis om kreatiewe vryheid te maksimeer. Deur die raamwerk oop te hou en na modulêre grense te beweeg,
+                        bemagtig ons ontwikkelaars en gemeenskappe om te bou sonder lock-in of kreatiewe kompromie.
                     </p>
                 </article>
 
                 <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
-                    <h3 class="text-xl font-semibold">3) Communication is Expression</h3>
+                    <h3 class="text-xl font-semibold">3) Kommunikasie is uitdrukking</h3>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        The future of VR isn't <b>just</b> about the enabling technology.
-                        Immersive and interesting experiences are better when they are experienced with other people. To that end, we provide not just the the mechanisms to create or consume these experiences, but to share them as well.
+                        Die toekoms van VR gaan nie <b>net</b> oor die tegnologie wat dit moontlik maak nie.
+                        Meesleurende en interessante ervarings is beter wanneer hulle saam met ander mense beleef word. Daarom bied ons nie net die meganismes om hierdie ervarings te skep of te gebruik nie, maar ook om hulle te deel.
                     </p>
                 </article>
 
                 <!-- Principle #4 updated -->
                 <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
-                    <h3 class="text-xl font-semibold">4) Framework, Not Platform</h3>
+                    <h3 class="text-xl font-semibold">4) Raamwerk, nie platform nie</h3>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        Basis is not a Social VR platform. It includes useful primitives, but the core project is not intended to
-                        create the sort of scalable social infrastructure that Social VR platforms require. It does not specifically
-                        obstruct creators who wish to create their own, but the project itself ships <em>frameworks and demos</em>.
+                        Basis is nie 'n sosiale VR-platform nie. Dit sluit nuttige primitiewe in, maar die kernprojek is nie bedoel om
+                        die soort skaalbare sosiale infrastruktuur te skep wat sosiale VR-platforms vereis nie. Dit verhinder nie spesifiek
+                        skeppers wat hul eie wil skep nie, maar die projek self lewer <em>raamwerke en demo's</em>.
                     </p>
                 </article>
             </div>
@@ -271,41 +278,41 @@
 
         <!-- Community Feedback / Testimonials -->
         <section id="community-feedback" class="mx-auto mt-16 max-w-3xl">
-            <h2 class="text-3xl font-bold">Community Feedback We Embrace</h2>
+            <h2 class="text-3xl font-bold">Gemeenskapsterugvoer wat ons omarm</h2>
             <div class="mt-6 space-y-5">
                 <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
                     <blockquote class="text-gray-800 dark:text-gray-200 italic">
-                        “If you want to appeal beyond a niche, you need brand-conscious messaging… the future of VR is social and cultural.”
+                        “As jy verder as 'n nis wil aanklank vind, het jy handelsmerkbewuste boodskappe nodig… die toekoms van VR is sosiaal en kultureel.”
                     </blockquote>
-                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">— Feedback informing our external posture</figcaption>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">Terugvoer wat ons eksterne houding vorm</figcaption>
                 </figure>
 
                 <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
                     <blockquote class="text-gray-800 dark:text-gray-200 italic">
-                        “It’s okay to be truthful about one’s role. Your product can be good for the industry and still compete for developer attention.”
+                        “Dit is reg om eerlik te wees oor jou rol. Jou produk kan goed vir die bedryf wees en steeds om ontwikkelaars se aandag meeding.”
                     </blockquote>
-                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">— Feedback informing our authenticity on competition</figcaption>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">Terugvoer wat ons egtheid oor mededinging vorm</figcaption>
                 </figure>
 
                 <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
                     <blockquote class="text-gray-800 dark:text-gray-200 italic">
-                        “People think Basis is a platform because tests run on servers. Keep a hard focus on it being a framework.”
+                        “Mense dink Basis is 'n platform omdat toetse op bedieners loop. Hou 'n skerp fokus daarop dat dit 'n raamwerk is.”
                     </blockquote>
-                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">— Feedback clarifying our positioning</figcaption>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">Terugvoer wat ons posisionering verduidelik</figcaption>
                 </figure>
 
                 <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
                     <blockquote class="text-gray-800 dark:text-gray-200 italic">
-                        “Basis should stay a framework—what creators need most are tools.”
+                        “Basis moet 'n raamwerk bly; wat skeppers die meeste nodig het, is gereedskap.”
                     </blockquote>
-                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">— Feedback prioritizing creator tools over platformization</figcaption>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">Terugvoer wat skeppersgereedskap bo platformvorming stel</figcaption>
                 </figure>
 
                 <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
                     <blockquote class="text-gray-800 dark:text-gray-200 italic">
-                        “Basis should always be easy for users to get their avatars in.”
+                        “Dit moet altyd vir gebruikers maklik wees om hul avatars in Basis te kry.”
                     </blockquote>
-                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">— Feedback emphasizing accessibility for creators and players</figcaption>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">Terugvoer wat toeganklikheid vir skeppers en spelers beklemtoon</figcaption>
                 </figure>
             </div>
         </section>
@@ -314,56 +321,56 @@
 
         <!-- Scope Separation -->
         <section id="scope-separation" class="mx-auto mt-16 max-w-3xl">
-            <h2 class="text-3xl font-bold">What We Ship (and Why It’s Separate)</h2>
+            <h2 class="text-3xl font-bold">Wat ons lewer (en hoekom dit apart is)</h2>
             <div class="mt-6 grid gap-5">
                 <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
                     <h3 class="font-semibold text-xl">Basis Framework</h3>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        Unity/C# libraries (MIT) that provide networking, embodiment, spatialization, and core VR utilities.
-                        Intended to become <strong>increasingly unopinionated</strong> over time.
+                        Unity/C#-biblioteke (MIT) wat netwerke, beliggaming, ruimtelikheid en kern-VR-hulpmiddels verskaf.
+                        Bedoel om mettertyd <strong>al hoe minder voorskriftelik</strong> te word.
                     </p>
                 </div>
                 <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
-                    <h3 class="font-semibold text-xl">Showroom (Example Demo) — <span class="font-normal">Planned</span></h3>
+                    <h3 class="font-semibold text-xl">Showroom (voorbeelddemo): <span class="font-normal">beplan</span></h3>
                     <p class="mt-2 text-amber-900 dark:text-amber-100">
-                        A neutral example scene showcasing usable features (spawning props, sync’d interactions, avatar basics)
-                        for museums, dataviz, theater, enterprise, and “serious” applications. <strong>In development.</strong>
+                        'n Neutrale voorbeeldtoneel wat bruikbare kenmerke uitstal (props laat verskyn, gesinchroniseerde interaksies, avatar-basiese dinge)
+                        vir museums, datavisualisering, teater, ondernemings en „ernstige” toepassings. <strong>In ontwikkeling.</strong>
                     </p>
                 </div>
                 <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
-                    <h3 class="font-semibold text-xl">Community Testbed — <span class="font-normal">Planned</span></h3>
+                    <h3 class="font-semibold text-xl">Gemeenskapstoetsbed: <span class="font-normal">beplan</span></h3>
                     <p class="mt-2 text-amber-900 dark:text-amber-100">
-                        An experimental client we’ll use to collaborate and strain-test features (successor to today’s ad-hoc tests).
-                        <em>Not</em> the public-facing showcase, and may change rapidly. <strong>In development.</strong>
+                        'n Eksperimentele kliënt wat ons sal gebruik om saam te werk en kenmerke te druktoets (opvolger van vandag se ad hoc-toetse).
+                        <em>Nie</em> die openbare uitstalling nie, en dit kan vinnig verander. <strong>In ontwikkeling.</strong>
                     </p>
                 </div>
             </div>
             <p class="mt-5 text-sm text-gray-600 dark:text-gray-400">
-                We may split code into distinct repositories for clarity (Framework ↔ Showroom ↔ Testbed) while keeping example/demo code easy to find.
+                Ons kan kode in aparte bewaarplekke verdeel vir duidelikheid (Framework ↔ Showroom ↔ Testbed), terwyl voorbeeld- en demokode maklik vindbaar bly.
             </p>
         </section>
 
         <!-- Developer Experience -->
         <section id="dev-experience" class="mx-auto mt-16 max-w-3xl">
-            <h2 class="text-3xl font-bold">Developer Experience: Our Commitments</h2>
+            <h2 class="text-3xl font-bold">Ontwikkelaarservaring: ons verbintenisse</h2>
             <div class="mt-6 grid gap-5">
                 <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 shadow-soft p-6">
-                    <h3 class="text-xl font-semibold">Example Scenes (Planned)</h3>
+                    <h3 class="text-xl font-semibold">Voorbeeldtonele (beplan)</h3>
                     <ul class="mt-2 list-disc pl-5 text-amber-900 dark:text-amber-100 space-y-1">
-                        <li><strong>Showroom scene:</strong> vanilla props (e.g., car, robots), conservative defaults, multi-user basics.</li>
-                        <li><strong>Feature tour:</strong> presence, interaction, networking, basic UI, spawn/despawn.</li>
+                        <li><strong>Showroom-toneel:</strong> gewone props (bv. motor, robotte), konserwatiewe verstekwaardes, basiese meergebruikerfunksies.</li>
+                        <li><strong>Kenmerktoer:</strong> teenwoordigheid, interaksie, netwerke, basiese UI, spawn/despawn.</li>
                     </ul>
                 </div>
                 <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 shadow-soft p-6">
-                    <h3 class="text-xl font-semibold">“5-Minute Run” Quickstart (In Development)</h3>
+                    <h3 class="text-xl font-semibold">„5-minute-loop” vinnige begin (in ontwikkeling)</h3>
                     <p class="mt-2 text-amber-900 dark:text-amber-100">
-                        A short doc that gets you from clone → open project → press Play in an example scene with callouts on where the magic lives.
+                        'n Kort dokument wat jou van kloon → projek oopmaak → Play druk in 'n voorbeeldtoneel neem, met aantekeninge oor waar die towerkrag sit.
                     </p>
                 </div>
                 <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 shadow-soft p-6">
-                    <h3 class="text-xl font-semibold">Modular Packages (Roadmap)</h3>
+                    <h3 class="text-xl font-semibold">Modulêre pakkette (padkaart)</h3>
                     <p class="mt-2 text-amber-900 dark:text-amber-100">
-                        We aim to ship Basis modules as Unity packages so you can adopt parts (e.g., networking) without pulling in the whole stack.
+                        Ons beoog om Basis-modules as Unity-pakkette te lewer sodat jy dele (bv. netwerke) kan gebruik sonder om die hele stack in te trek.
                     </p>
                 </div>
             </div>
@@ -371,42 +378,42 @@
 
         <!-- What Makes Basis Awesome -->
         <section id="awesome" class="mx-auto mt-16 max-w-3xl">
-            <h2 class="text-3xl font-bold">What Makes Basis Awesome</h2>
+            <h2 class="text-3xl font-bold">Wat Basis wonderlik maak</h2>
             <div class="mt-6 space-y-5">
 
                 <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
-                    <h3 class="text-xl font-semibold">Whitelabel & Self-Hostable</h3>
+                    <h3 class="text-xl font-semibold">Whitelabel &amp; self-gehuisves</h3>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        Basis is a <strong>whitelabel, self-hostable VR framework</strong> built for flexibility.
-                        You can fully rebrand and customize it into your own dedicated VR space, whether that’s
-                        a cozy single venue for social hangouts or a large-scale multiplayer world.
-                        Player assets remain compatible across instances, giving developers the tools
-                        to launch thriving, interconnected creative ecosystems.
+                        Basis is 'n <strong>whitelabel VR-raamwerk wat jy self kan huisves</strong>, gebou vir buigsaamheid.
+                        Jy kan dit volledig herbrandmerk en aanpas tot jou eie toegewyde VR-ruimte, of dit nou
+                        'n gesellige enkele venue vir sosiale kuier is of 'n grootskaalse multispelerwêreld.
+                        Spelers se bates bly versoenbaar oor instansies heen, wat ontwikkelaars die gereedskap gee
+                        om florerende, onderling gekoppelde kreatiewe ekosisteme te begin.
                     </p>
                 </article>
 
                 <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
-                    <h3 class="text-xl font-semibold">Proven Scale</h3>
+                    <h3 class="text-xl font-semibold">Bewese skaal</h3>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        Basis has already shown <strong>high concurrency performance</strong> in single-instance
-                        environments through extensive community load testing. Ongoing stress sessions
-                        ensure we continue to raise the bar for what’s possible in networked VR.
+                        Basis het reeds <strong>hoë gelyktydigheidswerkverrigting</strong> in enkel-instansie-
+                        omgewings getoon deur uitgebreide lastoetse deur die gemeenskap. Deurlopende druksessies
+                        verseker dat ons die lat bly lig vir wat moontlik is in genetwerkte VR.
                     </p>
                 </article>
 
                 <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
-                    <h3 class="text-xl font-semibold">Community Events & Load Tests</h3>
+                    <h3 class="text-xl font-semibold">Gemeenskapsgeleenthede &amp; lastoetse</h3>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        Our <strong>chat-and-chill load tests</strong> bring together developers, creators,
-                        and curious explorers to socialize, collaborate, and push concurrency limits.
-                        These events are equal parts fun and crucial for stress-testing Basis at scale,
-                        helping us prepare for the next generation of networked VR.
+                        Ons <strong>kuier-en-ontspan-lastoetse</strong> bring ontwikkelaars, skeppers
+                        en nuuskierige verkenners bymekaar om te sosialiseer, saam te werk en gelyktydigheidsgrense te verskuif.
+                        Hierdie geleenthede is ewe veel pret en noodsaaklik om Basis op skaal te druktoets,
+                        en help ons om voor te berei vir die volgende generasie genetwerkte VR.
                     </p>
                     <p class="mt-3 text-gray-700 dark:text-gray-300">
-                        Interested in joining? <strong>Basis isn’t publicly available on Steam yet</strong>,
-                        but you can request a key from our admin team in Discord. Once approved, download
-                        the Basis project on Steam and connect with our community for onboarding, support,
-                        and avatar porting assistance for Unity-based assets.
+                        Lus om aan te sluit? <strong>Basis is nog nie publiek op Steam beskikbaar nie</strong>,
+                        maar jy kan 'n sleutel by ons adminspan op Discord aanvra. Sodra dit goedgekeur is, laai
+                        die Basis-projek op Steam af en skakel met ons gemeenskap vir inwerking, ondersteuning
+                        en hulp met die oordra van avatars vir Unity-gebaseerde bates.
                     </p>
                 </article>
 
@@ -415,24 +422,24 @@
 
         <!-- Rising Tide Lifts All Boats -->
         <section id="open-infra" class="mx-auto mt-16 max-w-3xl">
-            <h2 class="text-3xl font-bold">Rising Tide Lifts All Boats</h2>
+            <h2 class="text-3xl font-bold">'n Stygende gety lig alle bote</h2>
             <div class="mt-6 grid gap-5">
                 <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
-                    <h3 class="text-xl font-semibold">No Vendor Lock-In</h3>
+                    <h3 class="text-xl font-semibold">Geen vendor lock-in nie</h3>
                     <p class="mt-2 text-gray-700 dark:text-gray-300">
-                        Our intent is to avoid centralized chokepoints. You should be able to host your own services and choose discovery approaches that fit your needs.
+                        Ons doel is om gesentraliseerde knelpunte te vermy. Jy behoort jou eie dienste te kan huisves en ontdekkingsbenaderings te kies wat by jou behoeftes pas.
                     </p>
                 </article>
                 <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
-                    <h3 class="text-xl font-semibold">Federated Discovery (Experimental / Contrib)</h3>
+                    <h3 class="text-xl font-semibold">Gefedereerde ontdekking (eksperimenteel / contrib)</h3>
                     <p class="mt-2 text-amber-900 dark:text-amber-100">
-                        We’re exploring discovery with other <em>contrib</em> files and community input. The long-term direction is federation and shared aggregation—<strong>work in progress</strong>.
+                        Ons verken ontdekking met ander <em>contrib</em>-lêers en gemeenskapsinsette. Die langtermynrigting is federasie en gedeelde samevoeging: <strong>werk aan die gang</strong>.
                     </p>
                 </article>
                 <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
-                    <h3 class="text-xl font-semibold">Interoperability & Clear Boundaries (Future)</h3>
+                    <h3 class="text-xl font-semibold">Interoperabiliteit &amp; duidelike grense (toekoms)</h3>
                     <p class="mt-2 text-amber-900 dark:text-amber-100">
-                        Our goal is documented protocols and minimal client assumptions so different apps can participate. <strong>Aspirational; not fully implemented.</strong>
+                        Ons doel is gedokumenteerde protokolle en minimale kliëntaannames sodat verskillende toepassings kan deelneem. <strong>'n Aspirasie; nog nie ten volle geïmplementeer nie.</strong>
                     </p>
                 </article>
             </div>
@@ -440,24 +447,24 @@
 
         <!-- Positioning & Scope -->
         <section id="positioning" class="mx-auto mt-16 max-w-3xl">
-            <h2 class="text-3xl font-bold">Positioning & Scope</h2>
+            <h2 class="text-3xl font-bold">Posisionering &amp; omvang</h2>
             <div class="mt-6 grid gap-5 sm:grid-cols-2">
                 <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
-                    <h3 class="font-semibold">What Basis Is</h3>
+                    <h3 class="font-semibold">Wat Basis is</h3>
                     <ul class="mt-3 text-gray-700 dark:text-gray-300 space-y-2 list-disc pl-5">
-                        <li>A Unity/C# framework with libraries and a demo</li>
-                        <li>Bootstraps presence, spatialization, embodiment</li>
-                        <li>MIT-licensed, open development</li>
-                        <li>Usable to build games, events, tools or a platform</li>
+                        <li>'n Unity/C#-raamwerk met biblioteke en 'n demo</li>
+                        <li>Lê die grondslag vir teenwoordigheid, ruimtelikheid, beliggaming</li>
+                        <li>MIT-gelisensieer, oop ontwikkeling</li>
+                        <li>Bruikbaar om speletjies, geleenthede, gereedskap of 'n platform te bou</li>
                     </ul>
                 </div>
                 <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
-                    <h3 class="font-semibold">What Basis Is Not</h3>
+                    <h3 class="font-semibold">Wat Basis nie is nie</h3>
                     <ul class="mt-3 text-gray-700 dark:text-gray-300 space-y-2 list-disc pl-5">
-                        <li>Not a Social VR platform or “world”</li>
-                        <li>Not a walled garden or app store</li>
-                        <li>Not a fixed aesthetic</li>
-                        <li>Not a promise to replace your community strategy</li>
+                        <li>Nie 'n sosiale VR-platform of „wêreld” nie</li>
+                        <li>Nie 'n ommuurde tuin of toepassingswinkel nie</li>
+                        <li>Nie 'n vaste estetika nie</li>
+                        <li>Nie 'n belofte om jou gemeenskapstrategie te vervang nie</li>
                     </ul>
                 </div>
             </div>
@@ -465,32 +472,32 @@
 
         <!-- FAQ -->
         <section id="faq" class="mx-auto mt-16 max-w-3xl">
-            <h2 class="text-3xl font-bold">FAQ</h2>
+            <h2 class="text-3xl font-bold">Algemene vrae</h2>
             <div class="mt-6 divide-y divide-gray-200/70 dark:divide-white/10 rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft">
                 <details class="p-5">
-                    <summary class="cursor-pointer font-semibold">Is Basis a platform?</summary>
-                    <p class="mt-3 text-gray-700 dark:text-gray-300">No. Basis is a <strong>framework</strong>, a set of libraries and a demo you can extend. You can build a platform with it, but Basis itself does not operate one.</p>
+                    <summary class="cursor-pointer font-semibold">Is Basis 'n platform?</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">Nee. Basis is 'n <strong>raamwerk</strong>, 'n stel biblioteke en 'n demo wat jy kan uitbrei. Jy kan 'n platform daarmee bou, maar Basis bedryf self nie een nie.</p>
                 </details>
                 <details class="p-5">
-                    <summary class="cursor-pointer font-semibold">Do you support XR ITK?</summary>
+                    <summary class="cursor-pointer font-semibold">Ondersteun julle XR ITK?</summary>
                     <p class="mt-3 text-gray-700 dark:text-gray-300">
-                        We currently recommend our own XR system as the default. Broader modularity to mix-and-match with other stacks is a <strong>roadmap goal</strong>.
+                        Ons beveel tans ons eie XR-stelsel as verstek aan. Breër modulariteit om met ander stacks te meng en pas, is 'n <strong>padkaartdoelwit</strong>.
                     </p>
                 </details>
                 <details class="p-5">
-                    <summary class="cursor-pointer font-semibold">Can I replace the demo aesthetics?</summary>
-                    <p class="mt-3 text-gray-700 dark:text-gray-300">Absolutely. The demo is intentionally neutral and swappable. Use your own avatars, spaces, and style to match your audience.</p>
+                    <summary class="cursor-pointer font-semibold">Kan ek die demo se estetika vervang?</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">Beslis. Die demo is doelbewus neutraal en uitruilbaar. Gebruik jou eie avatars, ruimtes en styl om by jou gehoor te pas.</p>
                 </details>
                 <details class="p-5">
-                    <summary class="cursor-pointer font-semibold">How is Basis funded?</summary>
+                    <summary class="cursor-pointer font-semibold">Hoe word Basis befonds?</summary>
                     <p class="mt-3 text-gray-700 dark:text-gray-300">
-                        Through community donations (OpenCollective) and companies funding shared infrastructure. Donations currently support a full-time maintainer (Dooly).
+                        Deur gemeenskapskenkings (OpenCollective) en maatskappye wat gedeelde infrastruktuur befonds. Skenkings ondersteun tans 'n voltydse onderhouer (Dooly).
                     </p>
                 </details>
                 <details class="p-5">
-                    <summary class="cursor-pointer font-semibold">Who runs Basis?</summary>
+                    <summary class="cursor-pointer font-semibold">Wie bedryf Basis?</summary>
                     <p class="mt-3 text-gray-700 dark:text-gray-300">
-                        Basis is operated by <strong>the Pillars</strong>, trusted contributors who keep the project focused and aligned.
+                        Basis word bedryf deur <strong>die Pilare</strong>, betroubare bydraers wat die projek gefokus en in lyn hou.
                     </p>
                 </details>
             </div>
@@ -499,28 +506,28 @@
         <!-- CTA -->
         <section id="cta" class="mx-auto mt-16 max-w-3xl text-center">
             <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-8">
-                <h2 class="text-2xl font-bold">Build with Basis</h2>
-                <p class="mt-3 text-gray-700 dark:text-gray-300">Use the framework. Keep your freedom. Grow with us.</p>
+                <h2 class="text-2xl font-bold">Bou met Basis</h2>
+                <p class="mt-3 text-gray-700 dark:text-gray-300">Gebruik die raamwerk. Behou jou vryheid. Groei saam met ons.</p>
                 <div class="mt-6 flex flex-wrap justify-center gap-3">
                     <a href="https://github.com/BasisVR/basis" target="_blank"
                        class="inline-flex items-center gap-2 rounded-2xl bg-gray-900 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg hover:ring-2 hover:ring-brand focus:outline-none focus-visible:ring-2 focus-visible:ring-brand"
-                       aria-label="Open Basis GitHub repository">
+                       aria-label="Maak die Basis GitHub-bewaarplek oop">
                         GitHub
                     </a>
                     <a href="https://docs.basisvr.org" target="_blank"
                        class="inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-gray-900 shadow ring-1 ring-gray-200 hover:bg-gray-50 dark:bg-white/10 dark:text-white dark:ring-white/10"
-                       aria-label="Read Basis documentation">
-                        Read the docs
+                       aria-label="Lees die Basis-dokumentasie">
+                        Lees die dokumentasie
                     </a>
                     <a href="https://opencollective.com/basis" target="_blank"
                        class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand"
-                       aria-label="Support Basis via OpenCollective">
-                        Support Basis
+                       aria-label="Ondersteun Basis via OpenCollective">
+                        Ondersteun Basis
                     </a>
                     <a href="https://discord.gg/v6ve6WT562" target="_blank"
                        class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand"
-                       aria-label="Join Basis Discord">
-                        Join Discord
+                       aria-label="Sluit aan by die Basis Discord">
+                        Sluit aan by Discord
                     </a>
                 </div>
             </div>
@@ -528,7 +535,7 @@
 
         <!-- Footer -->
         <footer class="mx-auto mt-16 max-w-5xl border-t border-gray-200 pt-6 text-sm text-gray-500 dark:border-white/10 dark:text-gray-400 text-center">
-            <p>&copy; <span id="year"></span> BasisVR. MIT Licensed.</p>
+            <p>&copy; <span id="year"></span> BasisVR. MIT-gelisensieer.</p>
         </footer>
     </div>
 

@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BasisVR – Features</title>
+
+    <meta name="description" content="Entdecke die aktuellen Fähigkeiten und die Roadmap von BasisVR: Networking, Voice, Avatare, Interaktion, Welten, SDKs, Rendering, Performance, Geräte und mehr." />
+    <meta property="og:title" content="BasisVR – Features" />
+    <meta property="og:description" content="Ein moderner Überblick über alles in BasisVR und das, was als Nächstes kommt." />
+    <meta property="og:image" content="https://basisvr.org/Images/basisdiscord2-og.jpg" />
+    <meta name="theme-color" content="#ef1237" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#100f27" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&amp;display=swap" rel="stylesheet" />
+
+    <!-- Tailwind (CDN) -->
+    <link rel="stylesheet" href="/dist/tailwind.css" />
+
+    <!-- Theme (also provides the Tailwind CDN config) -->
+    <script src="/theme.js" defer></script>
+
+    <!-- Custom styles (no @apply so it works with CDN) -->
+    <style>
+        /* Section card wrapper (boxed look) */
+        .section-card {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 18px;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+            backdrop-filter: saturate(120%);
+            padding: 18px;
+        }
+
+        .dark .section-card {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+            box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+        }
+        /* Chips & badges */
+        .chip {
+            white-space: nowrap;
+            border: 1px solid rgba(0,0,0,0.1);
+            background: rgba(255,255,255,0.7);
+            color: rgba(17,24,39,1);
+            border-radius: 12px;
+            padding: 6px 10px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .dark .chip {
+            border-color: rgba(255,255,255,0.1);
+            background: rgba(255,255,255,0.08);
+            color: rgba(243,244,246,1);
+        }
+
+        .chip:hover {
+            background: rgba(249,250,251,0.9);
+        }
+
+        .dark .chip:hover {
+            background: rgba(255,255,255,0.12);
+        }
+
+        .chip.active {
+            background: rgba(17,24,39,1);
+            color: #fff;
+        }
+
+        .dark .chip.active {
+            background: #fff;
+            color: #111827;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            border: 1px solid rgba(0,0,0,0.1);
+            background: rgba(255,255,255,0.7);
+            color: rgba(75,85,99,1);
+            border-radius: 999px;
+            padding: 6px 10px;
+            font-size: 11px;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+        }
+
+        .dark .badge {
+            border-color: rgba(255,255,255,0.1);
+            background: rgba(255,255,255,0.08);
+            color: rgba(209,213,219,1);
+        }
+
+        /* Feature and mini cards */
+        .card {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 16px;
+            padding: 16px;
+            transition: transform .2s ease, box-shadow .2s ease;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+            backdrop-filter: saturate(120%);
+        }
+
+        .dark .card {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+        }
+
+        .mini-card {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 12px;
+            padding: 10px 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: saturate(120%);
+        }
+
+        .dark .mini-card {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+        }
+
+        .icn {
+            display: inline-flex;
+            width: 36px;
+            height: 36px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: #111827;
+            color: #fff;
+        }
+
+        .dark .icn {
+            background: #fff;
+            color: #111827;
+        }
+
+        .status {
+            margin-left: 8px;
+            border: 1px solid;
+            border-radius: 999px;
+            padding: 2px 8px;
+            font-size: 11px;
+        }
+
+            .status.available {
+                background: rgba(16,185,129,0.12);
+                color: rgb(5,150,105);
+                border-color: rgba(16,185,129,0.3);
+            }
+
+            .status.wip {
+                background: rgba(245,158,11,0.12);
+                color: rgb(217,119,6);
+                border-color: rgba(245,158,11,0.3);
+            }
+
+            .status.planned {
+                background: rgba(168,85,247,0.12);
+                color: rgb(147,51,234);
+                border-color: rgba(168,85,247,0.3);
+            }
+
+            .status.addon {
+                background: rgba(14,165,233,0.12);
+                color: rgb(2,132,199);
+                border-color: rgba(14,165,233,0.3);
+            }
+
+        .accordion {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 16px;
+            padding: 12px 14px;
+        }
+
+        .dark .accordion {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+        }
+
+        .accordion > summary {
+            list-style: none;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+            .accordion > summary::-webkit-details-marker {
+                display: none;
+            }
+
+        .toc-link {
+            display: block;
+            border-radius: 10px;
+            padding: 8px 10px;
+            color: rgba(75,85,99,1);
+        }
+
+        .dark .toc-link {
+            color: rgba(209,213,219,1);
+        }
+
+        .toc-link:hover {
+            background: rgba(0,0,0,0.05);
+        }
+
+        .dark .toc-link:hover {
+            background: rgba(255,255,255,0.08);
+        }
+
+        .toc-link.active {
+            color: var(--tw-brand, #ef1237);
+            background: rgba(239,18,55,0.08);
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+
+    <!-- Site styles -->
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="bg-white text-gray-800 dark:bg-basisbg dark:text-gray-100 antialiased">
+    <!-- Backdrop -->
+    <div id="site-bg" aria-hidden="true" class="site-bg"></div>
+
+    <!-- Shell -->
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <!-- Top bar -->
+        <div class="flex items-center justify-between pt-8 pb-5 sm:pt-12 lg:-mx-2">
+            <a href="/de/" class="inline-flex items-center gap-3">
+                <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
+                     alt="BasisVR-Logo"
+                     class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
+                <span class="font-semibold text-lg">BasisVR</span>
+            </a>
+            <div class="flex items-center">
+                <!-- Nav -->
+                <nav class="flex items-center gap-3 md:gap-6">
+                    <a href="/de/"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Start</a>
+                    <a href="/de/features"
+                        class="hidden sm:inline text-sm font-semibold text-brand" aria-current="page">Features</a>
+                    <a href="https://docs.basisvr.org" target="_blank"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Dokumentation</a>
+                    <a href="/de/funding"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Finanzierung</a>
+                    <a href="/de/philosophy"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Philosophie</a>
+                    <a href="/de/packages"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">Pakete</a>
+                </nav>
+                <!-- Language and github -->
+                <div class="flex items-center sm:border-l border-slate-100 ml-6 pl-6">
+                    <button data-popover-target="chg-lang" data-popover-trigger="click" type="button" class="text-gray-500 hover:text-gray-700">
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M4.545 6.714 4.11 8H3l1.862-5h1.284L8 8H6.833l-.435-1.286zm1.634-.736L5.5 3.956h-.049l-.679 2.022z"/>
+                            <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31"/>
+                        </svg>
+                    </button>
+                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-44 max-h-[70vh] overflow-y-auto text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
+                        <div class="px-6 py-4">
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="en" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/')">English</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hans" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/cn/')">简体中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hant" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/tw/')">繁體中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es/')">Español</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es-MX" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es-mx' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es-mx/')">Español (México)</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="pt" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/pt/')">Português</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="fr" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/fr/')">Français</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="de" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/de/')">Deutsch</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="it" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/it' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/it/')">Italiano</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="nl" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/nl' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/nl/')">Nederlands</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ru" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ru' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ru/')">Русский</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ar" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ar' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ar/')">العربية</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="hi" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/hi' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/hi/')">हिन्दी</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="bn" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/bn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/bn/')">বাংলা</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ur" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ur' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ur/')">اردو</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ja" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ja/')">日本語</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="af" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/af/')">Afrikaans</a></div>
+                        </div>
+                        <div data-popper-arrow></div>
+                    </div>
+                    <a href="https://github.com/BasisVR/basis" target="_blank" class="ml-6 block text-gray-500 hover:text-gray-700">
+                        <span class="sr-only">BasisVR auf GitHub</span>
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero -->
+        <header class="relative overflow-hidden rounded-3xl border border-black/5 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-6 sm:p-10">
+            <div class="grid gap-8 lg:grid-cols-[1.3fr_1fr] items-center">
+                <div>
+                    <h1 class="mt-4 text-4xl/tight sm:text-5xl/tight font-extrabold">
+                        Baue VR-Apps, die <span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">skalieren</span>
+                    </h1>
+                    <p class="mt-4 max-w-xl text-sm sm:text-base text-gray-600 dark:text-gray-300">
+                        Entdecke, was das Basis Framework heute bietet und was noch kommt.<br>Wir setzen auf eine saubere Architektur, effiziente Systeme und eine Toolchain, bei der Creator an erster Stelle stehen.
+                    </p>
+                </div>
+
+                <!-- Visual -->
+                <div class="relative">
+                    <img width="1920" height="1080" decoding="async" loading="lazy" src="/Images/NameplateMassAmount.webp"
+                         alt="BasisVR-Showcase" class="aspect-video w-full rounded-2xl border border-black/10 dark:border-white/10 object-cover shadow" />
+                </div>
+            </div>
+        </header>
+
+        <!-- Controls: status filter + search + layout toggle -->
+        <div class="mt-6 rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 sm:p-4">
+            <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+                <div class="flex flex-wrap items-center gap-2">
+                    <button type="button" class="chip active" data-status="all">Alle</button>
+                    <button type="button" class="chip" data-status="available">Verfügbar</button>
+                    <button type="button" class="chip" data-status="wip">In Arbeit</button>
+                    <button type="button" class="chip" data-status="planned">Geplant</button>
+                    <button type="button" class="chip" data-status="addon">Add-on</button>
+                    <button type="button" class="chip" data-status="thirdparty">Drittanbieter</button>
+                </div>
+                <div class="flex flex-wrap items-center gap-3">
+                    <input id="search" type="search" placeholder="Features suchen…"
+                           class="w-full sm:w-60 rounded-xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand" />
+                    <span id="count" class="text-xs text-gray-500 whitespace-nowrap"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main split layout -->
+        <div class="mt-8 grid gap-8 lg:grid-cols-[260px,1fr]">
+            <!-- Sticky Sidebar -->
+            <aside class="lg:sticky lg:top-4 h-fit">
+                <nav class="rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3">
+                    <p class="px-2 pb-2 text-[11px] uppercase tracking-wider text-gray-500 dark:text-gray-400">Bereiche</p>
+                    <ol id="toc" class="space-y-1 text-sm">
+                        <li><a href="#networking" class="toc-link">Networking &amp; Sync</a></li>
+                        <li><a href="#voice" class="toc-link">Voice &amp; Audio</a></li>
+                        <li><a href="#avatars" class="toc-link">Avatare &amp; Animation</a></li>
+                        <li><a href="#interaction" class="toc-link">Interaktion &amp; Bewegung</a></li>
+                        <li><a href="#social" class="toc-link">Social &amp; UI</a></li>
+                        <li><a href="#worlds" class="toc-link">Welten &amp; Creator-Tools</a></li>
+                        <li><a href="#devices" class="toc-link">Geräte</a></li>
+                        <li><a href="#rendering" class="toc-link">Rendering &amp; Kompatibilität</a></li>
+                        <li><a href="#performance" class="toc-link">Performance &amp; Sicherheit</a></li>
+                        <li><a href="#build" class="toc-link">Build &amp; Pipeline</a></li>
+                        <li><a href="#thirdparty" class="toc-link">Drittanbieter &amp; Open Source</a></li>
+                        <li><a href="#roadmap" class="toc-link">Roadmap</a></li>
+                    </ol>
+                </nav>
+
+                <!-- Quick links -->
+                <div class="mt-3 space-y-3">
+                    <a href="https://docs.basisvr.org" target="_blank"
+                       class="block rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 text-sm hover:ring-2 hover:ring-brand">
+                        <div class="flex items-center justify-between">
+                            <span>Einstiegsanleitung</span><span class="text-gray-500">↗</span>
+                        </div>
+                    </a>
+                    <a href="https://github.com/BasisVR/basis/issues" target="_blank"
+                       class="block rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 text-sm hover:ring-2 hover:ring-brand">
+                        <div class="flex items-center justify-between">
+                            <span>Feature vorschlagen</span><span class="text-gray-500">↗</span>
+                        </div>
+                    </a>
+                </div>
+            </aside>
+
+            <!-- Content column (boxed sections) -->
+            <main id="contentRoot" class="space-y-8">
+                <!-- Networking & Sync -->
+                <section id="networking" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">Networking &amp; Sync</h2>
+                        <span class="badge">Kern</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="networking,sync,scalability,burst,multithreaded,litenetlib">
+                            <div class="icn">🌐</div>
+                            <h3 class="mt-3 font-semibold">Netzwerkschicht <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Erprobt mit <strong>Tausenden gleichzeitigen Nutzern</strong>, durchgehend stark optimiert mit Burst und Multithreading.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="protocols,worlds,props,avatars">
+                            <div class="icn">📡</div>
+                            <h3 class="mt-3 font-semibold">Protokolle für Welten/Props/Avatare <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Eigens entwickelte Replikations- &amp; Interaktionsprotokolle für Welten, Props und Avatare.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="avatars,sync,netcode,ik,tracking,blendshapes,interactions,expressions">
+                            <div class="icn">🧑‍🚀</div>
+                            <h3 class="mt-3 font-semibold">Synchronisierte Avatare <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Avatar-Replikation mit geringer Latenz und Treibern für Augen, Hände und Animation,
+                                Ganzkörper-<strong>IK-Replikation</strong> und ein erweiterbares <strong>Protokoll für zusätzliche Tracking-Daten</strong>
+                                (z. B. <strong>Blendshapes</strong>, <strong>eigene Interaktionen</strong> und <strong>Gesichtsausdrücke</strong>).
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="objects,sync,ownership,replication,props,pickups,seats">
+                            <div class="icn">🧱</div>
+                            <h3 class="mt-3 font-semibold">Objekt-Sync <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                <strong>Replikation der Ownership &amp; Transform-Sync</strong> für Props, Physik-Pickups und Sitze, weitere Objekttypen folgen nach und nach.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="p2p,peer-to-peer,nat,hole-punching,direct,latency">
+                            <div class="icn">🤝</div>
+                            <h3 class="mt-3 font-semibold">Peer-to-Peer + NAT-Traversal <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Direkte Peer-Verbindungen für Daten und Voice mit geringer Latenz, mit automatischem NAT-Hole-Punching (inklusive Port-Prediction-Spray für schwierige/symmetrische NATs).
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="security,encryption,chacha20,poly1305,transport,privacy">
+                            <div class="icn">🔐</div>
+                            <h3 class="mt-3 font-semibold">Verschlüsselter Transport <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                ChaCha20-Poly1305-Verschlüsselung auf Peer-to-Peer- und Direktverbindungen hält diesen Datenverkehr privat.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="compression,bandwidth,lz4,deflate,optimization">
+                            <div class="icn">🗜️</div>
+                            <h3 class="mt-3 font-semibold">Netzwerkkompression <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                LZ4- und Deflate-Kompression für Avatar-Bundles und Datenkanäle, dazu mit Wörterbuch trainiertes <strong>Zstandard</strong> für serverseitige Avatar-Bundles, spart im großen Maßstab Bandbreite.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="hosting,server,client-hosted,.net,dedicated,cross-platform">
+                            <div class="icn">🖥️</div>
+                            <h3 class="mt-3 font-semibold">Flexibles Hosting <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Hoste direkt aus dem Client für schnelle Sessions oder betreibe deinen eigenen dedizierten Server.
+                                Der dedizierte Server ist eine plattformübergreifende <strong>.NET</strong>-App mit Einrichtungsassistent beim ersten Start.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="moderation,admin,permissions,kick,block,shout,server">
+                            <div class="icn">🛡️</div>
+                            <h3 class="mt-3 font-semibold">Server-Administration &amp; Moderation <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                UUID-basierte Admin- und Berechtigungsgruppen, Kick- &amp; temporäre Sperrfunktionen und vom Server gesteuerte Shout-Durchsagen.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="crash,error,reporting,diagnostics,opt-in,telemetry">
+                            <div class="icn">🐞</div>
+                            <h3 class="mt-3 font-semibold">Absturz- &amp; Fehlerberichte <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Optionale Client-Fehlerberichte werden (komprimiert) zur Diagnose an den Server weitergeleitet — deaktiviert, bis ein Server sie einschaltet.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="transport,backends,pluggable,litenetlib,modular,netcode">
+                            <div class="icn">🔌</div>
+                            <h3 class="mt-3 font-semibold">Austauschbare Netzwerk-Backends <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Die Transportschicht ist austauschbar: Standard ist zuverlässiges UDP (LiteNetLib), und alternative Backends lassen sich registrieren, ohne den Spielcode anzufassen.
+                            </p>
+                        </li>
+                        <li class="card" data-status="addon" data-tags="websocket,transport,web,browser,udp blocked,networking">
+                            <div class="icn">🕸️</div>
+                            <h3 class="mt-3 font-semibold">WebSocket-Transport <em class="status addon">Add-on</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Web-Builds verbinden sich über WebSocket, und native Clients können es in Netzwerken nutzen, die UDP blockieren. Wird auf Client und Server aus der <a href="/de/packages" class="underline hover:text-brand">Paket-Registry</a> installiert.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="steam,lobby,relay,transport,friends,invites,no port forwarding">
+                            <div class="icn">🎮</div>
+                            <h3 class="mt-3 font-semibold">Steam-Transport &amp; Lobbys <em class="status addon">Add-on</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Tritt einem Host oder dedizierten Server per Steam-ID über das Steam-Relay bei, ohne Portweiterleitung und ohne sichtbare IP-Adresse. Das Lobby-Paket ergänzt Hosting, Freundeseinladungen und einen Lobby-Browser. Nur Desktop.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="lan,local network,discovery,mdns,dns-sd,servers">
+                            <div class="icn">🏠</div>
+                            <h3 class="mt-3 font-semibold">LAN-Erkennung <em class="status addon">Add-on</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Server in deinem lokalen Netzwerk erscheinen von selbst im Server-Panel, ohne dass du eine Adresse eintippen musst. Gehostete Sessions und dedizierte Server können sich beide über mDNS/DNS-SD bekannt machen.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Voice & Audio -->
+                <section id="voice" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">Voice &amp; Audio</h2>
+                        <span class="badge">Kern</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="voice,opus,codec,fec,jitter,packet loss,microphone">
+                            <div class="icn">🎙️</div>
+                            <h3 class="mt-3 font-semibold">Opus-Voice-Chat <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Echtzeit-Voice über <strong>Opus</strong> (48&nbsp;kHz) mit Vorwärtsfehlerkorrektur; ein Jitter-Buffer und Packet-Loss-Concealment halten die Sprache auch bei verlustbehafteten Verbindungen flüssig.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="noise suppression,rnnoise,denoise,microphone,neural">
+                            <div class="icn">🔇</div>
+                            <h3 class="mt-3 font-semibold">Rauschunterdrückung <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Ein neuronales <strong>RNNoise</strong>-Gate entfernt Hintergrundgeräusche aus deinem Mikro, bevor sie deinen Rechner überhaupt verlassen.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="microphone,agc,noise gate,vad,limiter,processing">
+                            <div class="icn">🎚️</div>
+                            <h3 class="mt-3 font-semibold">Mikrofon-Verarbeitung <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Automatische Verstärkungsregelung, Noise Gate, Sprachaktivitätserkennung und ein Eingangslimiter — alles in den Einstellungen anpassbar, inklusive Geräteauswahl.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="spatial,3d audio,proximity,positional,falloff">
+                            <div class="icn">🧭</div>
+                            <h3 class="mt-3 font-semibold">Räumliche 3D-Stimmen <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Die Stimme jedes Sprechers kommt aus seinem Mund, mit Abschwächung über die Entfernung für natürlichen Proximity-Chat.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="talk modes,whisper,shout,private,direct,broadcast">
+                            <div class="icn">🗣️</div>
+                            <h3 class="mt-3 font-semibold">Sprechmodi <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Normaler Proximity-Chat plus gezielte, private Gruppen-, P2P-Direkt- und Admin-<strong>Shout</strong>-Modi (nicht räumliche Durchsage).
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="volume,mute,block,per-player,audio">
+                            <div class="icn">🔊</div>
+                            <h3 class="mt-3 font-semibold">Lautstärke &amp; Stummschaltung pro Spieler <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Passe jeden Spieler einzeln an oder schalte ihn stumm; eine persönliche Blockliste bringt jemanden komplett zum Schweigen.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="audiolink,audio-reactive,shaders,visuals,integration">
+                            <div class="icn">🎵</div>
+                            <h3 class="mt-3 font-semibold">AudioLink <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Audioreaktive Daten für Shader (AudioLink), die einen Wechsel zwischen Desktop- und VR-Modus überstehen, für reaktive Welten und Avatare.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="steam audio,hrtf,spatial,occlusion,reflections,optional">
+                            <div class="icn">🌐</div>
+                            <h3 class="mt-3 font-semibold">Steam Audio <em class="status addon">Add-on</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Steam Audio ist für fortgeschrittene HRTF-, Okklusions- und Reflexions-Spatialisierung enthalten, wenn eine Welt oder ein Avatar es aktiviert.
+                            </p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Avatars & Animation -->
+                <section id="avatars" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">Avatare &amp; Animation</h2>
+                        <span class="badge">Kern</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="avatars,customization,sdk,upload">
+                            <div class="icn">🧩</div>
+                            <h3 class="mt-3 font-semibold">Eigene Avatare <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Bring deine eigenen Avatare mit, dank schlankem <strong>Build</strong>, Upload-Hooks und einem flexiblen Avatar-SDK.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="ik,animation,burst,full body">
+                            <div class="icn">🦵</div>
+                            <h3 class="mt-3 font-semibold">Ganzkörper-IK (Burst) <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Der Eerie-Movement-Solver steuert Wirbelsäule, Arme und Beine mit Burst, inklusive Unterstützung für Brust- und Hüfttracker, Ellbogen- und Knietracker, Schulterzucken und weiche Ellbogen-/Kniegrenzen.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="lip sync,visemes,openlipsync,onnx,neural,mpeg-4">
+                            <div class="icn">🗣️</div>
+                            <h3 class="mt-3 font-semibold">Neuronale Lippensynchronisation <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                OpenLipSync nutzt ein <strong>neuronales ONNX-Netz</strong>, um 15 MPEG-4-Viseme direkt aus der Stimme anzusteuern, mit gepoolter Inferenz, die auch in großen Lobbys skaliert.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="blink,facial,simulation,eyes,expressions">
+                            <div class="icn">😉</div>
+                            <h3 class="mt-3 font-semibold">Automatisches Blinzeln &amp; Gesichtssimulation <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Automatisches Blinzeln und Gesichtssimulation für lebendige Gesichter, mit Übersteuerung, wenn echtes Face-Tracking vorhanden ist.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="eyes,gaze,saccades,social,driver,eye tracking">
+                            <div class="icn">👀</div>
+                            <h3 class="mt-3 font-semibold">Augensteuerung &amp; sozialer Blick <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Prozedurale Augenbewegung mit Sakkaden, Augenfolgebewegungen und physiologisch basiertem sozialem Blick zu anderen — mit Übersteuerung durch echte Eye-Tracking-Daten.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="hands,fingers,animation,driver">
+                            <div class="icn">🤲</div>
+                            <h3 class="mt-3 font-semibold">Hand-/Fingersteuerung <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Posen und Gesten für jeden Finger für natürliche Präsenz.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="secondary motion,physics,jiggle,jobs,burst">
+                            <div class="icn">🪗</div>
+                            <h3 class="mt-3 font-semibold">Jiggle-Physik (interaktiv) <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Jobs-basierte Squash-and-Stretch-Jiggle-Physik mit Interaktionsunterstützung.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="animation,driver,avatars,blends,state">
+                            <div class="icn">🎛️</div>
+                            <h3 class="mt-3 font-semibold">Animationstreiber <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Zentraler Animationstreiber für konsistente Blends und Zustände.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="foot,ik,locomotion,placement,terrain">
+                            <div class="icn">🦶</div>
+                            <h3 class="mt-3 font-semibold">Fußplatzierungs-IK <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Prozedurales Aufsetzen der Füße auf unebenem Boden für natürlichen Stand und Schritt.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="height,scale,calibration,proportions">
+                            <div class="icn">📐</div>
+                            <h3 class="mt-3 font-semibold">Größen- &amp; Skalierungskalibrierung <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Automatische Kalibrierung von Avatargröße und -skalierung anhand deiner Augenhöhe oder Armspanne, damit dein Avatar zu deinen echten Proportionen passt.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="full body tracking,fbt,trackers,calibration,constellation,steamvr">
+                            <div class="icn">🎯</div>
+                            <h3 class="mt-3 font-semibold">Kalibrierung von Ganzkörpertrackern <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Geführte mehrstufige Kalibrierung für SteamVR-Tracker und Constellation-Setups, inklusive Tracker-Kopplung. Deine Kalibrierung bleibt zwischen Sessions gespeichert.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="blendshapes,morphs,sync,expressions,network">
+                            <div class="icn">😶</div>
+                            <h3 class="mt-3 font-semibold">Blendshape-Sync <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Vernetzte Blendshapes, damit eigene Gesichtsausdrücke und Morphs bei allen ankommen, mit gepackter Kodierung zum Sparen von Bandbreite.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="motion recording,mocap,playback,capture,tooling">
+                            <div class="icn">🎥</div>
+                            <h3 class="mt-3 font-semibold">Bewegungsaufzeichnung <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Zeichne Pose, Root Motion und zusätzliche Knochen des lokalen Avatars in jedem Frame auf die Festplatte auf und wandle die Aufnahmen dann in humanoide AnimationClips um.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="face tracking,eye tracking,comms,arkit,unified expressions,osc,hvr">
+                            <div class="icn">😀</div>
+                            <h3 class="mt-3 font-semibold">Face- &amp; Eye-Tracking-Übertragung <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                HVR Comms überträgt Eye- und Face-Tracking-Daten (ARKit / Unified Expressions) über das Avatar-Protokoll an andere Spieler.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="webcam,mediapipe,tracking,face,body,hands,gaze,blendshapes">
+                            <div class="icn">📷</div>
+                            <h3 class="mt-3 font-semibold">Gesichts- &amp; Körpertracking per Webcam <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                MediaPipe-basiertes Webcam-Tracking liefert Kopf-, Körper-, Hand- und Fingerpose, Blickrichtung und Blendshapes im ARKit-Stil als synthetische Tracker (erfordert das MediaPipe-Plugin).
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="avatars,ui,pedestals,selector,showcase">
+                            <div class="icn">🗿</div>
+                            <h3 class="mt-3 font-semibold">Avatar-Sockel <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Interaktive Sockel zum Präsentieren und Auswählen von Avataren, mit Spawn- und Vorschauunterstützung.
+                            </p>
+                        </li>
+                        <li class="card" data-status="wip" data-tags="vrm,gltf,glb,avatars,import,license,url">
+                            <div class="icn">📦</div>
+                            <h3 class="mt-3 font-semibold">VRM- &amp; glTF-Avatare <em class="status wip">In Arbeit</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Trage VRM- und glTF-Avatare direkt per Datei-Drop oder über eine direkte URL, und der Server gibt die Datei an andere Spieler weiter. Eingeschränkte VRM-Lizenzen werden angezeigt, bevor du einen trägst.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="fingers,grasp,pose override,hands,props,api">
+                            <div class="icn">✊</div>
+                            <h3 class="mt-3 font-semibold">Finger-Overrides &amp; Greifen <em class="status wip">In Arbeit</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Skripte können Fingerposen einzeln pro Finger oder pro Gelenk überschreiben, und ein Greif-Solver legt die Finger um gehaltene Props und Oberflächen.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="constraints,aim,look-at,parent,damped,chains,burst">
+                            <div class="icn">🔗</div>
+                            <h3 class="mt-3 font-semibold">Constraint-Solver <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Ein Burst-Solver für die Position-, Rotation-, Scale-, Parent-, Aim-, Look-At- und gedämpften Constraints des SDK, plus Constraint-Ketten.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="authored motion,procedural,oscillation,spin,animation,burst">
+                            <div class="icn">🌀</div>
+                            <h3 class="mt-3 font-semibold">Erstellte Bewegungen <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Von Creatorn erstellte prozedurale Bewegungen (Schwingungen, Drehungen, Ketten) auf Avataren und Props, animiert von einem Burst-Job-System.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Interaction & Movement -->
+                <section id="interaction" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">Interaktion &amp; Bewegung</h2>
+                        <span class="badge">Gameplay</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="wip" data-tags="locomotion,walk,fly,no-clip,movement,crouch">
+                            <div class="icn">🚶</div>
+                            <h3 class="mt-3 font-semibold">Fortbewegungsmodi <em class="status wip">In Arbeit</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Laufen, Fliegen und No-Clip mit weichen Übergängen, plus Überblendung von Ducken und Haltungen.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="controller,character,movement,responsive">
+                            <div class="icn">🏃</div>
+                            <h3 class="mt-3 font-semibold">Schneller Character Controller <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Reaktionsschnelle Bewegung, abgestimmt auf Social VR und volle Sessions.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="pickup,grab,physics,joints,constraints,interactables">
+                            <div class="icn">✋</div>
+                            <h3 class="mt-3 font-semibold">Physik-Pickups &amp; Greifen <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Greife, wirf und bewege Props mit Physik-Joints, Parent-Constraints und Hervorhebungs-Feedback. Am Desktop skaliert Shift + Mausrad ein gehaltenes Prop.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="seat,sitting,networked,pose">
+                            <div class="icn">🪑</div>
+                            <h3 class="mt-3 font-semibold">Sitze &amp; Hinsetzen <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Setz dich auf interaktive Sitze, mit vernetzter, synchronisierter Pose.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="snap,knob,lever,switch,detent,interactables,controls">
+                            <div class="icn">🎚️</div>
+                            <h3 class="mt-3 font-semibold">Einrastende Bedienelemente <em class="status addon">Add-on</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Drehknöpfe, Hebel und Schalter, die in Rastpositionen einrasten und pro Position Events auslösen — per Greifen, Laser oder Desktop-Eingabe.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="vehicles,physics,driving,seats,wheels,thrusters,networked">
+                            <div class="icn">🚗</div>
+                            <h3 class="mt-3 font-semibold">Fahrzeuge <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Ein vielseitiges, physikbasiertes Fahrzeugsystem mit Sitzen, Rädern/Triebwerken, Motorsound und vernetzter Replikation.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="camera,photo,depth of field,360,stereo,pip,streaming">
+                            <div class="icn">📸</div>
+                            <h3 class="mt-3 font-semibold">Handkamera <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Eine greifbare Kamera in der Welt mit PNG-/EXR-/360°-Aufnahme, Tiefenschärfe, Post-Processing und Render-Passes pro Kamera sowie Live-Videoausgabe an Spout (Windows), Syphon (macOS) und v4l2loopback (Linux).
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="prop,game,pool,billiards">
+                            <div class="icn">🎱</div>
+                            <h3 class="mt-3 font-semibold">Billardtisch (portiert) <em class="status addon">Add-on</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Ein vollständiger Multiplayer-Billardtisch — ideal für Social Hubs und Demos.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="images,gif,drag and drop,pickup,png,jpeg">
+                            <div class="icn">🖼️</div>
+                            <h3 class="mt-3 font-semibold">Bild-Pickups <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Zieh ein PNG, JPEG oder GIF ins Fenster, um ein vernetztes Bild zu spawnen, das du greifen kannst. Animierte GIFs laufen für alle synchron, und die Bilddaten werden nie auf dem Server gespeichert.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="trackers,props,bind,steamvr,openxr,pickup">
+                            <div class="icn">📍</div>
+                            <h3 class="mt-3 font-semibold">An Tracker gebundene Props <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Binde einen SteamVR- oder OpenXR-Tracker an ein gespawntes Prop, und seine Pose steuert das Prop in jedem Frame, gestreamt an andere Spieler.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="accessibility,one handed,controller,input">
+                            <div class="icn">🖐️</div>
+                            <h3 class="mt-3 font-semibold">Einhandmodus <em class="status wip">In Arbeit</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Spiel mit nur einem Controller. Der Einhandmodus wählt die Hand automatisch oder lässt sich auf links oder rechts festlegen.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Social & UI -->
+                <section id="social" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">Social &amp; UI</h2>
+                        <span class="badge">Social</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="nameplates,chat bubble,typing,speaking,ui">
+                            <div class="icn">🏷️</div>
+                            <h3 class="mt-3 font-semibold">Namensschilder <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                3D-Namensschilder mit Sprechanzeige, Chatblasen und Tippstatus über jedem Avatar — vorberechnet und verteilt für große Lobbys.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="text chat,messages,typing,history,communication">
+                            <div class="icn">💬</div>
+                            <h3 class="mt-3 font-semibold">Textchat <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Vernetzter Textchat mit Tippanzeige und Verlauf.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="keyboard,virtual,text input,vr,layouts,mobile">
+                            <div class="icn">⌨️</div>
+                            <h3 class="mt-3 font-semibold">Virtuelle Tastatur <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Eine Tastatur in der Welt für Texteingabe in VR mit anpassbaren Layouts; Hardwaretastaturen an Desktop und Mobilgeräten werden ebenfalls unterstützt.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="player list,users,roster,mute,interact">
+                            <div class="icn">👥</div>
+                            <h3 class="mt-3 font-semibold">Spielerliste <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Sieh alle in der Instanz und handle direkt — stummschalten, Lautstärke einstellen oder blockieren.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="mute,block,moderation,temp-block,safety">
+                            <div class="icn">🔕</div>
+                            <h3 class="mt-3 font-semibold">Stummschalten, Blockieren &amp; Moderation <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Stummschaltung/Lautstärke pro Spieler, eine persönliche Blockliste und temporäre Sperren für Moderatoren.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="notifications,toast,alerts,join,leave">
+                            <div class="icn">🔔</div>
+                            <h3 class="mt-3 font-semibold">Benachrichtigungen <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Ein Benachrichtigungscenter in der App für Beitritte, Abgänge, Downloads und Systemereignisse.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="settings,ux,players,live-apply">
+                            <div class="icn">⚙️</div>
+                            <h3 class="mt-3 font-semibold">Einfaches Einstellungssystem <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Spielerfreundliche Einstellungen mit sinnvollen Standardwerten, die sofort beim Ändern greifen.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="localization,language,cjk,font fallback,i18n,accessibility">
+                            <div class="icn">🌍</div>
+                            <h3 class="mt-3 font-semibold">Lokalisierung &amp; Schrift-Fallback <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Eingebaute UI-Lokalisierung mit automatischem CJK-Schrift-Fallback für japanischen, chinesischen und koreanischen Text.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="url,deep link,prompt,safety,web">
+                            <div class="icn">🔗</div>
+                            <h3 class="mt-3 font-semibold">Deep-Link-/URL-Abfragen <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Sichere Abfragen in der Welt, bevor externe URLs und Deep Links geöffnet werden.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="ui,programmatic,code,api,panels">
+                            <div class="icn">🔧</div>
+                            <h3 class="mt-3 font-semibold">Programmatische UI <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Erstelle und steuere UI in der Welt per Code für komplett eigene Oberflächen.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="ui,panel,spawner,system">
+                            <div class="icn">🪟</div>
+                            <h3 class="mt-3 font-semibold">Panel-UI-System <em class="status wip">In Arbeit</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Panels spawnen und UI-Abläufe in der Welt verwalten.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="sharing,content share,portals,links,folders,settings,orbs">
+                            <div class="icn">🔮</div>
+                            <h3 class="mt-3 font-semibold">Inhalte teilen <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Gib Avatare, Props, Links, Text, Bibliotheksordner, Einstellungen und Weltportale als teilbare Orbs an die Leute um dich herum weiter.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="favourites,favorites,settings,quick access">
+                            <div class="icn">⭐</div>
+                            <h3 class="mt-3 font-semibold">Favoriten <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Pinne die Einstellungen, die du am häufigsten änderst, damit sie nur einen Tipp entfernt sind.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="servers,directory,connect,host,panel,optional">
+                            <div class="icn">🗂️</div>
+                            <h3 class="mt-3 font-semibold">Server-Panel <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Ein Serververzeichnis mit Steuerelementen zum Verbinden und Hosten. Es ist ein optionales Paket, eine App kann also auch ohne es ausgeliefert werden.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="freehand,radial,hand menu,props,api">
+                            <div class="icn">🌸</div>
+                            <h3 class="mt-3 font-semibold">Freihandmenü <em class="status wip">In Arbeit</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Ein radiales Handmenü mit einer Direktaufruf-API, über die Props eigene Einträge hinzufügen können.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Worlds & Creator Tools -->
+                <section id="worlds" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">Welten &amp; Creator-Tools</h2>
+                        <span class="badge">Creator</span>
+                    </header>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="sdk,worlds,props,avatars,developers">
+                            <div class="icn">🧰</div>
+                            <h3 class="mt-3 font-semibold">SDK für Avatare, Welten &amp; Props <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Erweitere BasisVR mit Beispielen, Komponenten und Hooks.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="mirrors,debug,avatars">
+                            <div class="icn">🪞</div>
+                            <h3 class="mt-3 font-semibold">Spiegel <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Konfigurierbare Spiegel für Einrichtung, Debugging und soziale Räume.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="gizmos,scene,tools,debug">
+                            <div class="icn">🧭</div>
+                            <h3 class="mt-3 font-semibold">Gizmos im World Space <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Direkte Transform-Gizmos und Debug-Primitive im World Space für schnelles Iterieren.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="bundles,build,content,loading">
+                            <div class="icn">📦</div>
+                            <h3 class="mt-3 font-semibold">Bundle-Verwaltung <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Content-Bundles organisieren, packen und laden/entladen.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="video,media player,rtsp,rtmp,hardware decode,streaming">
+                            <div class="icn">🎬</div>
+                            <h3 class="mt-3 font-semibold">Mediaplayer <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Live- und On-Demand-Video und -Audio. Eine Rust-Engine dekodiert mit den Hardware-Decodern der Plattform direkt in eine GPU-Textur, mit Audio pro Lautsprecher, Untertiteln, Playlists und Sync für Spätbeitretende. Derzeit Windows, Android und Linux. Eine optionale yt-dlp-Erweiterung löst Seiten-URLs in Streams auf.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="cilbox,sandbox,scripting,security,cil,untrusted">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold">Sandbox-Scripting (CILBox) <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Eine CIL-(C#-)Interpreter-Sandbox führt nicht vertrauenswürdige Welt-, Avatar- und Prop-Skripte hinter einer API mit Whitelist aus, damit Community-Inhalte sicher Logik mitbringen können. Shims decken Eingabe, Haptik, Audio, Networking, Speicherstände, Menüs, Compute Shader, Renderer-Raycasts und mehr ab, und ein eingebauter Profiler zeigt, was jedes Skript kostet.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="console,debug,tools,diagnostics">
+                            <div class="icn">🖥️</div>
+                            <h3 class="mt-3 font-semibold">Eigene Konsolenanzeige <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Diagnose &amp; Entwicklerwerkzeuge in der App.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="audiolink,audio-reactive,worlds,shaders">
+                            <div class="icn">🎆</div>
+                            <h3 class="mt-3 font-semibold">Audioreaktive Welten <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Die AudioLink-Integration lässt Welt- und Avatar-Shader auf Musik und Stimmen reagieren.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="screen share,desktop,window,h.264,streaming,audio">
+                            <div class="icn">🖥️</div>
+                            <h3 class="mt-3 font-semibold">Bildschirmübertragung <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Teile einen Bildschirm oder ein Fenster samt Ton auf einen Screen in der Welt. Frames werden per Hardware in H.264 kodiert und nur an Spieler gesendet, die auf den Screen schauen.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="capture,blender,recording,machinima,export,animation">
+                            <div class="icn">🎬</div>
+                            <h3 class="mt-3 font-semibold">Szenenaufnahme für Blender <em class="status wip">In Arbeit</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Nimm eine Szene auf (Knochen, Blendshapes, Augen und Jiggle jedes Avatars, die Welt und Props mit ihren Materialien, Lichtern, Kameras und Mikrofon-Audio) und baue sie mit dem mitgelieferten Importer in Blender 4.2+ nach.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="inspector,hierarchy,debug,tools,read only">
+                            <div class="icn">🔍</div>
+                            <h3 class="mt-3 font-semibold">Basis Inspector <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Ein eingebautes Prop, das die laufende Szene wie Hierarchy und Inspector in Unity anzeigt. Durchsuche jede geladene Szene und lies Komponentenwerte live aus. Nur lesend.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="creator guide,editor,docs,onboarding,sdk">
+                            <div class="icn">📘</div>
+                            <h3 class="mt-3 font-semibold">Creator-Leitfaden <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Ein Leitfaden im Editor, der Creator Schritt für Schritt durch Einrichtung und Build von Avataren, Welten und Props führt.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Devices -->
+                <section id="devices" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">Geräte</h2>
+                        <span class="badge">Laufzeit</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="runtime,vr,desktop,hot swap,mode switch,on-the-fly">
+                            <div class="icn">🔥</div>
+                            <h3 class="mt-3 font-semibold">Wechsel zur Laufzeit <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Wechsle sofort zwischen Desktop und VR, ohne Neustart.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="steamvr,openvr,pcvr,integration">
+                            <div class="icn">🕹️</div>
+                            <h3 class="mt-3 font-semibold">SteamVR / OpenVR <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                PCVR-Geräte und -Runtimes werden unterstützt.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="openxr,standard,integration">
+                            <div class="icn">🧩</div>
+                            <h3 class="mt-3 font-semibold">OpenXR <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Der moderne XR-Standard für breite Gerätekompatibilität.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="android,standalone,builds,quest">
+                            <div class="icn">🤖</div>
+                            <h3 class="mt-3 font-semibold">Android / Standalone <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Eine Build-Pipeline für mobile und Standalone-Headsets wie Quest.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="windows,linux,desktop,cross-platform">
+                            <div class="icn">🐧</div>
+                            <h3 class="mt-3 font-semibold">Windows- &amp; Linux-Desktop <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Desktop-Clients lassen sich für Windows und Linux bauen.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="devices,management,enumeration,status,drivers,controls">
+                            <div class="icn">🧰</div>
+                            <h3 class="mt-3 font-semibold">Geräteverwaltung <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Geräteverwaltung wie im Betriebssystem: Hardware auflisten, aktivieren/deaktivieren und Steuerungsbelegungen pro Gerät anwenden.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="trackers,steamvr,full body,pucks,visual,models">
+                            <div class="icn">🎯</div>
+                            <h3 class="mt-3 font-semibold">Ganzkörpertracker <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Unterstützung für SteamVR-Tracker mit sichtbaren Trackermodellen und einer Ersatzanzeige, wenn keine Pucks vorhanden sind.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="facetracking,eye tracking,addons,hardware">
+                            <div class="icn">👁️</div>
+                            <h3 class="mt-3 font-semibold">Face- &amp; Eye-Tracking (Drittanbieter) <em class="status addon">Add-on</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Integrationen für Face- und Eye-Tracking-Hardware, unterstützt durch die Avatar-Treiber.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="meta,quest,body tracking,full body,openxr,no trackers">
+                            <div class="icn">🧍</div>
+                            <h3 class="mt-3 font-semibold">Meta Body Tracking <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Quest-Headsets steuern den ganzen Körper über das OpenXR-Body-Tracking von Meta, ohne physische Tracker. Funktioniert standalone und über Link.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="slimevr,solarxr,trackers,measurements,calibration">
+                            <div class="icn">🦴</div>
+                            <h3 class="mt-3 font-semibold">SlimeVR-Integration <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Liest deine Körpermaße von einem laufenden SlimeVR-Server, sodass Augenhöhe, Armspanne und Proportionen ohne manuelle Größenkalibrierung übernommen werden. Trackerstatus und Akkustände kommen gleich mit.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="web,webxr,webgpu,browser,player">
+                            <div class="icn">🌍</div>
+                            <h3 class="mt-3 font-semibold">Web-Player &amp; WebXR <em class="status wip">In Arbeit</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Ein Browser-Build von Basis, mit immersivem VR über WebXR und WebGPU.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Rendering & Compatibility -->
+                <section id="rendering" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">Rendering &amp; Kompatibilität</h2>
+                        <span class="badge">Grafik</span>
+                    </header>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="urp,rendering,graphics,pipeline">
+                            <div class="icn">🎨</div>
+                            <h3 class="mt-3 font-semibold">Eingebaute URP <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Wird mit der Universal Render Pipeline von Unity ausgeliefert, abgestimmt auf VR.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="render pipeline,swap,customization,hdrp,built-in rp">
+                            <div class="icn">🔀</div>
+                            <h3 class="mt-3 font-semibold">Austauschbare Render-Pipeline <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Ist mit etwas Arbeit verbunden, sollte aber alles zusammenpassen, sobald die APIs auf HDRP oder die Built-in RP umgestellt sind.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="fog,volumetric,urp,lighting,shadows,cookies">
+                            <div class="icn">🌫️</div>
+                            <h3 class="mt-3 font-semibold">Volumetrischer Nebel <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Volumetrischer Nebel für URP mit Streuung, Schatten und Cookies pro Licht; Render-Graph-fähig unter Unity 6.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="shaders,prewarm,fallback,hitches,materials">
+                            <div class="icn">🎛️</div>
+                            <h3 class="mt-3 font-semibold">Shader-Prewarm &amp; Fallback <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Optionales Vorwärmen von Shadern reduziert Ruckler in der Welt; eine Fallback-Korrektur hält Materialien beim Wechsel der Render-API gültig.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="unity,versions,compatibility,bleeding edge,lts">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold">Bereit für Bleeding Edge <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Darauf ausgelegt, den neuesten Unity-Releases zu folgen und dabei <strong>ältere Versionen größtenteils zu unterstützen</strong> (Schwerpunkt Unity 6.4).</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="performance,efficiency,burst,jobs,optimization">
+                            <div class="icn">🧠</div>
+                            <h3 class="mt-3 font-semibold">Effizienz an erster Stelle <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Wir setzen überall auf extrem effiziente Systeme — vom Profiling geleitet, mit Burst und auf Nebenläufigkeit ausgelegt.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="urp,vr,renderer,performance,bug fixes,custom pipeline">
+                            <div class="icn">🥽</div>
+                            <h3 class="mt-3 font-semibold">VR-optimierter URP-Renderer <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Wir haben den Renderer für VR optimiert.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="validation,upgrade guides,compatibility docs">
+                            <div class="icn">📚</div>
+                            <h3 class="mt-3 font-semibold">Leitfäden zur Versionskompatibilität <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300"><a href="https://github.com/BasisVR/Basis/blob/developer/UPGRADING.md" target="_blank" rel="noopener" class="underline hover:text-brand">UPGRADING.md</a> erklärt, wie du Basis zwischen Unity-Versionen umziehst, wie der Merge des URP-Forks läuft und welche Fallstricke bekannt sind.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="global illumination,gi,radiance cascades,ray tracing,path tracing,bounce light">
+                            <div class="icn">💡</div>
+                            <h3 class="mt-3 font-semibold">Globale Echtzeitbeleuchtung <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Indirektes Licht ohne Lightmap-Bake, im Screen Space, mit Radiance Cascades oder raytraced, alle mit demselben Denoiser. Ein Path-Tracing-Modus läuft in einem separaten Prozess außerhalb von Unity.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="rtao,ambient occlusion,ray tracing,gtao,specular occlusion">
+                            <div class="icn">🌑</div>
+                            <h3 class="mt-3 font-semibold">Raytraced Ambient Occlusion <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Raytraced AO gegen eine Beschleunigungsstruktur der Szene, mit temporalem Denoising und einem Dispatch für beide VR-Augen.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="reflections,ssr,ray traced reflections,specular">
+                            <div class="icn">🪞</div>
+                            <h3 class="mt-3 font-semibold">Screen-Space- &amp; Raytraced-Reflexionen <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Screen-Space- und raytraced Reflexionen, die durch denselben Denoiser laufen wie die globale Beleuchtung.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="upscaling,dlss,fsr,fsr 2,fsr 3,fsr 4,temporal">
+                            <div class="icn">🔼</div>
+                            <h3 class="mt-3 font-semibold">DLSS- &amp; FSR-Upscaling <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Temporales Upscaling mit DLSS und FSR 2, 3 und 4.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="vrs,variable rate shading,foveated rendering,dx11,dx12,vulkan">
+                            <div class="icn">🎯</div>
+                            <h3 class="mt-3 font-semibold">Foveated Rendering (VRS) <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Variable Rate Shading senkt die Shading-Kosten am Rand deines Sichtfelds, unter DX11 ebenso wie unter neueren APIs.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Performance & Safety -->
+                <section id="performance" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">Performance &amp; Sicherheit</h2>
+                        <span class="badge">Tempo</span>
+                    </header>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="performance,burst,multithreaded,optimizations,jobs">
+                            <div class="icn">⚡</div>
+                            <h3 class="mt-3 font-semibold">Engine-Optimierungen <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Kritische Pfade mit Burst und parallelen Mustern neu geschrieben, für hohe Spielerzahlen.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="safety,performance limits,polys,bones,materials,content police">
+                            <div class="icn">🛡️</div>
+                            <h3 class="mt-3 font-semibold">Avatar-Performance-Limits <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Clientseitige harte Sperre (vor dem Laden) und weiches Kürzen (nach dem Laden) mit Obergrenzen für Polygone, Knochen, Materialien, Lichter, Partikel, Collider und Jiggle-Rigs.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="lod,distance,reduction,optimization,scaling">
+                            <div class="icn">📉</div>
+                            <h3 class="mt-3 font-semibold">Entfernungsabhängige Reduzierung <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Automatisch reduzierte Qualität und Update-Rate für entfernte Avatare und Objekte.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="compression,quantization,blendshape packing,bandwidth">
+                            <div class="icn">🗜️</div>
+                            <h3 class="mt-3 font-semibold">Kompression des Avatar-Zustands <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Quantisierte Transforms und gepackte Blendshapes senken die Bandbreite pro Avatar im großen Maßstab.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="profiler,monitoring,network,diagnostics,in-app">
+                            <div class="icn">📈</div>
+                            <h3 class="mt-3 font-semibold">Profiler in der App <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Eingebaute Profiler-Module (Netzwerk, Event-Driver, Direktverbindungen) für Live-Einblick in die Performance.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="tests,ci,automation,performance,regressions">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold">Wöchentliche Tests <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Wöchentliche Tests prüfen neue Features und die Performance, um Regressionen zu finden, bevor sie ins LTS gelangen.</p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Build & Pipeline -->
+                <section id="build" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">Build &amp; Pipeline</h2>
+                        <span class="badge">Creator</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="upload,build,pipeline">
+                            <div class="icn">🚀</div>
+                            <h3 class="mt-3 font-semibold">Upload- &amp; Build-Prozess <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Unkomplizierte Content-Builds für Creator.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="build,stats,analysis,assets,size">
+                            <div class="icn">📊</div>
+                            <h3 class="mt-3 font-semibold">Build-Größe &amp; Asset-Statistik <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Prüfe die Größe gebauter Dateien mit Aufschlüsselung pro Asset, um schwere Dateien zu finden und dein Bundle zu verschlanken.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="validation,avatars,scenes,props,errors,pre-build">
+                            <div class="icn">✅</div>
+                            <h3 class="mt-3 font-semibold">Content-Validatoren <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Validierung vor dem Build für Avatare, Szenen und Props findet Fehler, bevor du hochlädst.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="addressables,dependencies,groups,bundles,memory">
+                            <div class="icn">🗂️</div>
+                            <h3 class="mt-3 font-semibold">Werkzeuge für Addressable-Abhängigkeiten <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Editor-Werkzeuge, die Asset-Gruppen organisieren und Abhängigkeiten melden, für kleinere, isolierte Bundles.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="ndmf,non-destructive,avatar,build hook,interop">
+                            <div class="icn">🧱</div>
+                            <h3 class="mt-3 font-semibold">NDMF-Avatar-Pipeline <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Ein nicht destruktiver Avatar-Build-Hook (NDMF) mit automatischer Viseme-/Augenzuordnung für reibungslose Interoperabilität — aktiv, wenn NDMF installiert ist.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="security,password,bundles,encryption">
+                            <div class="icn">🔒</div>
+                            <h3 class="mt-3 font-semibold">Passwortgeschützte Bundles <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Schütze Builds mit Passwörtern auf Bundle-Ebene (der Cache wird pro Passwort geschlüsselt), um unveröffentlichte Inhalte zu sichern.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="bee,basis,encryption,range requests,assets">
+                            <div class="icn">🐝</div>
+                            <h3 class="mt-3 font-semibold">Unterstützung für BEE-Dateien (.bee) <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Basis Encrypted Extension mit Unterstützung für Range-Requests.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="packages,registry,shaders,transports,community,install">
+                            <div class="icn">📚</div>
+                            <h3 class="mt-3 font-semibold">Paket-Registry <em class="status available">Verfügbar</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Optionale und Community-Pakete (Shader, Transports, Beleuchtung, Konverter) werden aus der Basis-<a href="/de/packages" class="underline hover:text-brand">Paket-Registry</a> installiert.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Third-Party & Open Source -->
+                <section id="thirdparty" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">Drittanbieter &amp; Open Source</h2>
+                        <span class="badge">Credits</span>
+                    </header>
+                    <p class="mt-3 text-sm text-gray-600 dark:text-gray-300">
+                        Basis steht auf den Schultern hervorragender Open-Source-Arbeit. Das sind die Drittanbieter-Pakete, die wir mitliefern und auf denen wir aufbauen — jedes unter einer permissiven Lizenz (MIT, Apache-2.0 oder BSD). Auch Unitys eigene Pakete (URP, OpenXR) kommen zum Einsatz, und das Panel <strong>Drittanbieter-Lizenzen</strong> in der App enthält die vollständigen Texte.
+                    </p>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="thirdparty" data-tags="opus,voice,codec,audio,avionblock,bsd,mit">
+                            <div class="icn">🎙️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/AvionBlock/OpusSharp" target="_blank" rel="noopener" class="hover:text-brand">OpusSharp</a> <span class="badge">BSD / MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Bindings für den Opus-Sprachcodec hinter dem Echtzeit-Voice-Chat. <span class="text-gray-400 dark:text-gray-500">von AvionBlock</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="rnnoise,noise suppression,denoise,audio,mit">
+                            <div class="icn">🔇</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/Yellow-Dog-Man/RNNoise.Net" target="_blank" rel="noopener" class="hover:text-brand">RNNoise.Net</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Neuronale Rauschunterdrückung fürs Mikrofon. <span class="text-gray-400 dark:text-gray-500">Yellow-Dog-Man · xiph</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="steam audio,spatial,hrtf,audio,valve,apache">
+                            <div class="icn">🔊</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/steam-audio" target="_blank" rel="noopener" class="hover:text-brand">Steam Audio</a> <span class="badge">Apache-2.0</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Räumliches HRTF-Audio mit Okklusion und Reflexionen. <span class="text-gray-400 dark:text-gray-500">von Valve</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="audiolink,audio-reactive,shaders,mit,llealloo">
+                            <div class="icn">🎵</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://audiolink.dev/" target="_blank" rel="noopener" class="hover:text-brand">AudioLink</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Audioreaktive Daten für Shader und Effekte. <span class="text-gray-400 dark:text-gray-500">von llealloo</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="steamvr,pcvr,xr,valve,bsd">
+                            <div class="icn">🕹️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/steamvr_unity_plugin" target="_blank" rel="noopener" class="hover:text-brand">SteamVR</a> <span class="badge">BSD-3-Clause</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">SteamVR-Runtime &amp; Eingabe (für Basis verschlankt). <span class="text-gray-400 dark:text-gray-500">von Valve</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="openvr,xr,plugin,rendering,valve,bsd">
+                            <div class="icn">🥽</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/unity-xr-plugin" target="_blank" rel="noopener" class="hover:text-brand">OpenVR XR Plugin</a> <span class="badge">BSD-3-Clause</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Rendering-Unterstützung für OpenVR-Geräte in Unity XR. <span class="text-gray-400 dark:text-gray-500">von Valve</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="jiggle,physics,secondary motion,jobs,mit,naelstrof">
+                            <div class="icn">🪗</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/naelstrof/UnityJigglePhysics" target="_blank" rel="noopener" class="hover:text-brand">Jiggle Physics</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Jobs-basierte Squash-and-Stretch-Sekundärbewegung. <span class="text-gray-400 dark:text-gray-500">von naelstrof</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="face tracking,eye tracking,comms,hai,mit">
+                            <div class="icn">😀</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://docs.hai-vr.dev/docs/basis" target="_blank" rel="noopener" class="hover:text-brand">HVR Basis Comms</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Übertragung von Face-/Eye-Tracking &amp; Ansteuerung von Blendshapes. <span class="text-gray-400 dark:text-gray-500">von Haï~</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="ndmf,non-destructive,avatar,build,hai,mit">
+                            <div class="icn">🧱</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://docs.hai-vr.dev/docs/basis" target="_blank" rel="noopener" class="hover:text-brand">HVR Basis NDMF Hook</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Hook für die nicht destruktive Avatar-Build-Pipeline. <span class="text-gray-400 dark:text-gray-500">von Haï~</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="mediapipe,webcam,tracking,homuler,mit">
+                            <div class="icn">📷</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/homuler/MediaPipeUnityPlugin" target="_blank" rel="noopener" class="hover:text-brand">MediaPipe Unity Plugin</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Grundlage für optionales Gesichts-/Körpertracking per Webcam. <span class="text-gray-400 dark:text-gray-500">von homuler</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="fog,volumetric,urp,rendering,mit,cristian qiu">
+                            <div class="icn">🌫️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://cristianqiu.github.io/web" target="_blank" rel="noopener" class="hover:text-brand">URP Volumetric Fog</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Volumetrischer Nebel, integriert in das Volume-System von URP. <span class="text-gray-400 dark:text-gray-500">von Cristian Qiu Félez</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="cilbox,sandbox,cil,scripting,cnlohr,mit">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/cnlohr" target="_blank" rel="noopener" class="hover:text-brand">Cilbox</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Sandbox-CIL-Interpreter für C# zum Ausführen nicht vertrauenswürdiger Skripte. <span class="text-gray-400 dark:text-gray-500">von cnlohr</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="litenetlib,udp,networking,transport,revenantx,mit">
+                            <div class="icn">📡</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/RevenantX/LiteNetLib" target="_blank" rel="noopener" class="hover:text-brand">LiteNetLib</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Schlankes zuverlässiges UDP — das Standard-Netzwerk-Backend. <span class="text-gray-400 dark:text-gray-500">von RevenantX</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="dns,mdns,discovery,networking,meamod,mit">
+                            <div class="icn">🌐</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/meamod/MeaMod.DNS" target="_blank" rel="noopener" class="hover:text-brand">MeaMod.DNS</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">DNS-/mDNS-Bibliothek für die Erkennung. <span class="text-gray-400 dark:text-gray-500">von MeaMod</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="json,serialization,newtonsoft,jamesnk,mit">
+                            <div class="icn">🧾</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/JamesNK/Newtonsoft.Json" target="_blank" rel="noopener" class="hover:text-brand">Newtonsoft.Json</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Leistungsstarke JSON-Serialisierung. <span class="text-gray-400 dark:text-gray-500">von James Newton-King</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="lz4,compression,bandwidth,k4os,mit">
+                            <div class="icn">🗜️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/MiloszKrajewski/K4os.Compression.LZ4" target="_blank" rel="noopener" class="hover:text-brand">K4os.Compression.LZ4</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">LZ4-Kompression für Bundles und Daten. <span class="text-gray-400 dark:text-gray-500">von Milosz Krajewski</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="base128,varint,serialization,wojmik,mit">
+                            <div class="icn">🔢</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/Wojmik/Base128" target="_blank" rel="noopener" class="hover:text-brand">Base128</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Serialisierung von Ganzzahlen mit variabler Länge (Varint). <span class="text-gray-400 dark:text-gray-500">von Wojmik</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="simplebase,base32,base58,encoding,ssg,mit">
+                            <div class="icn">🔡</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ssg/SimpleBase" target="_blank" rel="noopener" class="hover:text-brand">SimpleBase</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Base16/32/58/85-Kodierung &amp; -Dekodierung. <span class="text-gray-400 dark:text-gray-500">von Sedat Kapanoğlu</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="generator.equals,source generator,equality,diegofrata,mit">
+                            <div class="icn">🟰</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/diegofrata/Generator.Equals" target="_blank" rel="noopener" class="hover:text-brand">Generator.Equals</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Per Source Generator erzeugte Gleichheitsprüfung aus Attributen. <span class="text-gray-400 dark:text-gray-500">von Diego Frata</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="bouncycastle,crypto,cryptography,bcgit,mit">
+                            <div class="icn">🔐</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/bcgit/bc-csharp" target="_blank" rel="noopener" class="hover:text-brand">BouncyCastle</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Bibliothek mit Kryptografie-Primitiven. <span class="text-gray-400 dark:text-gray-500">von Legion of the Bouncy Castle</span></p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Roadmap -->
+                <section id="roadmap" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">Roadmap</h2>
+                        <span class="badge">Im Wandel</span>
+                    </header>
+
+                    <div class="mt-5 space-y-3">
+                        <!-- Recently Shipped -->
+                        <details class="accordion" open>
+                            <summary>Kürzlich ausgeliefert</summary>
+                            <ul class="mt-3 grid gap-3 sm:grid-cols-2">
+                                <li class="mini-card" data-status="available" data-tags="objects,sync,ownership,replication,props,pickups,seats">
+                                    Objekt-Sync <em class="status available">Ausgeliefert</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="objects,sync,ownership,expanded,object types">
+                                    Erweiterter Objekt-Sync <em class="status available">Ausgeliefert</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="modules,packages,architecture">
+                                    Modulare Pakete <em class="status available">Ausgeliefert</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="global illumination,gi,ray tracing,rendering">
+                                    Globale Echtzeitbeleuchtung <em class="status available">Ausgeliefert</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="screen share,media,video">
+                                    Bildschirmübertragung &amp; neue Media-Engine <em class="status available">Ausgeliefert</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="meta,slimevr,body tracking,webcam">
+                                    Meta Body, SlimeVR &amp; Körpertracking per Webcam <em class="status available">Ausgeliefert</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="docs,compatibility,guides,upgrade">
+                                    Unity-Upgrade &amp; Kompatibilitätsleitfaden <em class="status available">Ausgeliefert</em>
+                                </li>
+                            </ul>
+                        </details>
+
+                        <!-- In Progress -->
+                        <details class="accordion" open>
+                            <summary>In Arbeit</summary>
+                            <ul class="mt-3 grid gap-3 sm:grid-cols-2">
+                                <li class="mini-card" data-status="wip" data-tags="web,webxr,webgpu,browser">
+                                    Web-Player &amp; WebXR <em class="status wip">In Arbeit</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="vrm,gltf,avatars">
+                                    VRM- &amp; glTF-Avatare <em class="status wip">In Arbeit</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="capture,blender">
+                                    Szenenaufnahme für Blender <em class="status wip">In Arbeit</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="fingers,grasp,hinge,pickups,one handed">
+                                    Finger-Greifen, Pickup-Scharniere &amp; Einhandmodus <em class="status wip">In Arbeit</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="locomotion,movement,walk,fly">
+                                    Fortbewegungsmodi <em class="status wip">In Arbeit</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="ui,panel,system">
+                                    Panel-UI-System <em class="status wip">In Arbeit</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="steam frame,android,target,platform">
+                                    Zielprofil für Steam Frame <em class="status wip">In Arbeit</em>
+                                </li>
+                            </ul>
+                        </details>
+
+                        <!-- Planned -->
+                        <details class="accordion" open>
+                            <summary>Geplant</summary>
+                            <ul class="mt-3 grid gap-3 sm:grid-cols-2">
+                                <li class="mini-card" data-status="planned" data-tags="ik,animation,improvements">
+                                    Weitere IK-Verbesserungen <em class="status planned">Geplant</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="samples,templates">
+                                    Mehr Avatar-/Welt-Beispiele <em class="status planned">Geplant</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="demo,scene,showcase">
+                                    Showroom (Beispieldemo) <em class="status planned">Geplant</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="testing,community">
+                                    Community-Testumgebung <em class="status planned">Geplant</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="docs,getting-started">
+                                    5-Minuten-Einstiegsleitfaden <em class="status planned">Geplant</em>
+                                </li>
+                            </ul>
+                        </details>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-16 border-t border-black/5 dark:border-white/10 py-6 text-center text-sm text-gray-500">
+            <p>&copy; <span id="year"></span> BasisVR. MIT-lizenziert.</p>
+        </footer>
+    </div>
+
+    <!-- Footer JS -->
+    <script src="/footer.js" defer></script>
+    <!-- Flowbite -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js" defer></script>
+
+    <!-- Interactions: filter + search + scrollspy + layout toggle -->
+    <script>
+        (function () {
+            const chips = Array.from(document.querySelectorAll('.chip'));
+            const search = document.getElementById('search');
+            const count = document.getElementById('count');
+            const cards = Array.from(document.querySelectorAll('.card, .mini-card'));
+            const tocLinks = Array.from(document.querySelectorAll('.toc-link'));
+            const sections = tocLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+            const contentRoot = document.getElementById('contentRoot');
+
+            const norm = s => (s || '').toLowerCase().trim();
+
+            function applyFilters() {
+                const status = document.querySelector('.chip.active')?.dataset.status || 'all';
+                const q = norm(search ? search.value : '');
+                let visible = 0;
+
+                cards.forEach(el => {
+                    const s = el.dataset.status || '';
+                    const tags = el.dataset.tags || '';
+                    const hay = norm(el.textContent + ' ' + tags);
+                    const sMatch = (status === 'all') || (s === status);
+                    const tMatch = !q || hay.includes(q);
+                    const show = sMatch && tMatch;
+                    el.style.display = show ? '' : 'none';
+                    if (show) visible++;
+                });
+
+                if (count) count.textContent = (visible === 1 ? "{n} Eintrag angezeigt" : "{n} Einträge angezeigt").replace('{n}', visible);
+            }
+
+            chips.forEach(chip => chip.addEventListener('click', () => {
+                chips.forEach(c => c.classList.remove('active'));
+                chip.classList.add('active');
+                const url = new URL(window.location);
+                url.searchParams.set('status', chip.dataset.status);
+                history.replaceState({}, '', url);
+                applyFilters();
+            }));
+
+            if (search) search.addEventListener('input', applyFilters);
+
+            // Initialize from ?status=
+            const initial = new URLSearchParams(location.search).get('status');
+            if (initial) {
+                const target = chips.find(c => c.dataset.status === initial);
+                if (target) { chips.forEach(c => c.classList.remove('active')); target.classList.add('active'); }
+            }
+            applyFilters();
+
+            // Scrollspy for sidebar
+            const opts = { rootMargin: '-40% 0px -55% 0px', threshold: [0, 1] };
+            const obs = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) return;
+                    const id = entry.target.id;
+                    const link = tocLinks.find(a => a.getAttribute('href') === '#' + id);
+                    if (!link) return;
+                    tocLinks.forEach(l => l.classList.remove('active'));
+                    link.classList.add('active');
+                });
+            }, opts);
+            sections.forEach(s => obs.observe(s));
+        })();
+    </script>
+</body>
+</html>

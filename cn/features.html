@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" class="scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BasisVR – 功能</title>
+
+    <meta name="description" content="探索 BasisVR 当前的能力与路线图：网络、语音、虚拟形象、交互、世界、SDK、渲染、性能、设备等。" />
+    <meta property="og:title" content="BasisVR – 功能" />
+    <meta property="og:description" content="全面了解 BasisVR 的现有功能以及即将推出的内容。" />
+    <meta property="og:image" content="https://basisvr.org/Images/basisdiscord2-og.jpg" />
+    <meta name="theme-color" content="#ef1237" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#100f27" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&amp;display=swap" rel="stylesheet" />
+
+    <!-- Tailwind (CDN) -->
+    <link rel="stylesheet" href="/dist/tailwind.css" />
+
+    <!-- Theme (also provides the Tailwind CDN config) -->
+    <script src="/theme.js" defer></script>
+
+    <!-- Custom styles (no @apply so it works with CDN) -->
+    <style>
+        /* Section card wrapper (boxed look) */
+        .section-card {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 18px;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+            backdrop-filter: saturate(120%);
+            padding: 18px;
+        }
+
+        .dark .section-card {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+            box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+        }
+        /* Chips & badges */
+        .chip {
+            white-space: nowrap;
+            border: 1px solid rgba(0,0,0,0.1);
+            background: rgba(255,255,255,0.7);
+            color: rgba(17,24,39,1);
+            border-radius: 12px;
+            padding: 6px 10px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .dark .chip {
+            border-color: rgba(255,255,255,0.1);
+            background: rgba(255,255,255,0.08);
+            color: rgba(243,244,246,1);
+        }
+
+        .chip:hover {
+            background: rgba(249,250,251,0.9);
+        }
+
+        .dark .chip:hover {
+            background: rgba(255,255,255,0.12);
+        }
+
+        .chip.active {
+            background: rgba(17,24,39,1);
+            color: #fff;
+        }
+
+        .dark .chip.active {
+            background: #fff;
+            color: #111827;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            border: 1px solid rgba(0,0,0,0.1);
+            background: rgba(255,255,255,0.7);
+            color: rgba(75,85,99,1);
+            border-radius: 999px;
+            padding: 6px 10px;
+            font-size: 11px;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+        }
+
+        .dark .badge {
+            border-color: rgba(255,255,255,0.1);
+            background: rgba(255,255,255,0.08);
+            color: rgba(209,213,219,1);
+        }
+
+        /* Feature and mini cards */
+        .card {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 16px;
+            padding: 16px;
+            transition: transform .2s ease, box-shadow .2s ease;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+            backdrop-filter: saturate(120%);
+        }
+
+        .dark .card {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+        }
+
+        .mini-card {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 12px;
+            padding: 10px 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: saturate(120%);
+        }
+
+        .dark .mini-card {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+        }
+
+        .icn {
+            display: inline-flex;
+            width: 36px;
+            height: 36px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: #111827;
+            color: #fff;
+        }
+
+        .dark .icn {
+            background: #fff;
+            color: #111827;
+        }
+
+        .status {
+            margin-left: 8px;
+            border: 1px solid;
+            border-radius: 999px;
+            padding: 2px 8px;
+            font-size: 11px;
+        }
+
+            .status.available {
+                background: rgba(16,185,129,0.12);
+                color: rgb(5,150,105);
+                border-color: rgba(16,185,129,0.3);
+            }
+
+            .status.wip {
+                background: rgba(245,158,11,0.12);
+                color: rgb(217,119,6);
+                border-color: rgba(245,158,11,0.3);
+            }
+
+            .status.planned {
+                background: rgba(168,85,247,0.12);
+                color: rgb(147,51,234);
+                border-color: rgba(168,85,247,0.3);
+            }
+
+            .status.addon {
+                background: rgba(14,165,233,0.12);
+                color: rgb(2,132,199);
+                border-color: rgba(14,165,233,0.3);
+            }
+
+        .accordion {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 16px;
+            padding: 12px 14px;
+        }
+
+        .dark .accordion {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+        }
+
+        .accordion > summary {
+            list-style: none;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+            .accordion > summary::-webkit-details-marker {
+                display: none;
+            }
+
+        .toc-link {
+            display: block;
+            border-radius: 10px;
+            padding: 8px 10px;
+            color: rgba(75,85,99,1);
+        }
+
+        .dark .toc-link {
+            color: rgba(209,213,219,1);
+        }
+
+        .toc-link:hover {
+            background: rgba(0,0,0,0.05);
+        }
+
+        .dark .toc-link:hover {
+            background: rgba(255,255,255,0.08);
+        }
+
+        .toc-link.active {
+            color: var(--tw-brand, #ef1237);
+            background: rgba(239,18,55,0.08);
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+
+    <!-- Site styles -->
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="bg-white text-gray-800 dark:bg-basisbg dark:text-gray-100 antialiased">
+    <!-- Backdrop -->
+    <div id="site-bg" aria-hidden="true" class="site-bg"></div>
+
+    <!-- Shell -->
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <!-- Top bar -->
+        <div class="flex items-center justify-between pt-8 pb-5 sm:pt-12 lg:-mx-2">
+            <a href="/cn/" class="inline-flex items-center gap-3">
+                <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
+                     alt="BasisVR 标志"
+                     class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
+                <span class="font-semibold text-lg">BasisVR</span>
+            </a>
+            <div class="flex items-center">
+                <!-- Nav -->
+                <nav class="flex items-center gap-3 md:gap-6">
+                    <a href="/cn/"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">首页</a>
+                    <a href="/cn/features"
+                        class="hidden sm:inline text-sm font-semibold text-brand" aria-current="page">功能</a>
+                    <a href="https://docs.basisvr.org" target="_blank"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">文档</a>
+                    <a href="/cn/funding"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">资助</a>
+                    <a href="/cn/philosophy"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">理念</a>
+                    <a href="/cn/packages"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">扩展包</a>
+                </nav>
+                <!-- Language and github -->
+                <div class="flex items-center sm:border-l border-slate-100 ml-6 pl-6">
+                    <button data-popover-target="chg-lang" data-popover-trigger="click" type="button" class="text-gray-500 hover:text-gray-700">
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M4.545 6.714 4.11 8H3l1.862-5h1.284L8 8H6.833l-.435-1.286zm1.634-.736L5.5 3.956h-.049l-.679 2.022z"/>
+                            <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31"/>
+                        </svg>
+                    </button>
+                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-44 max-h-[70vh] overflow-y-auto text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
+                        <div class="px-6 py-4">
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="en" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/')">English</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hans" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/cn/')">简体中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hant" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/tw/')">繁體中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es/')">Español</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es-MX" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es-mx' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es-mx/')">Español (México)</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="pt" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/pt/')">Português</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="fr" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/fr/')">Français</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="de" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/de/')">Deutsch</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="it" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/it' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/it/')">Italiano</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="nl" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/nl' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/nl/')">Nederlands</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ru" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ru' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ru/')">Русский</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ar" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ar' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ar/')">العربية</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="hi" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/hi' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/hi/')">हिन्दी</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="bn" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/bn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/bn/')">বাংলা</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ur" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ur' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ur/')">اردو</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ja" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ja/')">日本語</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="af" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/af/')">Afrikaans</a></div>
+                        </div>
+                        <div data-popper-arrow></div>
+                    </div>
+                    <a href="https://github.com/BasisVR/basis" target="_blank" class="ml-6 block text-gray-500 hover:text-gray-700">
+                        <span class="sr-only">GitHub 上的 BasisVR</span>
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero -->
+        <header class="relative overflow-hidden rounded-3xl border border-black/5 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-6 sm:p-10">
+            <div class="grid gap-8 lg:grid-cols-[1.3fr_1fr] items-center">
+                <div>
+                    <h1 class="mt-4 text-4xl/tight sm:text-5xl/tight font-extrabold">
+                        构建 VR 应用，<span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">从容扩展</span>
+                    </h1>
+                    <p class="mt-4 max-w-xl text-sm sm:text-base text-gray-600 dark:text-gray-300">
+                        探索 Basis Framework 现有的功能以及即将推出的内容。<br>我们追求整洁的架构、高效的系统，以及创作者优先的工具链。
+                    </p>
+                </div>
+
+                <!-- Visual -->
+                <div class="relative">
+                    <img width="1920" height="1080" decoding="async" loading="lazy" src="/Images/NameplateMassAmount.webp"
+                         alt="BasisVR 展示" class="aspect-video w-full rounded-2xl border border-black/10 dark:border-white/10 object-cover shadow" />
+                </div>
+            </div>
+        </header>
+
+        <!-- Controls: status filter + search + layout toggle -->
+        <div class="mt-6 rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 sm:p-4">
+            <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+                <div class="flex flex-wrap items-center gap-2">
+                    <button type="button" class="chip active" data-status="all">全部</button>
+                    <button type="button" class="chip" data-status="available">可用</button>
+                    <button type="button" class="chip" data-status="wip">进行中</button>
+                    <button type="button" class="chip" data-status="planned">计划中</button>
+                    <button type="button" class="chip" data-status="addon">扩展</button>
+                    <button type="button" class="chip" data-status="thirdparty">第三方</button>
+                </div>
+                <div class="flex flex-wrap items-center gap-3">
+                    <input id="search" type="search" placeholder="搜索功能…"
+                           class="w-full sm:w-60 rounded-xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand" />
+                    <span id="count" class="text-xs text-gray-500 whitespace-nowrap"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main split layout -->
+        <div class="mt-8 grid gap-8 lg:grid-cols-[260px,1fr]">
+            <!-- Sticky Sidebar -->
+            <aside class="lg:sticky lg:top-4 h-fit">
+                <nav class="rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3">
+                    <p class="px-2 pb-2 text-[11px] uppercase tracking-wider text-gray-500 dark:text-gray-400">分区</p>
+                    <ol id="toc" class="space-y-1 text-sm">
+                        <li><a href="#networking" class="toc-link">网络与同步</a></li>
+                        <li><a href="#voice" class="toc-link">语音与音频</a></li>
+                        <li><a href="#avatars" class="toc-link">虚拟形象与动画</a></li>
+                        <li><a href="#interaction" class="toc-link">交互与移动</a></li>
+                        <li><a href="#social" class="toc-link">社交与 UI</a></li>
+                        <li><a href="#worlds" class="toc-link">世界与创作工具</a></li>
+                        <li><a href="#devices" class="toc-link">设备</a></li>
+                        <li><a href="#rendering" class="toc-link">渲染与兼容性</a></li>
+                        <li><a href="#performance" class="toc-link">性能与安全</a></li>
+                        <li><a href="#build" class="toc-link">构建与管线</a></li>
+                        <li><a href="#thirdparty" class="toc-link">第三方与开源</a></li>
+                        <li><a href="#roadmap" class="toc-link">路线图</a></li>
+                    </ol>
+                </nav>
+
+                <!-- Quick links -->
+                <div class="mt-3 space-y-3">
+                    <a href="https://docs.basisvr.org" target="_blank"
+                       class="block rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 text-sm hover:ring-2 hover:ring-brand">
+                        <div class="flex items-center justify-between">
+                            <span>入门指南</span><span class="text-gray-500">↗</span>
+                        </div>
+                    </a>
+                    <a href="https://github.com/BasisVR/basis/issues" target="_blank"
+                       class="block rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 text-sm hover:ring-2 hover:ring-brand">
+                        <div class="flex items-center justify-between">
+                            <span>提出功能请求</span><span class="text-gray-500">↗</span>
+                        </div>
+                    </a>
+                </div>
+            </aside>
+
+            <!-- Content column (boxed sections) -->
+            <main id="contentRoot" class="space-y-8">
+                <!-- Networking & Sync -->
+                <section id="networking" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">网络与同步</h2>
+                        <span class="badge">核心</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="networking,sync,scalability,burst,multithreaded,litenetlib">
+                            <div class="icn">🌐</div>
+                            <h3 class="mt-3 font-semibold">网络层 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                已在<strong>数千名用户同时在线</strong>的场景中得到验证，全面采用 Burst 与多线程深度优化。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="protocols,worlds,props,avatars">
+                            <div class="icn">📡</div>
+                            <h3 class="mt-3 font-semibold">世界/道具/虚拟形象协议 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                为世界、道具和虚拟形象专门打造的复制与交互协议。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="avatars,sync,netcode,ik,tracking,blendshapes,interactions,expressions">
+                            <div class="icn">🧑‍🚀</div>
+                            <h3 class="mt-3 font-semibold">同步虚拟形象 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                低延迟的虚拟形象复制，包含眼睛、手部和动画驱动，
+                                全身 <strong>IK 复制</strong>，以及可扩展的<strong>额外追踪数据协议</strong>
+                                （例如<strong>BlendShape</strong>、<strong>自定义交互</strong>和<strong>表情</strong>）。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="objects,sync,ownership,replication,props,pickups,seats">
+                            <div class="icn">🧱</div>
+                            <h3 class="mt-3 font-semibold">物体同步 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                <strong>所有权复制与变换同步</strong>，适用于道具、物理拾取物和座位，更多物体类型将陆续支持。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="p2p,peer-to-peer,nat,hole-punching,direct,latency">
+                            <div class="icn">🤝</div>
+                            <h3 class="mt-3 font-semibold">点对点 + NAT 穿透 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                直接的点对点连接，用于低延迟的数据和语音传输，并支持自动 NAT 打洞（包括针对困难/对称型 NAT 的端口预测批量探测）。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="security,encryption,chacha20,poly1305,transport,privacy">
+                            <div class="icn">🔐</div>
+                            <h3 class="mt-3 font-semibold">加密传输 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                点对点/直连链路采用 ChaCha20-Poly1305 加密，确保流量私密。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="compression,bandwidth,lz4,deflate,optimization">
+                            <div class="icn">🗜️</div>
+                            <h3 class="mt-3 font-semibold">网络压缩 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                在虚拟形象包和数据通道上使用 LZ4 和 Deflate 压缩，并为服务器端虚拟形象包使用经字典训练的 <strong>Zstandard</strong>，在大规模场景下节省带宽。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="hosting,server,client-hosted,.net,dedicated,cross-platform">
+                            <div class="icn">🖥️</div>
+                            <h3 class="mt-3 font-semibold">灵活的托管方式 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                可直接由客户端托管快速会话，也可运行你自己的专用服务器。
+                                专用服务器是一款跨平台的 <strong>.NET</strong> 应用，首次启动时提供设置向导。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="moderation,admin,permissions,kick,block,shout,server">
+                            <div class="icn">🛡️</div>
+                            <h3 class="mt-3 font-semibold">服务器管理与审核 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                基于 UUID 的管理员/权限组、踢出与临时封禁控制，以及由服务器发起的全服广播。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="crash,error,reporting,diagnostics,opt-in,telemetry">
+                            <div class="icn">🐞</div>
+                            <h3 class="mt-3 font-semibold">崩溃与错误报告 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                客户端错误报告需用户选择加入，会（压缩后）转发至服务器用于诊断；在服务器启用前默认关闭。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="transport,backends,pluggable,litenetlib,modular,netcode">
+                            <div class="icn">🔌</div>
+                            <h3 class="mt-3 font-semibold">可替换的网络后端 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                传输层可插拔：默认使用可靠 UDP（LiteNetLib），也可以注册其他后端，无需改动游戏代码。
+                            </p>
+                        </li>
+                        <li class="card" data-status="addon" data-tags="websocket,transport,web,browser,udp blocked,networking">
+                            <div class="icn">🕸️</div>
+                            <h3 class="mt-3 font-semibold">WebSocket 传输 <em class="status addon">扩展</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Web 版本通过 WebSocket 连接，原生客户端也可在屏蔽 UDP 的网络中使用它。可从<a href="/cn/packages" class="underline hover:text-brand">扩展包注册表</a>安装到客户端和服务器。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="steam,lobby,relay,transport,friends,invites,no port forwarding">
+                            <div class="icn">🎮</div>
+                            <h3 class="mt-3 font-semibold">Steam 传输与大厅 <em class="status addon">扩展</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                通过 Steam 中继，凭 Steam ID 加入主机或专用服务器，无需端口转发，也不会暴露 IP 地址。大厅扩展包增加了托管、好友邀请和大厅浏览器。仅限桌面端。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="lan,local network,discovery,mdns,dns-sd,servers">
+                            <div class="icn">🏠</div>
+                            <h3 class="mt-3 font-semibold">局域网发现 <em class="status addon">扩展</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                本地网络中的服务器会自动出现在服务器面板中，无需输入地址。托管会话和专用服务器都可以通过 mDNS/DNS-SD 进行广播。
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Voice & Audio -->
+                <section id="voice" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">语音与音频</h2>
+                        <span class="badge">核心</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="voice,opus,codec,fec,jitter,packet loss,microphone">
+                            <div class="icn">🎙️</div>
+                            <h3 class="mt-3 font-semibold">Opus 语音聊天 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                基于 <strong>Opus</strong>（48&nbsp;kHz）的实时语音，支持前向纠错；抖动缓冲和丢包隐藏让语音在不稳定的网络中依然流畅。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="noise suppression,rnnoise,denoise,microphone,neural">
+                            <div class="icn">🔇</div>
+                            <h3 class="mt-3 font-semibold">噪声抑制 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                基于神经网络的 <strong>RNNoise</strong> 降噪门会在声音离开你的设备之前就去除麦克风中的背景噪声。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="microphone,agc,noise gate,vad,limiter,processing">
+                            <div class="icn">🎚️</div>
+                            <h3 class="mt-3 font-semibold">麦克风处理套件 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                自动增益控制、噪声门、语音活动检测和输入限幅器，均可在设置中调节，并支持设备选择。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="spatial,3d audio,proximity,positional,falloff">
+                            <div class="icn">🧭</div>
+                            <h3 class="mt-3 font-semibold">空间化 3D 语音 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                每位发言者的声音都从其嘴部发出，并带有距离衰减，实现自然的近距离聊天。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="talk modes,whisper,shout,private,direct,broadcast">
+                            <div class="icn">🗣️</div>
+                            <h3 class="mt-3 font-semibold">通话模式 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                除常规近距离聊天外，还有定向、私人群组、P2P 直连以及管理员<strong>喊话</strong>（非空间化广播）模式。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="volume,mute,block,per-player,audio">
+                            <div class="icn">🔊</div>
+                            <h3 class="mt-3 font-semibold">单独调节玩家音量与静音 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                可单独调节或静音任意玩家；个人屏蔽列表能让某人彻底消音。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="audiolink,audio-reactive,shaders,visuals,integration">
+                            <div class="icn">🎵</div>
+                            <h3 class="mt-3 font-semibold">AudioLink <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                为着色器提供音频响应数据（AudioLink），在桌面/VR 模式切换时也不会中断，适用于会随音频变化的世界和虚拟形象。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="steam audio,hrtf,spatial,occlusion,reflections,optional">
+                            <div class="icn">🌐</div>
+                            <h3 class="mt-3 font-semibold">Steam Audio <em class="status addon">扩展</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                内置 Steam Audio，当世界或虚拟形象选择启用时，提供高级 HRTF、遮挡和反射空间化效果。
+                            </p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Avatars & Animation -->
+                <section id="avatars" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">虚拟形象与动画</h2>
+                        <span class="badge">核心</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="avatars,customization,sdk,upload">
+                            <div class="icn">🧩</div>
+                            <h3 class="mt-3 font-semibold">自定义虚拟形象 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                使用你自己的虚拟形象，配合简化的<strong>构建</strong>流程、上传钩子和灵活的虚拟形象 SDK。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="ik,animation,burst,full body">
+                            <div class="icn">🦵</div>
+                            <h3 class="mt-3 font-semibold">全身 IK（Burst） <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Eerie Movement 解算器借助 Burst 驱动脊柱、手臂和腿部，支持胸部与髋部追踪器、肘部与膝部追踪器、耸肩，以及肘部/膝部的柔性限制。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="lip sync,visemes,openlipsync,onnx,neural,mpeg-4">
+                            <div class="icn">🗣️</div>
+                            <h3 class="mt-3 font-semibold">神经网络口型同步 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                OpenLipSync 运行 <strong>ONNX 神经网络</strong>，直接根据语音驱动 15 个 MPEG-4 视位，采用池化推理，可扩展到大型房间。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="blink,facial,simulation,eyes,expressions">
+                            <div class="icn">😉</div>
+                            <h3 class="mt-3 font-semibold">自动眨眼与面部模拟 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                自动眨眼和面部模拟让面部栩栩如生，在有真实面部追踪时可被覆盖。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="eyes,gaze,saccades,social,driver,eye tracking">
+                            <div class="icn">👀</div>
+                            <h3 class="mt-3 font-semibold">眼部驱动与社交注视 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                程序化眼动，包括扫视、平滑追踪，以及基于生理学的对他人的社交注视，可被真实眼动追踪输入覆盖。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="hands,fingers,animation,driver">
+                            <div class="icn">🤲</div>
+                            <h3 class="mt-3 font-semibold">手部/手指驱动 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                逐手指的姿势和手势，带来自然的临场感。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="secondary motion,physics,jiggle,jobs,burst">
+                            <div class="icn">🪗</div>
+                            <h3 class="mt-3 font-semibold">抖动物理（可交互） <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                基于 Jobs 的挤压拉伸抖动物理，支持交互。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="animation,driver,avatars,blends,state">
+                            <div class="icn">🎛️</div>
+                            <h3 class="mt-3 font-semibold">动画驱动 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                集中式动画驱动，保证混合与状态的一致性。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="foot,ik,locomotion,placement,terrain">
+                            <div class="icn">🦶</div>
+                            <h3 class="mt-3 font-semibold">脚部放置 IK <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                在不平整的地面上程序化落脚，带来自然的站姿和步态。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="height,scale,calibration,proportions">
+                            <div class="icn">📐</div>
+                            <h3 class="mt-3 font-semibold">身高与比例校准 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                根据你的眼睛高度或臂展自动校准虚拟形象的身高和比例，使其与你现实中的身体比例相符。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="full body tracking,fbt,trackers,calibration,constellation,steamvr">
+                            <div class="icn">🎯</div>
+                            <h3 class="mt-3 font-semibold">全身追踪器校准 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                为 SteamVR 追踪器和 Constellation 方案提供分阶段引导式校准，包括追踪器配对。校准结果会在会话之间保留。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="blendshapes,morphs,sync,expressions,network">
+                            <div class="icn">😶</div>
+                            <h3 class="mt-3 font-semibold">BlendShape 同步 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                联网同步的 BlendShape，让自定义表情和形变同步给所有人，并采用紧凑编码节省带宽。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="motion recording,mocap,playback,capture,tooling">
+                            <div class="icn">🎥</div>
+                            <h3 class="mt-3 font-semibold">动作录制 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                每帧将本地虚拟形象的姿势、根运动和额外骨骼记录到磁盘，然后将录制内容转换为人形 AnimationClip。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="face tracking,eye tracking,comms,arkit,unified expressions,osc,hvr">
+                            <div class="icn">😀</div>
+                            <h3 class="mt-3 font-semibold">面部与眼动追踪通信 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                HVR Comms 通过虚拟形象协议，将眼动和面部追踪数据（ARKit / Unified Expressions）传送给远程玩家。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="webcam,mediapipe,tracking,face,body,hands,gaze,blendshapes">
+                            <div class="icn">📷</div>
+                            <h3 class="mt-3 font-semibold">摄像头面部与身体追踪 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                由 MediaPipe 驱动的摄像头追踪，将头部、身体、手部与手指姿势、视线以及 ARKit 风格的 BlendShape 作为合成追踪器输入（需要 MediaPipe 插件）。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="avatars,ui,pedestals,selector,showcase">
+                            <div class="icn">🗿</div>
+                            <h3 class="mt-3 font-semibold">虚拟形象展台 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                用于展示和选择虚拟形象的交互式展台，支持生成和预览。
+                            </p>
+                        </li>
+                        <li class="card" data-status="wip" data-tags="vrm,gltf,glb,avatars,import,license,url">
+                            <div class="icn">📦</div>
+                            <h3 class="mt-3 font-semibold">VRM 与 glTF 虚拟形象 <em class="status wip">进行中</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                通过拖放文件或直接输入 URL 即可穿戴 VRM 和 glTF 虚拟形象，服务器会将文件转发给其他玩家。穿戴前会显示受限的 VRM 许可。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="fingers,grasp,pose override,hands,props,api">
+                            <div class="icn">✊</div>
+                            <h3 class="mt-3 font-semibold">手指覆盖与抓握 <em class="status wip">进行中</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                脚本可以逐根手指或逐个关节覆盖手指姿势，抓握解算器会让手指包裹住手持的道具和表面。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="constraints,aim,look-at,parent,damped,chains,burst">
+                            <div class="icn">🔗</div>
+                            <h3 class="mt-3 font-semibold">约束解算器 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                基于 Burst 的解算器，支持 SDK 的位置、旋转、缩放、父级、瞄准、注视和阻尼约束，以及约束链。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="authored motion,procedural,oscillation,spin,animation,burst">
+                            <div class="icn">🌀</div>
+                            <h3 class="mt-3 font-semibold">自定义运动 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                由创作者编写的程序化运动（摆动、旋转、链式运动），作用于虚拟形象和道具，由 Burst Job 系统驱动。
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Interaction & Movement -->
+                <section id="interaction" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">交互与移动</h2>
+                        <span class="badge">玩法</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="wip" data-tags="locomotion,walk,fly,no-clip,movement,crouch">
+                            <div class="icn">🚶</div>
+                            <h3 class="mt-3 font-semibold">移动模式 <em class="status wip">进行中</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                行走、飞行和穿墙移动，过渡平滑，并支持蹲伏/姿态混合。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="controller,character,movement,responsive">
+                            <div class="icn">🏃</div>
+                            <h3 class="mt-3 font-semibold">快速角色控制器 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                响应灵敏的移动，专为社交 VR 和人数密集的会话调校。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="pickup,grab,physics,joints,constraints,interactables">
+                            <div class="icn">✋</div>
+                            <h3 class="mt-3 font-semibold">物理拾取与抓取 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                通过物理关节、父级约束和高亮反馈来抓取、投掷和操作道具。在桌面端，按住 Shift 并滚动鼠标滚轮可缩放手持的道具。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="seat,sitting,networked,pose">
+                            <div class="icn">🪑</div>
+                            <h3 class="mt-3 font-semibold">座位与就座 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                坐在可交互的座位上，姿势会联网同步。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="snap,knob,lever,switch,detent,interactables,controls">
+                            <div class="icn">🎚️</div>
+                            <h3 class="mt-3 font-semibold">吸附控件 <em class="status addon">扩展</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                旋钮、拉杆和开关可吸附到档位并按位置触发事件，支持抓取、激光或桌面输入。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="vehicles,physics,driving,seats,wheels,thrusters,networked">
+                            <div class="icn">🚗</div>
+                            <h3 class="mt-3 font-semibold">载具 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                通用的物理载具系统，包含座位、车轮/推进器、引擎音效和联网同步。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="camera,photo,depth of field,360,stereo,pip,streaming">
+                            <div class="icn">📸</div>
+                            <h3 class="mt-3 font-semibold">手持相机 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                可抓取的游戏内相机，支持 PNG/EXR/360° 拍摄、景深、按相机设置的后处理和渲染通道，并可将实时视频输出到 Spout（Windows）、Syphon（macOS）和 v4l2loopback（Linux）。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="prop,game,pool,billiards">
+                            <div class="icn">🎱</div>
+                            <h3 class="mt-3 font-semibold">台球桌（移植） <em class="status addon">扩展</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                完整的多人台球桌，非常适合社交中心和演示。
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="images,gif,drag and drop,pickup,png,jpeg">
+                            <div class="icn">🖼️</div>
+                            <h3 class="mt-3 font-semibold">图片拾取物 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                将 PNG、JPEG 或 GIF 拖到窗口中，即可生成一张可抓取的联网图片。动图 GIF 会为所有人同步播放，图片数据从不存储在服务器上。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="trackers,props,bind,steamvr,openxr,pickup">
+                            <div class="icn">📍</div>
+                            <h3 class="mt-3 font-semibold">绑定追踪器的道具 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                将 SteamVR 或 OpenXR 追踪器绑定到生成的道具上，追踪器的姿态每帧驱动道具，并同步给远程玩家。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="accessibility,one handed,controller,input">
+                            <div class="icn">🖐️</div>
+                            <h3 class="mt-3 font-semibold">单手模式 <em class="status wip">进行中</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                只用一个控制器游玩。单手模式会自动选择手，也可以设定为左手或右手。
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Social & UI -->
+                <section id="social" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">社交与 UI</h2>
+                        <span class="badge">社交</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="nameplates,chat bubble,typing,speaking,ui">
+                            <div class="icn">🏷️</div>
+                            <h3 class="mt-3 font-semibold">名牌 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                每个虚拟形象上方的 3D 名牌，带发言指示、聊天气泡和输入状态，经过烘焙和分摊处理，适合大型房间。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="text chat,messages,typing,history,communication">
+                            <div class="icn">💬</div>
+                            <h3 class="mt-3 font-semibold">文字聊天 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                联网文字聊天，带输入提示和历史记录。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="keyboard,virtual,text input,vr,layouts,mobile">
+                            <div class="icn">⌨️</div>
+                            <h3 class="mt-3 font-semibold">虚拟键盘 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                游戏内键盘，用于在 VR 中输入文字，布局可自定义；也支持桌面端和移动端的实体键盘。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="player list,users,roster,mute,interact">
+                            <div class="icn">👥</div>
+                            <h3 class="mt-3 font-semibold">玩家列表 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                查看实例中的所有人并对其进行操作：静音、调节音量或屏蔽。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="mute,block,moderation,temp-block,safety">
+                            <div class="icn">🔕</div>
+                            <h3 class="mt-3 font-semibold">静音、屏蔽与审核 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                单独调节玩家的静音/音量、个人屏蔽列表，以及版主临时封禁控制。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="notifications,toast,alerts,join,leave">
+                            <div class="icn">🔔</div>
+                            <h3 class="mt-3 font-semibold">通知 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                应用内通知中心，显示加入、离开、下载和系统事件。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="settings,ux,players,live-apply">
+                            <div class="icn">⚙️</div>
+                            <h3 class="mt-3 font-semibold">简易设置系统 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                对玩家友好的设置，默认值合理，修改后即时生效。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="localization,language,cjk,font fallback,i18n,accessibility">
+                            <div class="icn">🌍</div>
+                            <h3 class="mt-3 font-semibold">本地化与字体回退 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                内置 UI 本地化，并为日文、中文和韩文文本提供自动 CJK 字体回退。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="url,deep link,prompt,safety,web">
+                            <div class="icn">🔗</div>
+                            <h3 class="mt-3 font-semibold">深层链接 / URL 提示 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                打开外部 URL 和深层链接前，会在游戏内显示安全提示。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="ui,programmatic,code,api,panels">
+                            <div class="icn">🔧</div>
+                            <h3 class="mt-3 font-semibold">程序化 UI <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                通过代码构建和驱动游戏内 UI，实现完全自定义的界面。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="ui,panel,spawner,system">
+                            <div class="icn">🪟</div>
+                            <h3 class="mt-3 font-semibold">面板 UI 系统 <em class="status wip">进行中</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                生成面板并管理游戏内 UI 流程。
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="sharing,content share,portals,links,folders,settings,orbs">
+                            <div class="icn">🔮</div>
+                            <h3 class="mt-3 font-semibold">内容分享 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                将虚拟形象、道具、链接、文本、库文件夹、设置和世界传送门以可分享光球的形式交给身边的人。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="favourites,favorites,settings,quick access">
+                            <div class="icn">⭐</div>
+                            <h3 class="mt-3 font-semibold">收藏 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                将最常改动的设置固定下来，一键即可访问。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="servers,directory,connect,host,panel,optional">
+                            <div class="icn">🗂️</div>
+                            <h3 class="mt-3 font-semibold">服务器面板 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                带有连接和托管控制的服务器目录。它是一个可选扩展包，因此应用也可以不包含它。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="freehand,radial,hand menu,props,api">
+                            <div class="icn">🌸</div>
+                            <h3 class="mt-3 font-semibold">徒手菜单 <em class="status wip">进行中</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                环形手部菜单，提供直接调用 API，道具可借此添加自己的菜单项。
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Worlds & Creator Tools -->
+                <section id="worlds" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">世界与创作工具</h2>
+                        <span class="badge">创作</span>
+                    </header>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="sdk,worlds,props,avatars,developers">
+                            <div class="icn">🧰</div>
+                            <h3 class="mt-3 font-semibold">虚拟形象、世界与道具 SDK <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">通过示例、组件和钩子扩展 BasisVR。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="mirrors,debug,avatars">
+                            <div class="icn">🪞</div>
+                            <h3 class="mt-3 font-semibold">镜子 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">可配置的镜子，适用于设置、调试和社交空间。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="gizmos,scene,tools,debug">
+                            <div class="icn">🧭</div>
+                            <h3 class="mt-3 font-semibold">世界空间 Gizmo <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">在世界空间中直接使用变换 Gizmo 和调试图元，加快迭代。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="bundles,build,content,loading">
+                            <div class="icn">📦</div>
+                            <h3 class="mt-3 font-semibold">资源包管理 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">整理、打包以及加载/卸载内容资源包。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="video,media player,rtsp,rtmp,hardware decode,streaming">
+                            <div class="icn">🎬</div>
+                            <h3 class="mt-3 font-semibold">媒体播放器 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                直播和点播的视频与音频。Rust 引擎使用平台的硬件解码器直接解码到 GPU 纹理，支持按扬声器分配音频、字幕、播放列表以及中途加入同步。目前支持 Windows、Android 和 Linux。可选的 yt-dlp 附加组件可将网页 URL 解析为媒体流。
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="cilbox,sandbox,scripting,security,cil,untrusted">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold">沙盒脚本（CILBox） <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                CIL（C#）解释器沙盒在白名单 API 之后运行不受信任的世界/虚拟形象/道具脚本，让社区内容能够安全地附带逻辑。适配层涵盖输入、触觉反馈、音频、网络、存档、菜单、计算着色器、渲染器射线检测等，内置的分析器可显示每个脚本的开销。
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="console,debug,tools,diagnostics">
+                            <div class="icn">🖥️</div>
+                            <h3 class="mt-3 font-semibold">自定义控制台显示 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">应用内诊断与开发者工具。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="audiolink,audio-reactive,worlds,shaders">
+                            <div class="icn">🎆</div>
+                            <h3 class="mt-3 font-semibold">音频响应世界 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">集成 AudioLink，让世界和虚拟形象的着色器随音乐和语音做出反应。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="screen share,desktop,window,h.264,streaming,audio">
+                            <div class="icn">🖥️</div>
+                            <h3 class="mt-3 font-semibold">屏幕共享 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                将显示器或窗口连同其声音共享到世界中的屏幕上。画面经硬件 H.264 编码，只发送给正在看该屏幕的玩家。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="capture,blender,recording,machinima,export,animation">
+                            <div class="icn">🎬</div>
+                            <h3 class="mt-3 font-semibold">场景捕捉到 Blender <em class="status wip">进行中</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                录制场景（每个虚拟形象的骨骼、BlendShape、眼睛和抖动物理，世界和道具及其材质、灯光、相机以及麦克风音频），并使用随附的导入器在 Blender 4.2+ 中重建。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="inspector,hierarchy,debug,tools,read only">
+                            <div class="icn">🔍</div>
+                            <h3 class="mt-3 font-semibold">Basis Inspector <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                内置道具，以类似 Unity Hierarchy 和 Inspector 的方式展示正在运行的场景。可浏览每个已加载的场景并实时查看组件值。仅可读取。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="creator guide,editor,docs,onboarding,sdk">
+                            <div class="icn">📘</div>
+                            <h3 class="mt-3 font-semibold">创作者指南 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                编辑器内指南，引导创作者设置并构建虚拟形象、世界和道具。
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Devices -->
+                <section id="devices" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">设备</h2>
+                        <span class="badge">运行时</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="runtime,vr,desktop,hot swap,mode switch,on-the-fly">
+                            <div class="icn">🔥</div>
+                            <h3 class="mt-3 font-semibold">运行时热切换 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                无需重启即可在桌面和 VR 之间即时热切换。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="steamvr,openvr,pcvr,integration">
+                            <div class="icn">🕹️</div>
+                            <h3 class="mt-3 font-semibold">SteamVR / OpenVR <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                支持 PCVR 设备和运行时。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="openxr,standard,integration">
+                            <div class="icn">🧩</div>
+                            <h3 class="mt-3 font-semibold">OpenXR <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                现代 XR 标准，提供广泛的设备兼容性。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="android,standalone,builds,quest">
+                            <div class="icn">🤖</div>
+                            <h3 class="mt-3 font-semibold">Android / 一体机 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                面向移动设备和 Quest 等一体机头显的独立构建管线。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="windows,linux,desktop,cross-platform">
+                            <div class="icn">🐧</div>
+                            <h3 class="mt-3 font-semibold">Windows 与 Linux 桌面 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                桌面客户端可同时构建 Windows 和 Linux 版本。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="devices,management,enumeration,status,drivers,controls">
+                            <div class="icn">🧰</div>
+                            <h3 class="mt-3 font-semibold">设备管理系统 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                类似操作系统的设备管理：枚举硬件、启用/禁用，并应用按设备区分的控制映射。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="trackers,steamvr,full body,pucks,visual,models">
+                            <div class="icn">🎯</div>
+                            <h3 class="mt-3 font-semibold">全身追踪器 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                支持 SteamVR 追踪器，提供可视化追踪器模型，并在没有追踪器时提供备用显示。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="facetracking,eye tracking,addons,hardware">
+                            <div class="icn">👁️</div>
+                            <h3 class="mt-3 font-semibold">面部与眼动追踪（第三方） <em class="status addon">扩展</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                虚拟形象驱动栈支持的硬件面部/眼动追踪集成。
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="meta,quest,body tracking,full body,openxr,no trackers">
+                            <div class="icn">🧍</div>
+                            <h3 class="mt-3 font-semibold">Meta 身体追踪 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Quest 头显借助 Meta 的 OpenXR 身体追踪驱动全身，无需实体追踪器。可在一体机模式和 Link 串流下使用。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="slimevr,solarxr,trackers,measurements,calibration">
+                            <div class="icn">🦴</div>
+                            <h3 class="mt-3 font-semibold">SlimeVR 集成 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                从运行中的 SlimeVR 服务器读取你的身体测量数据，自动应用眼睛高度、臂展和身体比例，无需手动校准身高。追踪器状态和电量也会一并读取。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="web,webxr,webgpu,browser,player">
+                            <div class="icn">🌍</div>
+                            <h3 class="mt-3 font-semibold">网页播放器与 WebXR <em class="status wip">进行中</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Basis 的浏览器版本，通过 WebXR 和 WebGPU 提供沉浸式 VR。
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Rendering & Compatibility -->
+                <section id="rendering" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">渲染与兼容性</h2>
+                        <span class="badge">图形</span>
+                    </header>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="urp,rendering,graphics,pipeline">
+                            <div class="icn">🎨</div>
+                            <h3 class="mt-3 font-semibold">内置 URP <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">内置针对 VR 调校的 Unity 通用渲染管线（URP）。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="render pipeline,swap,customization,hdrp,built-in rp">
+                            <div class="icn">🔀</div>
+                            <h3 class="mt-3 font-semibold">可替换的渲染管线 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                需要一些工作量，但只要将 API 转换到 HDRP 或内置渲染管线，一切就能顺利整合。
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="fog,volumetric,urp,lighting,shadows,cookies">
+                            <div class="icn">🌫️</div>
+                            <h3 class="mt-3 font-semibold">体积雾 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">URP 体积雾，支持逐光源散射、阴影和光照遮罩（Cookie）；在 Unity 6 上支持 Render Graph。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="shaders,prewarm,fallback,hitches,materials">
+                            <div class="icn">🎛️</div>
+                            <h3 class="mt-3 font-semibold">着色器预热与回退 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">可选的着色器预热可减少游戏内卡顿；回退修正可确保在切换渲染 API 时材质依然有效。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="unity,versions,compatibility,bleeding edge,lts">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold">紧跟最新版本 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">设计上紧跟最新的 Unity 版本，同时<strong>基本支持旧版本</strong>（主要针对 Unity 6.4）。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="performance,efficiency,burst,jobs,optimization">
+                            <div class="icn">🧠</div>
+                            <h3 class="mt-3 font-semibold">效率优先的系统 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">我们在各处都优先打造极致高效的系统：以性能分析为驱动、启用 Burst，并充分考虑并发。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="urp,vr,renderer,performance,bug fixes,custom pipeline">
+                            <div class="icn">🥽</div>
+                            <h3 class="mt-3 font-semibold">针对 VR 优化的 URP 渲染器 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                我们已针对 VR 优化了渲染器。
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="validation,upgrade guides,compatibility docs">
+                            <div class="icn">📚</div>
+                            <h3 class="mt-3 font-semibold">版本兼容指南 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300"><a href="https://github.com/BasisVR/Basis/blob/developer/UPGRADING.md" target="_blank" rel="noopener" class="underline hover:text-brand">UPGRADING.md</a> 介绍了如何在不同 Unity 版本之间迁移 Basis、URP 分支合并以及已知的坑。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="global illumination,gi,radiance cascades,ray tracing,path tracing,bounce light">
+                            <div class="icn">💡</div>
+                            <h3 class="mt-3 font-semibold">实时全局光照 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                无需烘焙光照贴图即可获得反弹光照，提供屏幕空间、辐射级联和光线追踪三种模式，共用一个降噪器。路径追踪模式在 Unity 之外的独立进程中运行。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="rtao,ambient occlusion,ray tracing,gtao,specular occlusion">
+                            <div class="icn">🌑</div>
+                            <h3 class="mt-3 font-semibold">光线追踪环境光遮蔽 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                基于场景加速结构的光线追踪 AO，带时间降噪，VR 双眼只需一次调度。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="reflections,ssr,ray traced reflections,specular">
+                            <div class="icn">🪞</div>
+                            <h3 class="mt-3 font-semibold">屏幕空间与光线追踪反射 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                屏幕空间反射和光线追踪反射，与全局光照共用同一个降噪器。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="upscaling,dlss,fsr,fsr 2,fsr 3,fsr 4,temporal">
+                            <div class="icn">🔼</div>
+                            <h3 class="mt-3 font-semibold">DLSS 与 FSR 超分辨率 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                使用 DLSS 以及 FSR 2、3、4 进行时间性超分辨率。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="vrs,variable rate shading,foveated rendering,dx11,dx12,vulkan">
+                            <div class="icn">🎯</div>
+                            <h3 class="mt-3 font-semibold">注视点渲染（VRS） <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                可变速率着色降低视野边缘的着色开销，DX11 和更新的 API 均可使用。
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Performance & Safety -->
+                <section id="performance" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">性能与安全</h2>
+                        <span class="badge">速度</span>
+                    </header>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="performance,burst,multithreaded,optimizations,jobs">
+                            <div class="icn">⚡</div>
+                            <h3 class="mt-3 font-semibold">引擎优化 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">热点路径使用 Burst 和并行模式重写，以支持大量玩家。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="safety,performance limits,polys,bones,materials,content police">
+                            <div class="icn">🛡️</div>
+                            <h3 class="mt-3 font-semibold">虚拟形象性能限制 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">客户端对多边形、骨骼、材质、灯光、粒子、碰撞体和抖动骨骼设置硬性拦截（加载前）和软性裁剪（加载后）上限。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="lod,distance,reduction,optimization,scaling">
+                            <div class="icn">📉</div>
+                            <h3 class="mt-3 font-semibold">基于距离的降级 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">对远处的虚拟形象和物体自动降低画质和更新频率。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="compression,quantization,blendshape packing,bandwidth">
+                            <div class="icn">🗜️</div>
+                            <h3 class="mt-3 font-semibold">虚拟形象状态压缩 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">量化的变换和紧凑的 BlendShape 在大规模场景下降低每个虚拟形象的带宽。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="profiler,monitoring,network,diagnostics,in-app">
+                            <div class="icn">📈</div>
+                            <h3 class="mt-3 font-semibold">应用内性能分析器 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">内置性能分析模块（网络、事件驱动、直连），实时洞察性能。</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="tests,ci,automation,performance,regressions">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold">每周测试 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">每周测试会验证新功能和性能，在问题进入 LTS 之前发现性能回退。</p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Build & Pipeline -->
+                <section id="build" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">构建与管线</h2>
+                        <span class="badge">创作</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="upload,build,pipeline">
+                            <div class="icn">🚀</div>
+                            <h3 class="mt-3 font-semibold">上传与构建流程 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                为创作者提供简单直接的内容构建。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="build,stats,analysis,assets,size">
+                            <div class="icn">📊</div>
+                            <h3 class="mt-3 font-semibold">构建大小与资源统计 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                查看构建后的文件大小及逐资源明细，找出体积大的文件并精简资源包。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="validation,avatars,scenes,props,errors,pre-build">
+                            <div class="icn">✅</div>
+                            <h3 class="mt-3 font-semibold">内容验证器 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                构建前对虚拟形象、场景和道具进行验证，在上传前发现错误。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="addressables,dependencies,groups,bundles,memory">
+                            <div class="icn">🗂️</div>
+                            <h3 class="mt-3 font-semibold">Addressable 依赖工具 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                编辑器工具，用于整理资源组并报告依赖关系，从而生成更小、相互隔离的资源包。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="ndmf,non-destructive,avatar,build hook,interop">
+                            <div class="icn">🧱</div>
+                            <h3 class="mt-3 font-semibold">NDMF 虚拟形象管线 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                非破坏性的虚拟形象构建钩子（NDMF），自动映射视位/眼睛，轻松实现互通；安装 NDMF 后生效。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="security,password,bundles,encryption">
+                            <div class="icn">🔒</div>
+                            <h3 class="mt-3 font-semibold">密码保护的资源包 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                使用资源包级密码限制对构建的访问（缓存按密码区分），保护尚未发布的内容。
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="bee,basis,encryption,range requests,assets">
+                            <div class="icn">🐝</div>
+                            <h3 class="mt-3 font-semibold">BEE 文件支持（.bee） <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Basis Encrypted Extension，支持范围请求。
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="packages,registry,shaders,transports,community,install">
+                            <div class="icn">📚</div>
+                            <h3 class="mt-3 font-semibold">扩展包注册表 <em class="status available">可用</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                可选扩展包和社区扩展包（着色器、传输层、光照、转换器）可从 Basis <a href="/cn/packages" class="underline hover:text-brand">扩展包注册表</a>安装。
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Third-Party & Open Source -->
+                <section id="thirdparty" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">第三方与开源</h2>
+                        <span class="badge">致谢</span>
+                    </header>
+                    <p class="mt-3 text-sm text-gray-600 dark:text-gray-300">
+                        Basis 站在众多优秀开源项目的肩膀上。以下是我们内置和依赖的第三方扩展包，均采用宽松许可证（MIT、Apache-2.0 或 BSD）。我们也使用了 Unity 自家的扩展包（URP、OpenXR），应用内的<strong>第三方许可证</strong>面板载有完整的许可文本。
+                    </p>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="thirdparty" data-tags="opus,voice,codec,audio,avionblock,bsd,mit">
+                            <div class="icn">🎙️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/AvionBlock/OpusSharp" target="_blank" rel="noopener" class="hover:text-brand">OpusSharp</a> <span class="badge">BSD / MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Opus 语音编解码器绑定，支撑实时语音聊天。<span class="text-gray-400 dark:text-gray-500">作者 AvionBlock</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="rnnoise,noise suppression,denoise,audio,mit">
+                            <div class="icn">🔇</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/Yellow-Dog-Man/RNNoise.Net" target="_blank" rel="noopener" class="hover:text-brand">RNNoise.Net</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">神经网络麦克风降噪。<span class="text-gray-400 dark:text-gray-500">Yellow-Dog-Man · xiph</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="steam audio,spatial,hrtf,audio,valve,apache">
+                            <div class="icn">🔊</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/steam-audio" target="_blank" rel="noopener" class="hover:text-brand">Steam Audio</a> <span class="badge">Apache-2.0</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">带遮挡和反射的 HRTF 空间音频。<span class="text-gray-400 dark:text-gray-500">作者 Valve</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="audiolink,audio-reactive,shaders,mit,llealloo">
+                            <div class="icn">🎵</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://audiolink.dev/" target="_blank" rel="noopener" class="hover:text-brand">AudioLink</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">为着色器和特效提供音频响应数据。<span class="text-gray-400 dark:text-gray-500">作者 llealloo</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="steamvr,pcvr,xr,valve,bsd">
+                            <div class="icn">🕹️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/steamvr_unity_plugin" target="_blank" rel="noopener" class="hover:text-brand">SteamVR</a> <span class="badge">BSD-3-Clause</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">SteamVR 运行时与输入（为 Basis 精简）。<span class="text-gray-400 dark:text-gray-500">作者 Valve</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="openvr,xr,plugin,rendering,valve,bsd">
+                            <div class="icn">🥽</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/unity-xr-plugin" target="_blank" rel="noopener" class="hover:text-brand">OpenVR XR Plugin</a> <span class="badge">BSD-3-Clause</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">在 Unity XR 中为 OpenVR 设备提供渲染支持。<span class="text-gray-400 dark:text-gray-500">作者 Valve</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="jiggle,physics,secondary motion,jobs,mit,naelstrof">
+                            <div class="icn">🪗</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/naelstrof/UnityJigglePhysics" target="_blank" rel="noopener" class="hover:text-brand">Jiggle Physics</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">基于 Jobs 的挤压拉伸次级运动。<span class="text-gray-400 dark:text-gray-500">作者 naelstrof</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="face tracking,eye tracking,comms,hai,mit">
+                            <div class="icn">😀</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://docs.hai-vr.dev/docs/basis" target="_blank" rel="noopener" class="hover:text-brand">HVR Basis Comms</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">面部/眼动追踪通信与 BlendShape 驱动。<span class="text-gray-400 dark:text-gray-500">作者 Haï~</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="ndmf,non-destructive,avatar,build,hai,mit">
+                            <div class="icn">🧱</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://docs.hai-vr.dev/docs/basis" target="_blank" rel="noopener" class="hover:text-brand">HVR Basis NDMF Hook</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">非破坏性虚拟形象构建管线钩子。<span class="text-gray-400 dark:text-gray-500">作者 Haï~</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="mediapipe,webcam,tracking,homuler,mit">
+                            <div class="icn">📷</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/homuler/MediaPipeUnityPlugin" target="_blank" rel="noopener" class="hover:text-brand">MediaPipe Unity Plugin</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">为可选的摄像头面部/身体追踪提供支持。<span class="text-gray-400 dark:text-gray-500">作者 homuler</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="fog,volumetric,urp,rendering,mit,cristian qiu">
+                            <div class="icn">🌫️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://cristianqiu.github.io/web" target="_blank" rel="noopener" class="hover:text-brand">URP Volumetric Fog</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">集成到 URP Volume 系统中的体积雾。<span class="text-gray-400 dark:text-gray-500">作者 Cristian Qiu Félez</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="cilbox,sandbox,cil,scripting,cnlohr,mit">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/cnlohr" target="_blank" rel="noopener" class="hover:text-brand">Cilbox</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">用于不受信任脚本的沙盒化 C# CIL 解释器。<span class="text-gray-400 dark:text-gray-500">作者 cnlohr</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="litenetlib,udp,networking,transport,revenantx,mit">
+                            <div class="icn">📡</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/RevenantX/LiteNetLib" target="_blank" rel="noopener" class="hover:text-brand">LiteNetLib</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">轻量级可靠 UDP，默认的网络后端。<span class="text-gray-400 dark:text-gray-500">作者 RevenantX</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="dns,mdns,discovery,networking,meamod,mit">
+                            <div class="icn">🌐</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/meamod/MeaMod.DNS" target="_blank" rel="noopener" class="hover:text-brand">MeaMod.DNS</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">用于服务发现的 DNS / mDNS 库。<span class="text-gray-400 dark:text-gray-500">作者 MeaMod</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="json,serialization,newtonsoft,jamesnk,mit">
+                            <div class="icn">🧾</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/JamesNK/Newtonsoft.Json" target="_blank" rel="noopener" class="hover:text-brand">Newtonsoft.Json</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">高性能 JSON 序列化。<span class="text-gray-400 dark:text-gray-500">作者 James Newton-King</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="lz4,compression,bandwidth,k4os,mit">
+                            <div class="icn">🗜️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/MiloszKrajewski/K4os.Compression.LZ4" target="_blank" rel="noopener" class="hover:text-brand">K4os.Compression.LZ4</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">用于资源包和数据的 LZ4 压缩。<span class="text-gray-400 dark:text-gray-500">作者 Milosz Krajewski</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="base128,varint,serialization,wojmik,mit">
+                            <div class="icn">🔢</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/Wojmik/Base128" target="_blank" rel="noopener" class="hover:text-brand">Base128</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">变长整数（varint）序列化。<span class="text-gray-400 dark:text-gray-500">作者 Wojmik</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="simplebase,base32,base58,encoding,ssg,mit">
+                            <div class="icn">🔡</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ssg/SimpleBase" target="_blank" rel="noopener" class="hover:text-brand">SimpleBase</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Base16/32/58/85 编码与解码。<span class="text-gray-400 dark:text-gray-500">作者 Sedat Kapanoğlu</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="generator.equals,source generator,equality,diegofrata,mit">
+                            <div class="icn">🟰</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/diegofrata/Generator.Equals" target="_blank" rel="noopener" class="hover:text-brand">Generator.Equals</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">基于特性（Attribute）的源代码生成相等性比较。<span class="text-gray-400 dark:text-gray-500">作者 Diego Frata</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="bouncycastle,crypto,cryptography,bcgit,mit">
+                            <div class="icn">🔐</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/bcgit/bc-csharp" target="_blank" rel="noopener" class="hover:text-brand">BouncyCastle</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">密码学原语库。<span class="text-gray-400 dark:text-gray-500">作者 Legion of the Bouncy Castle</span></p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Roadmap -->
+                <section id="roadmap" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">路线图</h2>
+                        <span class="badge">持续演进</span>
+                    </header>
+
+                    <div class="mt-5 space-y-3">
+                        <!-- Recently Shipped -->
+                        <details class="accordion" open>
+                            <summary>近期发布</summary>
+                            <ul class="mt-3 grid gap-3 sm:grid-cols-2">
+                                <li class="mini-card" data-status="available" data-tags="objects,sync,ownership,replication,props,pickups,seats">
+                                    物体同步 <em class="status available">已发布</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="objects,sync,ownership,expanded,object types">
+                                    扩展的物体同步 <em class="status available">已发布</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="modules,packages,architecture">
+                                    模块化扩展包 <em class="status available">已发布</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="global illumination,gi,ray tracing,rendering">
+                                    实时全局光照 <em class="status available">已发布</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="screen share,media,video">
+                                    屏幕共享与全新媒体引擎 <em class="status available">已发布</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="meta,slimevr,body tracking,webcam">
+                                    Meta 身体、SlimeVR 与摄像头身体追踪 <em class="status available">已发布</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="docs,compatibility,guides,upgrade">
+                                    Unity 升级与兼容性指南 <em class="status available">已发布</em>
+                                </li>
+                            </ul>
+                        </details>
+
+                        <!-- In Progress -->
+                        <details class="accordion" open>
+                            <summary>进行中</summary>
+                            <ul class="mt-3 grid gap-3 sm:grid-cols-2">
+                                <li class="mini-card" data-status="wip" data-tags="web,webxr,webgpu,browser">
+                                    网页播放器与 WebXR <em class="status wip">开发中</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="vrm,gltf,avatars">
+                                    VRM 与 glTF 虚拟形象 <em class="status wip">开发中</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="capture,blender">
+                                    场景捕捉到 Blender <em class="status wip">开发中</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="fingers,grasp,hinge,pickups,one handed">
+                                    手指抓握、拾取物铰链与单手模式 <em class="status wip">开发中</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="locomotion,movement,walk,fly">
+                                    移动模式 <em class="status wip">开发中</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="ui,panel,system">
+                                    面板 UI 系统 <em class="status wip">开发中</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="steam frame,android,target,platform">
+                                    Steam Frame 目标配置 <em class="status wip">开发中</em>
+                                </li>
+                            </ul>
+                        </details>
+
+                        <!-- Planned -->
+                        <details class="accordion" open>
+                            <summary>计划中</summary>
+                            <ul class="mt-3 grid gap-3 sm:grid-cols-2">
+                                <li class="mini-card" data-status="planned" data-tags="ik,animation,improvements">
+                                    进一步改进 IK <em class="status planned">计划中</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="samples,templates">
+                                    更多虚拟形象/世界示例 <em class="status planned">计划中</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="demo,scene,showcase">
+                                    Showroom（示例演示） <em class="status planned">计划中</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="testing,community">
+                                    社区测试平台 <em class="status planned">计划中</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="docs,getting-started">
+                                    5 分钟入门指南 <em class="status planned">计划中</em>
+                                </li>
+                            </ul>
+                        </details>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-16 border-t border-black/5 dark:border-white/10 py-6 text-center text-sm text-gray-500">
+            <p>&copy; <span id="year"></span> BasisVR。基于 MIT 许可证。</p>
+        </footer>
+    </div>
+
+    <!-- Footer JS -->
+    <script src="/footer.js" defer></script>
+    <!-- Flowbite -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js" defer></script>
+
+    <!-- Interactions: filter + search + scrollspy + layout toggle -->
+    <script>
+        (function () {
+            const chips = Array.from(document.querySelectorAll('.chip'));
+            const search = document.getElementById('search');
+            const count = document.getElementById('count');
+            const cards = Array.from(document.querySelectorAll('.card, .mini-card'));
+            const tocLinks = Array.from(document.querySelectorAll('.toc-link'));
+            const sections = tocLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+            const contentRoot = document.getElementById('contentRoot');
+
+            const norm = s => (s || '').toLowerCase().trim();
+
+            function applyFilters() {
+                const status = document.querySelector('.chip.active')?.dataset.status || 'all';
+                const q = norm(search ? search.value : '');
+                let visible = 0;
+
+                cards.forEach(el => {
+                    const s = el.dataset.status || '';
+                    const tags = el.dataset.tags || '';
+                    const hay = norm(el.textContent + ' ' + tags);
+                    const sMatch = (status === 'all') || (s === status);
+                    const tMatch = !q || hay.includes(q);
+                    const show = sMatch && tMatch;
+                    el.style.display = show ? '' : 'none';
+                    if (show) visible++;
+                });
+
+                if (count) count.textContent = (visible === 1 ? "显示 {n} 项" : "显示 {n} 项").replace('{n}', visible);
+            }
+
+            chips.forEach(chip => chip.addEventListener('click', () => {
+                chips.forEach(c => c.classList.remove('active'));
+                chip.classList.add('active');
+                const url = new URL(window.location);
+                url.searchParams.set('status', chip.dataset.status);
+                history.replaceState({}, '', url);
+                applyFilters();
+            }));
+
+            if (search) search.addEventListener('input', applyFilters);
+
+            // Initialize from ?status=
+            const initial = new URLSearchParams(location.search).get('status');
+            if (initial) {
+                const target = chips.find(c => c.dataset.status === initial);
+                if (target) { chips.forEach(c => c.classList.remove('active')); target.classList.add('active'); }
+            }
+            applyFilters();
+
+            // Scrollspy for sidebar
+            const opts = { rootMargin: '-40% 0px -55% 0px', threshold: [0, 1] };
+            const obs = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) return;
+                    const id = entry.target.id;
+                    const link = tocLinks.find(a => a.getAttribute('href') === '#' + id);
+                    if (!link) return;
+                    tocLinks.forEach(l => l.classList.remove('active'));
+                    link.classList.add('active');
+                });
+            }, opts);
+            sections.forEach(s => obs.observe(s));
+        })();
+    </script>
+</body>
+</html>

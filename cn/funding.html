@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" class="scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BasisVR：我们的资金来源</title>
+
+    <meta name="description" content="BasisVR 如何运营、资金如何运作，以及你可以如何支持这个开源社交与联网 VR 框架。" />
+    <meta property="og:title" content="BasisVR：我们的资金来源" />
+    <meta property="og:description" content="BasisVR 框架透明的治理方式、资金来源与可持续发展。" />
+    <meta property="og:image" content="https://basisvr.org/Images/basisdiscord2-og.jpg" />
+    <meta name="theme-color" content="#ef1237" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#100f27" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark" />
+    <meta name="robots" content="index,follow" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts & Tailwind -->
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/dist/tailwind.css" />
+
+    <!-- External config & theme -->
+    <script src="/theme.js" defer></script>
+
+    <!-- Custom styles (contains the backdrop & selection styles) -->
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="bg-white text-gray-800 dark:bg-basisbg dark:text-gray-100 antialiased">
+
+    <!-- =============================
+         Global Mesh Gradient Backdrop
+         ============================= -->
+    <div id="site-bg" aria-hidden="true" class="site-bg">
+        <!-- Decorative outline ring -->
+        <svg class="absolute bottom-[-20%] right-[-10%] h-[40rem] w-[40rem] opacity-20 dark:opacity-10"
+             viewBox="0 0 100 100" fill="none">
+            <defs>
+                <linearGradient id="g" x1="0" y1="0" x2="100" y2="100">
+                    <stop offset="0%" stop-color="#ef1237" />
+                    <stop offset="100%" stop-color="#9333ea" />
+                </linearGradient>
+            </defs>
+            <circle cx="50" cy="50" r="46" stroke="url(#g)" stroke-width="1.5" />
+        </svg>
+    </div>
+
+    <!-- =============================
+         Page Content
+         ============================= -->
+    <div class="mx-auto max-w-7xl px-6 py-8 sm:py-12">
+        <!-- Top bar -->
+        <div class="flex items-center justify-between">
+            <a href="/cn/" class="inline-flex items-center gap-3">
+                <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
+                     alt="BasisVR 标志"
+                     class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
+                <span class="font-semibold text-lg">BasisVR</span>
+            </a>
+            <div class="flex items-center">
+                <!-- Nav -->
+                <nav class="flex items-center gap-3 md:gap-6">
+                    <a href="/cn/"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">首页</a>
+                    <a href="/cn/features"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">功能</a>
+                    <a href="https://docs.basisvr.org" target="_blank"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">文档</a>
+                    <a href="/cn/funding"
+                        class="hidden sm:inline text-sm font-semibold text-brand" aria-current="page">资助</a>
+                    <a href="/cn/philosophy"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">理念</a>
+                    <a href="/cn/packages"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">扩展包</a>
+                </nav>
+                <!-- Language and github -->
+                <div class="flex items-center sm:border-l border-slate-100 ml-6 pl-6">
+                    <button data-popover-target="chg-lang" data-popover-trigger="click" type="button" class="text-gray-500 hover:text-gray-700">
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M4.545 6.714 4.11 8H3l1.862-5h1.284L8 8H6.833l-.435-1.286zm1.634-.736L5.5 3.956h-.049l-.679 2.022z"/>
+                            <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31"/>
+                        </svg>
+                    </button>
+                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-44 max-h-[70vh] overflow-y-auto text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
+                        <div class="px-6 py-4">
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="en" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/')">English</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hans" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/cn/')">简体中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hant" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/tw/')">繁體中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es/')">Español</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es-MX" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es-mx' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es-mx/')">Español (México)</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="pt" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/pt/')">Português</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="fr" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/fr/')">Français</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="de" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/de/')">Deutsch</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="it" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/it' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/it/')">Italiano</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="nl" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/nl' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/nl/')">Nederlands</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ru" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ru' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ru/')">Русский</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ar" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ar' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ar/')">العربية</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="hi" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/hi' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/hi/')">हिन्दी</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="bn" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/bn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/bn/')">বাংলা</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ur" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ur' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ur/')">اردو</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ja" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ja/')">日本語</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="af" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/af/')">Afrikaans</a></div>
+                        </div>
+                        <div data-popper-arrow></div>
+                    </div>
+                    <a href="https://github.com/BasisVR/basis" target="_blank" class="ml-6 block text-gray-500 hover:text-gray-700">
+                        <span class="sr-only">GitHub 上的 BasisVR</span>
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero -->
+        <header class="mt-12 text-center">
+            <h1 class="text-4xl font-extrabold sm:text-6xl">
+              Basis <span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">资助</span>
+            </h1>
+            <p class="mt-5 max-w-2xl mx-auto text-base text-gray-600 dark:text-gray-300">
+                BasisVR 是一个采用 MIT 许可、创作者优先的 VR 框架。本页介绍<strong>我们如何运营项目</strong>、
+                <strong>资金用在哪里</strong>，以及<strong>你可以如何提供帮助</strong>。
+            </p>
+
+            <!-- Status pill -->
+            <div class="mx-auto mt-6 max-w-xl">
+                <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 px-4 py-3 text-sm text-amber-900 dark:text-amber-100">
+                    <strong>现状：</strong>我们频繁发布新版本，并正在建立更完善的流程（版本管理、迁移指南、审核工具）。
+                    部分内容仍在推进中，感谢你在我们实现这一愿景期间的耐心。
+                </div>
+            </div>
+
+            <div class="mt-8 flex flex-wrap justify-center gap-3">
+                <a href="https://opencollective.com/basis" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    通过 OpenCollective 支持我们
+                </a>
+                <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    加入 Discord
+                </a>
+                <a href="https://docs.basisvr.org" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-gray-900 shadow ring-1 ring-gray-200 hover:bg-gray-50 dark:bg-white/10 dark:text-white dark:ring-white/10">
+                    阅读文档
+                </a>
+            </div>
+        </header>
+
+        <!-- How We Are Funded -->
+        <section id="funding" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">我们的资金来源</h2>
+            <p class="mt-4 text-gray-700 dark:text-gray-300">
+                BasisVR 依靠<strong>社区捐助</strong>与<strong>企业合作</strong>共同维持，
+                这些企业基于该框架进行开发。资金会集中起来，用于解决惠及所有人的共同问题（例如网络、具身化、工具链）。
+            </p>
+
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                <!-- Donations -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">社区捐助</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        个人可通过 <a class="underline decoration-emerald-500/60 decoration-2 underline-offset-2 hover:text-emerald-600" href="https://opencollective.com/basis" target="_blank">OpenCollective</a> 进行捐助。
+                        这些资金主要用于全职维护和开发者体验方面的工作。
+                    </p>
+                    <ul class="mt-3 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>按月或一次性捐助</li>
+                        <li>公开的支持者名单与透明账目</li>
+                    </ul>
+                </article>
+
+                <!-- Collaborations -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">企业合作</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        企业可以赞助路线图条目或共同出资开发功能（例如网络改进、虚拟形象系统）。
+                        成果会合入上游，并默认保持 MIT 许可。
+                    </p>
+                    <ul class="mt-3 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>共享基础设施优于定制分支</li>
+                        <li>明确的交付成果，开放的开发过程</li>
+                    </ul>
+                </article>
+
+                <!-- Grants -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">资助金与慈善捐赠</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        在有机会时，资助金会用于基础性研发和文档编写。资助金不会影响项目的许可方式或独立性。
+                    </p>
+                </article>
+
+                <!-- Services -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">可选服务</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        在人力允许时，我们提供少量咨询、培训和集成支持。这部分收入有助于稳定维护工作。
+                    </p>
+                </article>
+            </div>
+
+            <!-- Allocation -->
+            <div class="mt-8 rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                <h3 class="text-xl font-semibold">资金分配方式</h3>
+                <p class="mt-2 text-gray-700 dark:text-gray-300">
+                    我们采用简单透明的分配模式。比例可能会随项目需要而调整，变动会记录在月度说明中。
+                </p>
+                <div class="mt-4 overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead class="text-gray-600 dark:text-gray-300">
+                            <tr>
+                                <th class="py-2 pr-4">类别</th>
+                                <th class="py-2 pr-4">示例</th>
+                                <th class="py-2 pr-4">常规占比</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200/70 dark:divide-white/10">
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">核心维护</td>
+                                <td class="py-3 pr-4">架构、代码审查、问题修复、版本发布</td>
+                                <td class="py-3 pr-4">~40–60%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">路线图功能</td>
+                                <td class="py-3 pr-4">网络、具身化、开发者体验改进</td>
+                                <td class="py-3 pr-4">~20–40%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">文档与社区</td>
+                                <td class="py-3 pr-4">指南、示例、新手引导</td>
+                                <td class="py-3 pr-4">~10–20%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">基础设施与运维</td>
+                                <td class="py-3 pr-4">测试托管、CI、工具链</td>
+                                <td class="py-3 pr-4">~5–10%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="mt-3 text-xs text-gray-500 dark:text-gray-400">
+                    以上比例仅供参考，不具合同效力。当优先级调整时，我们会随发布说明一并公布变动。
+                </p>
+            </div>
+
+            <!-- Transparency -->
+            <div class="mt-8 grid gap-5 sm:grid-cols-2">
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">透明度</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>OpenCollective 上的公开账目</li>
+                        <li>按季度汇总支出及其成效</li>
+                        <li>在发布说明中注明受赞助的工作</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">独立性</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        赞助方不控制项目。Pillars 对社区和框架的长期健康负责。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How We Operate -->
+        <section id="operate" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">运作方式</h2>
+
+            <!-- Community Talent -->
+            <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                <h3 class="text-xl font-semibold">社区人才</h3>
+                <p class="mt-2 text-gray-700 dark:text-gray-300">
+                    BasisVR 最令人兴奋的一点，是它能<strong>为贡献者创造机会</strong>。
+                    许多社区成员已经<strong>受雇或签约为项目开发功能</strong>。
+                    这是双赢：贡献者获得报酬和实际经验，而 Basis 也变得更强大，更贴合创作者的需求。
+                </p>
+                <p class="mt-2 text-gray-700 dark:text-gray-300">
+                    直接从贡献者群体中招募人才，确保工作由深入理解框架、认同其愿景的人来完成。
+                </p>
+            </article>
+
+            <div class="mt-6 grid gap-5">
+                <!-- Pillars -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">Pillars</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        项目由 <strong>Pillars</strong> 负责管理，他们是值得信赖的贡献者，确保工作方向一致、不偏离使命。
+                        他们把控质量、约束范围，并协助安排各项工作的落地顺序。
+                    </p>
+                    <ul class="mt-3 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>把关范围与架构</li>
+                        <li>管理路线图并审批版本发布</li>
+                        <li>引导新维护者并审阅 RFC</li>
+                    </ul>
+                </article>
+
+                <!-- Maintainers -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">维护者与全职工作</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        目前，<strong>Dooly 全职投入 Basis 开发</strong>。维护者专注于核心架构、稳定性和开发者体验。
+                        捐助和合作资金直接用于支持这项工作。
+                    </p>
+                </article>
+
+                <!-- Decision Process -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">决策流程</h3>
+                    <ol class="mt-2 list-decimal pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li><strong>Issue / 提案：</strong>针对问题、功能或疑问，提交 Issue 或发起讨论。</li>
+                        <li><strong>RFC（可选，但推荐）：</strong>对于重要变更，请提交 RFC，概述问题、方案和取舍。</li>
+                        <li><strong>评审：</strong>维护者和 Pillars 提供反馈，贡献者据此迭代。</li>
+                        <li><strong>合入与发布：</strong>稳定后，我们会在适当情况下以功能开关的形式合入，并规划版本发布。</li>
+                    </ol>
+                </article>
+
+                <!-- Admins & Moderation -->
+                <article id="moderation" class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">管理员与社区管理</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        我们希望为构建和测试提供健康的空间。<strong>管理员</strong>负责维护秩序，并处理
+                        管理相关事务（公告、密钥与访问权限、事件处理）。<strong>版主</strong>负责让讨论
+                        保持建设性、缓和冲突，并执行社区准则。
+                    </p>
+                    <div class="mt-3 grid gap-4 sm:grid-cols-2">
+                        <div class="rounded-xl border border-gray-200/70 dark:border-white/10 p-4">
+                            <h4 class="font-semibold">管理员职责</h4>
+                            <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1 text-sm">
+                                <li>访问控制以及服务器与测试活动的组织</li>
+                                <li>对严重或反复出现的问题执行规则</li>
+                                <li>事件响应与透明说明</li>
+                            </ul>
+                        </div>
+                        <div class="rounded-xl border border-gray-200/70 dark:border-white/10 p-4">
+                            <h4 class="font-semibold">版主职责</h4>
+                            <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1 text-sm">
+                                <li>日常讨论管理</li>
+                                <li>引导新人与调解冲突</li>
+                                <li>必要时上报管理员</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="mt-3 text-xs text-gray-500 dark:text-gray-400">
+                        我们正在开发更清晰的工具、流程和公开政策，以支持管理员和版主，让社区空间保持友好。
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Releases & Stability -->
+        <section id="releases" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">发布与稳定性</h2>
+            <div class="mt-6 grid gap-5">
+                <article class="rounded-2xl border border-emerald-300/70 dark:border-emerald-200/20 bg-emerald-50/70 dark:bg-emerald-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">频繁发布</h3>
+                    <p class="mt-2 text-emerald-900 dark:text-emerald-100">
+                        我们<strong>频繁发布</strong>以保持较快的开发节奏。实验性功能会很快推出，让早期使用者在其稳定之前就能测试并提供反馈。
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">长期支持版（LTS）</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        每隔几个月，我们会推出一个 <strong>LTS（长期支持）版本</strong>。这些版本汇总了经社区测试和验证的实验性改动，并将其升级为稳定版。
+                    </p>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        LTS 版本让团队更有信心：他们可以在稳定的基础上开发，同时知道创新仍在后台持续进行。
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">进行中的工作</h3>
+                    <ul class="mt-2 list-disc pl-5 text-amber-900 dark:text-amber-100 space-y-1">
+                        <li><strong>语义化版本</strong>尚未在核心扩展包中落实。</li>
+                        <li><strong>迁移指南</strong>（针对破坏性变更）仍在编写中。</li>
+                    </ul>
+                    <p class="mt-3 text-amber-900 dark:text-amber-100">
+                        我们正朝着这些里程碑努力，同时改进发布说明和升级工具。在此之前，难免会有一些变动，但请放心，稳定性是我们的首要任务。
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Releases & Stability (WIP honesty) -->
+        <section id="releases" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">发布与稳定性（进行中）</h2>
+            <div class="mt-6 grid gap-5">
+                <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">我们目前的状况</h3>
+                    <ul class="mt-2 list-disc pl-5 text-amber-900 dark:text-amber-100 space-y-1">
+                        <li>我们<strong>频繁发布</strong>以保持势头。</li>
+                        <li><strong>尚无正式的语义化版本</strong>覆盖所有扩展包。</li>
+                        <li><strong>尚无完整的迁移指南</strong>来应对破坏性变更。</li>
+                    </ul>
+                    <p class="mt-3 text-amber-900 dark:text-amber-100">
+                        如果你现在就采用 Basis，请做好应对变化的准备。我们会在说明中标出有风险的部分，并尽量减少核心路径上的变动。
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">我们的努力方向</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>为核心扩展包引入<strong>语义化版本</strong></li>
+                        <li>在出现破坏性变更时发布<strong>迁移指南</strong></li>
+                        <li>在<strong>发布说明</strong>中增加“破坏性/有风险”提示</li>
+                        <li>加强 CI 并增加<strong>升级测试套件</strong></li>
+                    </ul>
+                    <p class="mt-3 text-sm text-gray-500 dark:text-gray-400">
+                        随着流程逐渐成熟，我们会在 Discord 中公布里程碑，并在文档和发布帖中汇总变更。
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Where We're Headed -->
+        <section id="roadmap" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">未来方向</h2>
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">流程与稳定性</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>核心扩展包采用 SemVer</li>
+                        <li>迁移指南与升级工具</li>
+                        <li>更好的预发布渠道</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">社区与管理</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>明确的管理员/版主政策</li>
+                        <li>事件处理手册与透明公告</li>
+                        <li>用于测试和活动的管理/UI 工具</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">开发者体验</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>示例场景与快速入门</li>
+                        <li>更模块化的扩展包</li>
+                        <li>性能与网络指南</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">开放与互通</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>有文档的协议与边界</li>
+                        <li>联邦式发现实验</li>
+                        <li>上游优先的协作规范</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="mt-4 text-sm text-gray-600 dark:text-gray-400">
+                要做的还有很多。如果你想帮忙，赞助功能或贡献代码都能让一切加速。
+            </p>
+        </section>
+
+        <!-- Ways to Support -->
+        <section id="support" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">支持方式</h2>
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                <article class="rounded-2xl border border-emerald-300/70 dark:border-emerald-200/20 bg-emerald-50/70 dark:bg-emerald-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">支持项目</h3>
+                    <p class="mt-2 text-emerald-900 dark:text-emerald-100">
+                        在 OpenCollective 上成为月度支持者。你的支持能让一位维护者全职工作，并加快版本发布。
+                    </p>
+                    <a href="https://opencollective.com/basis" target="_blank"
+                       class="mt-4 inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        OpenCollective
+                    </a>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">赞助功能</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        路线图上有你需要的功能？资助一部分核心基础设施吧。我们会共同确定交付内容，并将成果合入上游，惠及所有人。
+                    </p>
+                    <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                       class="mt-4 inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        在 Discord 上与我们交流
+                    </a>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft sm:col-span-2">
+                    <h3 class="text-xl font-semibold">贡献代码与知识</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>修复问题、完善文档或添加示例</li>
+                        <li>分享压力测试中的性能发现</li>
+                        <li>协助分类、评审，并指导新贡献者</li>
+                    </ul>
+                    <div class="mt-4 flex flex-wrap gap-3">
+                        <a href="https://github.com/BasisVR/basis" target="_blank"
+                           class="inline-flex items-center gap-2 rounded-2xl bg-gray-900 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg hover:ring-2 hover:ring-brand">
+                            GitHub
+                        </a>
+                        <a href="https://docs.basisvr.org" target="_blank"
+                           class="inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-gray-900 shadow ring-1 ring-gray-200 hover:bg-gray-50 dark:bg-white/10 dark:text-white dark:ring-white/10">
+                            文档
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">常见问题</h2>
+            <div class="mt-6 divide-y divide-gray-200/70 dark:divide-white/10 rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft">
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">Basis 是一个平台吗？</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        不是。Basis 是一个<strong>框架</strong>。你可以用它构建平台，但 Basis 本身并不运营平台。
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">由谁决定开发什么？</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        提案会公开讨论。维护者和 Pillars 会根据影响、契合度和资源情况来把控范围和顺序。
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">付费合作如何进行？</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        我们会共同确定交付内容、时间表和检查节点。成果默认合入上游，并保持 MIT 许可，除非另有明确约定。
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">我可以把资金指定用于某个功能吗？</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        可以。我们很乐意为功能赞助确定范围。一旦接受，它会获得带标签的里程碑并公开跟踪进度。
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">你们会公布支出报告吗？</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        OpenCollective 提供公开账目。我们也会在发布说明或社区动态中定期汇总支出与成果的对应关系。
+                    </p>
+                </details>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section id="cta" class="mx-auto mt-16 max-w-4xl text-center">
+            <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-8">
+                <h2 class="text-2xl font-bold">共同推动开放 VR 向前发展</h2>
+                <p class="mt-3 text-gray-700 dark:text-gray-300">
+                    我们正在快速前进、完善流程，并打造创作者需要的工具。如果你认同这一愿景，欢迎加入。
+                </p>
+                <div class="mt-6 flex flex-wrap justify-center gap-3">
+                    <a href="https://opencollective.com/basis" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        成为支持者
+                    </a>
+                    <a href="https://github.com/BasisVR/basis" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-gray-900 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg hover:ring-2 hover:ring-brand">
+                        在 GitHub 上贡献
+                    </a>
+                    <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        联系团队
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mx-auto mt-16 max-w-7xl border-t border-gray-200 pt-6 text-sm text-gray-500 dark:border-white/10 dark:text-gray-400 text-center">
+            <p>&copy; <span id="year"></span> BasisVR。基于 MIT 许可证。</p>
+        </footer>
+    </div>
+
+    <!-- Footer Year -->
+    <script src="/footer.js" defer></script>
+    <!-- Flowbite -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js" defer></script>
+</body>
+</html>

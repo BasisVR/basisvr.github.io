@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" class="scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Basis 理念：创作者优先，创作自由</title>
+
+    <meta name="description" content="Basis 是一个创作者优先、专注于创作自由的开源 VR 框架。我们致力于让开发者和社区在没有锁定的情况下自由构建，并坦诚说明哪些已经发布、哪些仍在开发中。" />
+    <meta property="og:title" content="Basis 理念：创作者优先、创作自由的 VR 框架" />
+    <meta property="og:description" content="Basis 是框架，而不是平台。创作者优先，注重自由，并坦诚说明当前能力与路线图。" />
+    <meta property="og:image" content="https://basisvr.org/Images/basisdiscord2-og.jpg" />
+    <meta name="theme-color" content="#ef1237" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#100f27" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark" />
+    <meta name="robots" content="index,follow" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- JSON-LD schema -->
+    <script src="/schema.js" type="application/ld+json"></script>
+
+    <!-- Fonts & Tailwind -->
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/dist/tailwind.css" />
+
+    <!-- Theme & Custom JS -->
+    <script src="/theme.js" defer></script>
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="bg-white text-gray-800 dark:bg-basisbg dark:text-gray-100 antialiased">
+
+    <!-- Global mesh gradient backdrop -->
+    <div id="site-bg" aria-hidden="true" class="site-bg">
+        <!-- existing outline ring -->
+        <svg class="absolute bottom-[-20%] right-[-10%] h-[40rem] w-[40rem] opacity-20 dark:opacity-10" viewBox="0 0 100 100" fill="none">
+            <defs>
+                <linearGradient id="g" x1="0" y1="0" x2="100" y2="100">
+                    <stop offset="0%" stop-color="#ef1237" />
+                    <stop offset="100%" stop-color="#9333ea" />
+                </linearGradient>
+            </defs>
+            <circle cx="50" cy="50" r="46" stroke="url(#g)" stroke-width="1.5" />
+        </svg>
+    </div>
+
+    <div class="mx-auto max-w-7xl px-6 pt-8 sm:pt-12">
+        <!-- Top bar -->
+        <div class="flex items-center justify-between">
+            <a href="/cn/" class="inline-flex items-center gap-3">
+                <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
+                     alt="BasisVR 标志"
+                     class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
+                <span class="font-semibold text-lg">BasisVR</span>
+            </a>
+            <div class="flex items-center">
+                <!-- Nav -->
+                <nav class="flex items-center gap-3 md:gap-6">
+                    <a href="/cn/"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">首页</a>
+                    <a href="/cn/features"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">功能</a>
+                    <a href="https://docs.basisvr.org" target="_blank"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">文档</a>
+                    <a href="/cn/funding"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">资助</a>
+                    <a href="/cn/philosophy"
+                        class="hidden sm:inline text-sm font-semibold text-brand" aria-current="page">理念</a>
+                    <a href="/cn/packages"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">扩展包</a>
+                </nav>
+                <!-- Language and github -->
+                <div class="flex items-center sm:border-l border-slate-100 ml-6 pl-6">
+                    <button data-popover-target="chg-lang" data-popover-trigger="click" type="button" class="text-gray-500 hover:text-gray-700">
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M4.545 6.714 4.11 8H3l1.862-5h1.284L8 8H6.833l-.435-1.286zm1.634-.736L5.5 3.956h-.049l-.679 2.022z"/>
+                            <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31"/>
+                        </svg>
+                    </button>
+                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-44 max-h-[70vh] overflow-y-auto text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
+                        <div class="px-6 py-4">
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="en" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/')">English</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hans" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/cn/')">简体中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hant" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/tw/')">繁體中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es/')">Español</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es-MX" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es-mx' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es-mx/')">Español (México)</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="pt" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/pt/')">Português</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="fr" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/fr/')">Français</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="de" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/de/')">Deutsch</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="it" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/it' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/it/')">Italiano</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="nl" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/nl' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/nl/')">Nederlands</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ru" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ru' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ru/')">Русский</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ar" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ar' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ar/')">العربية</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="hi" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/hi' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/hi/')">हिन्दी</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="bn" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/bn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/bn/')">বাংলা</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ur" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ur' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ur/')">اردو</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ja" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ja/')">日本語</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="af" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/af/')">Afrikaans</a></div>
+                        </div>
+                        <div data-popper-arrow></div>
+                    </div>
+                    <a href="https://github.com/BasisVR/basis" target="_blank" class="ml-6 block text-gray-500 hover:text-gray-700">
+                        <span class="sr-only">GitHub 上的 BasisVR</span>
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mx-auto max-w-5xl px-6 pb-8 sm:pb-12">
+        <!-- Header -->
+        <header class="mt-12 text-center">
+            <h1 class="text-4xl font-extrabold sm:text-6xl">
+                Basis 理念：<span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">创作者优先，创作自由</span>
+            </h1>
+            <p class="mt-5 max-w-2xl mx-auto text-base text-gray-600 dark:text-gray-300">
+                Basis 是一个<strong>框架</strong>，而不是平台。我们的目标是把强大的 VR 构建模块交到每个人手中，而且不设任何锁定。
+            </p>
+        </header>
+
+        <!-- What is Basis -->
+        <section id="what-is-basis" class="mx-auto mt-12 max-w-3xl">
+            <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                <h2 class="text-2xl font-bold">Basis 是什么？</h2>
+                <p class="mt-3 text-gray-700 dark:text-gray-300">
+                    <strong>Basis 是你 VR 项目的基石。</strong>
+                </p>
+                <p class="mt-3 text-gray-700 dark:text-gray-300">
+                    如果你有一个 VR 应用的想法，却被支持 VR 所需的海量工作压得喘不过气，那就选 Basis 吧。
+                    基础部分我们都替你做好了：XR 输入、音频、玩家控制器、网络、AssetBundle 加载等等。
+                </p>
+                <ul class="mt-4 space-y-2 text-gray-700 dark:text-gray-300 list-disc pl-5">
+                    <li><strong>在做游戏？</strong>专注于美术和玩法即可。</li>
+                    <li><strong>在办活动？</strong>设计场地和流程即可。</li>
+                    <li><strong>有想法却被 VR 底层工作劝退？</strong>就从 Basis 起步。</li>
+                </ul>
+                <details class="mt-5 group">
+                    <summary class="cursor-pointer font-semibold text-gray-900 dark:text-gray-100">从技术上讲…</summary>
+                    <div class="mt-3 text-gray-700 dark:text-gray-300 space-y-3">
+                        <p><strong>框架</strong>是一组 Unity/C# 库，外加一个展示各组件如何协同工作的演示。基于 URP 构建，以 IL2CPP 为目标。</p>
+                        <p>它专注于优秀 VR 的三大基石：</p>
+                        <ol class="list-decimal pl-5 space-y-1">
+                            <li><strong>临场感</strong>：感觉自己真实存在于某个空间中。</li>
+                            <li><strong>空间化</strong>：你的动作会影响物理空间中的物体。</li>
+                            <li><strong>具身化</strong>：身体与其虚拟表现之间紧密、连续的反馈回路。</li>
+                        </ol>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Sustainability & Governance -->
+        <section id="sustainability" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">可持续发展与治理</h2>
+            <p class="mt-4 text-gray-700 dark:text-gray-300">
+                Basis 依靠<strong>社区捐助</strong>与<strong>企业合作</strong>共同维持，
+                这些企业在框架之上构建自己的产品。通过<strong>汇集多家机构的资金</strong>，
+                我们得以攻克惠及所有人的难题，例如<em>抖动物理系统</em>和<em>QUIC 集成</em>等工作。
+            </p>
+            <p class="mt-4 text-gray-700 dark:text-gray-300">
+                目前，<strong>Dooly 全职投入 Basis 开发</strong>，捐助直接支持其生计和项目的发展势头。
+            </p>
+            <p class="mt-4 text-gray-700 dark:text-gray-300">
+                Basis 由 <strong>Pillars</strong> 负责运营，他们是值得信赖的贡献者，确保项目走在正轨上，
+                始终方向一致、不偏离轨道。
+            </p>
+            <div class="mt-6 flex flex-wrap gap-3">
+                <a href="https://opencollective.com/basis" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    通过 OpenCollective 支持我们
+                </a>
+                <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    加入 Discord
+                </a>
+            </div>
+        </section>
+
+        <!-- Why Basis vs. Toolkits -->
+        <section id="why-basis" class="mx-auto mt-12 max-w-3xl">
+            <h2 class="text-3xl font-bold">为什么选择 Basis 而不是其他 XR 工具包？</h2>
+            <div class="mt-6 grid gap-5">
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">从设计之初就支持联网与多人</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        并非每个项目都需要从一开始就考虑多人游戏，但每个从单机
+                        转向联网体验的项目，都能因从一开始就拥有联网基础组件而受益。
+                        <strong>Basis 提供一流的网络支持</strong>，让你
+                        无需拼凑各种零散的系统。
+                    </p>
+                </article>
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">我们的 XR 系统</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        我们正朝着更模块化的方向设计，但坚定支持自己的 XR 系统，而非 XR Interaction Toolkit
+                        等替代方案。它凝聚了在各种硬件上反复测试
+                        积累下来的实战经验。
+                    </p>
+                </article>
+                <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">模块化：开发中</h3>
+                    <p class="mt-2 text-amber-900 dark:text-amber-100">
+                        我们希望 Basis 实现模块化，让团队能够将其中的部分（例如网络、具身化）与
+                        其他技术栈搭配使用。<strong>这是路线图上的目标，尚未完全实现。</strong>
+                    </p>
+                </article>
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">临场感、空间化、具身化</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        VR 开发者常用的技术栈侧重于对接控制器，但在完整实现虚拟环境方面
+                        几乎没有提供直接帮助。
+                    </p>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        我们提供工具，帮助统一 VR 交互的下一层。具体来说，我们提供
+                        <strong>虚拟形象系统</strong>和<strong>物体交互系统</strong>，作为 VR 体验的
+                        基础构建模块。
+                    </p>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        本质上，我们用虚拟环境所必需的三个要素来阐述这一价值：
+                    </p>
+                    <ol class="list-decimal pl-5 space-y-1 text-gray-700 dark:text-gray-300">
+                        <li><strong>临场感</strong>：感觉自己真实存在于某个空间中。</li>
+                        <li><strong>空间化</strong>：你的动作会影响物理空间中的物体。</li>
+                        <li><strong>具身化</strong>：身体与其虚拟表现之间紧密、连续的反馈回路。</li>
+                    </ol>
+                </article>
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">创作自由与开放</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        我们的北极星是最大化创作者的自主权与自由。我们承诺始终保持开源且
+                        不设限制：我们希望让人们能够尽情发挥想象力去创造。
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Principles -->
+        <section id="principles" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">原则</h2>
+            <div class="mt-6 grid gap-5">
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">1）创作者优先</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Basis 减轻了基础层面的负担，让你把时间花在打磨作品上，而不是搭脚手架。
+                    </p>
+                </article>
+
+                <!-- Principle #2 updated previously -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">2）为创作自由而设计</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        我们打造 Basis 是为了最大化创作自由。通过保持框架开放并逐步走向模块化边界，
+                        我们让开发者和社区能够在没有锁定、无需在创意上妥协的情况下进行构建。
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">3）交流即表达</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        VR 的未来<b>不仅仅</b>关乎底层技术。
+                        沉浸而有趣的体验，与他人一起经历时会更加美好。为此，我们不仅提供创建和体验这些内容的机制，还提供分享它们的机制。
+                    </p>
+                </article>
+
+                <!-- Principle #4 updated -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">4）是框架，不是平台</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Basis 不是一个社交 VR 平台。它包含实用的基础组件，但核心项目并不打算
+                        构建社交 VR 平台所需的那种可扩展社交基础设施。它并不会特意
+                        阻止想要自建平台的创作者，但项目本身只提供<em>框架和演示</em>。
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Community Feedback / Testimonials -->
+        <section id="community-feedback" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">我们采纳的社区反馈</h2>
+            <div class="mt-6 space-y-5">
+                <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
+                    <blockquote class="text-gray-800 dark:text-gray-200 italic">
+                        “如果你想吸引小众圈子以外的人，就需要有品牌意识的宣传……VR 的未来是社交的、文化的。”
+                    </blockquote>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">—— 影响我们对外姿态的反馈</figcaption>
+                </figure>
+
+                <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
+                    <blockquote class="text-gray-800 dark:text-gray-200 italic">
+                        “坦诚说明自己的角色没关系。你的产品可以对整个行业有益，同时也争取开发者的关注。”
+                    </blockquote>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">—— 影响我们坦然面对竞争的反馈</figcaption>
+                </figure>
+
+                <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
+                    <blockquote class="text-gray-800 dark:text-gray-200 italic">
+                        “人们以为 Basis 是一个平台，因为测试是在服务器上进行的。要始终坚持它是一个框架。”
+                    </blockquote>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">—— 帮助我们明确定位的反馈</figcaption>
+                </figure>
+
+                <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
+                    <blockquote class="text-gray-800 dark:text-gray-200 italic">
+                        “Basis 应该保持为一个框架，创作者最需要的是工具。”
+                    </blockquote>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">—— 促使我们优先做创作者工具而非平台化的反馈</figcaption>
+                </figure>
+
+                <figure class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 shadow-soft">
+                    <blockquote class="text-gray-800 dark:text-gray-200 italic">
+                        “Basis 应该始终让用户能轻松导入自己的虚拟形象。”
+                    </blockquote>
+                    <figcaption class="mt-3 text-sm text-gray-500 dark:text-gray-400">—— 强调对创作者和玩家易用性的反馈</figcaption>
+                </figure>
+            </div>
+        </section>
+
+
+
+        <!-- Scope Separation -->
+        <section id="scope-separation" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">我们提供什么（以及为何彼此独立）</h2>
+            <div class="mt-6 grid gap-5">
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="font-semibold text-xl">Basis Framework</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Unity/C# 库（MIT），提供网络、具身化、空间化和核心 VR 工具。
+                        目标是随着时间推移变得<strong>越来越不预设立场</strong>。
+                    </p>
+                </div>
+                <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="font-semibold text-xl">Showroom（示例演示）：<span class="font-normal">计划中</span></h3>
+                    <p class="mt-2 text-amber-900 dark:text-amber-100">
+                        一个中立的示例场景，展示可用的功能（生成道具、同步交互、虚拟形象基础），
+                        适用于博物馆、数据可视化、剧场、企业及其他“严肃”应用。<strong>开发中。</strong>
+                    </p>
+                </div>
+                <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="font-semibold text-xl">社区测试平台：<span class="font-normal">计划中</span></h3>
+                    <p class="mt-2 text-amber-900 dark:text-amber-100">
+                        一个实验性客户端，我们将用它来协作并对功能进行压力测试（取代目前的临时测试）。
+                        它<em>不是</em>面向公众的展示，并且可能快速变化。<strong>开发中。</strong>
+                    </p>
+                </div>
+            </div>
+            <p class="mt-5 text-sm text-gray-600 dark:text-gray-400">
+                为清晰起见，我们可能会将代码拆分到不同的仓库（Framework ↔ Showroom ↔ Testbed），同时让示例/演示代码易于找到。
+            </p>
+        </section>
+
+        <!-- Developer Experience -->
+        <section id="dev-experience" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">开发者体验：我们的承诺</h2>
+            <div class="mt-6 grid gap-5">
+                <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">示例场景（计划中）</h3>
+                    <ul class="mt-2 list-disc pl-5 text-amber-900 dark:text-amber-100 space-y-1">
+                        <li><strong>Showroom 场景：</strong>常规道具（例如汽车、机器人）、保守的默认设置、多人基础功能。</li>
+                        <li><strong>功能导览：</strong>临场感、交互、网络、基础 UI、生成/销毁。</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">“5 分钟上手”快速入门（开发中）</h3>
+                    <p class="mt-2 text-amber-900 dark:text-amber-100">
+                        一份简短文档，带你从克隆 → 打开项目 → 在示例场景中按下 Play，并标注关键功能所在之处。
+                    </p>
+                </div>
+                <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 shadow-soft p-6">
+                    <h3 class="text-xl font-semibold">模块化扩展包（路线图）</h3>
+                    <p class="mt-2 text-amber-900 dark:text-amber-100">
+                        我们计划将 Basis 模块作为 Unity 包发布，让你只采用其中一部分（例如网络），而无需引入整个技术栈。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- What Makes Basis Awesome -->
+        <section id="awesome" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">Basis 的出色之处</h2>
+            <div class="mt-6 space-y-5">
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">白标与可自托管</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        Basis 是一个为灵活性而打造的<strong>白标、可自托管 VR 框架</strong>。
+                        你可以完全更换品牌并将其定制成专属的 VR 空间，无论是
+                        用于社交聚会的温馨小场地，还是大规模多人世界。
+                        玩家资源在各个实例之间保持兼容，为开发者提供
+                        打造繁荣、互联的创作生态的工具。
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">经过验证的规模</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        通过大量社区压力测试，Basis 已在单实例环境中展现出
+                        <strong>出色的高并发性能</strong>。持续进行的压力测试
+                        确保我们不断提高联网 VR 的可能性上限。
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">社区活动与压力测试</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        我们的<strong>闲聊放松式压力测试</strong>汇聚了开发者、创作者
+                        和好奇的探索者，大家一起社交、协作，并挑战并发极限。
+                        这些活动既充满乐趣，也是对 Basis 进行大规模压力测试的关键，
+                        帮助我们为下一代联网 VR 做好准备。
+                    </p>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        有兴趣加入吗？<strong>Basis 目前尚未在 Steam 上公开发布</strong>，
+                        但你可以在 Discord 中向我们的管理团队申请密钥。获批后，在 Steam 上下载
+                        Basis 项目，并与社区建立联系，获得入门指导、支持，
+                        以及基于 Unity 的资源的虚拟形象移植协助。
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Rising Tide Lifts All Boats -->
+        <section id="open-infra" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">水涨船高</h2>
+            <div class="mt-6 grid gap-5">
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">无供应商锁定</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        我们的目标是避免中心化的瓶颈。你应该能够自行托管服务，并选择适合自己需求的发现方式。
+                    </p>
+                </article>
+                <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">联邦式发现（实验性 / Contrib）</h3>
+                    <p class="mt-2 text-amber-900 dark:text-amber-100">
+                        我们正借助其他 <em>contrib</em> 文件和社区意见探索发现机制。长期方向是联邦化和共享聚合，目前<strong>仍在进行中</strong>。
+                    </p>
+                </article>
+                <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">互操作性与清晰边界（未来）</h3>
+                    <p class="mt-2 text-amber-900 dark:text-amber-100">
+                        我们的目标是提供有文档的协议，并尽量减少对客户端的假设，让不同的应用都能参与其中。<strong>这是愿景，尚未完全实现。</strong>
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Positioning & Scope -->
+        <section id="positioning" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">定位与范围</h2>
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="font-semibold">Basis 是什么</h3>
+                    <ul class="mt-3 text-gray-700 dark:text-gray-300 space-y-2 list-disc pl-5">
+                        <li>一个包含库和演示的 Unity/C# 框架</li>
+                        <li>为临场感、空间化、具身化打好基础</li>
+                        <li>MIT 许可，开放开发</li>
+                        <li>可用于构建游戏、活动、工具或平台</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="font-semibold">Basis 不是什么</h3>
+                    <ul class="mt-3 text-gray-700 dark:text-gray-300 space-y-2 list-disc pl-5">
+                        <li>不是社交 VR 平台或“世界”</li>
+                        <li>不是封闭花园或应用商店</li>
+                        <li>不是固定的美术风格</li>
+                        <li>不承诺取代你的社区策略</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="mx-auto mt-16 max-w-3xl">
+            <h2 class="text-3xl font-bold">常见问题</h2>
+            <div class="mt-6 divide-y divide-gray-200/70 dark:divide-white/10 rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft">
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">Basis 是一个平台吗？</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">不是。Basis 是一个<strong>框架</strong>，即一组可供你扩展的库和一个演示。你可以用它构建平台，但 Basis 本身并不运营平台。</p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">你们支持 XR ITK 吗？</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        目前我们推荐默认使用自己的 XR 系统。实现更广泛的模块化、以便与其他技术栈混搭，是<strong>路线图上的目标</strong>。
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">我可以替换演示的美术风格吗？</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">当然可以。演示特意保持中立且可替换。使用你自己的虚拟形象、空间和风格来匹配你的受众。</p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">Basis 的资金从何而来？</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        来自社区捐助（OpenCollective）以及资助共享基础设施的企业。目前捐助用于支持一位全职维护者（Dooly）。
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">谁在运营 Basis？</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        Basis 由 <strong>Pillars</strong> 负责运营，他们是值得信赖的贡献者，确保项目专注且方向一致。
+                    </p>
+                </details>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section id="cta" class="mx-auto mt-16 max-w-3xl text-center">
+            <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-8">
+                <h2 class="text-2xl font-bold">用 Basis 构建</h2>
+                <p class="mt-3 text-gray-700 dark:text-gray-300">使用框架，保有自由，与我们共同成长。</p>
+                <div class="mt-6 flex flex-wrap justify-center gap-3">
+                    <a href="https://github.com/BasisVR/basis" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-gray-900 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg hover:ring-2 hover:ring-brand focus:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+                       aria-label="打开 Basis 的 GitHub 仓库">
+                        GitHub
+                    </a>
+                    <a href="https://docs.basisvr.org" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-gray-900 shadow ring-1 ring-gray-200 hover:bg-gray-50 dark:bg-white/10 dark:text-white dark:ring-white/10"
+                       aria-label="阅读 Basis 文档">
+                        阅读文档
+                    </a>
+                    <a href="https://opencollective.com/basis" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+                       aria-label="通过 OpenCollective 支持 Basis">
+                        支持 Basis
+                    </a>
+                    <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+                       aria-label="加入 Basis Discord">
+                        加入 Discord
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mx-auto mt-16 max-w-5xl border-t border-gray-200 pt-6 text-sm text-gray-500 dark:border-white/10 dark:text-gray-400 text-center">
+            <p>&copy; <span id="year"></span> BasisVR。基于 MIT 许可证。</p>
+        </footer>
+    </div>
+
+    <!-- Footer Year -->
+    <script src="/footer.js" defer></script>
+    <!-- Flowbite -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js" defer></script>
+</body>
+</html>

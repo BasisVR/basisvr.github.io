@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BasisVR: كيف نموَّل.</title>
+
+    <meta name="description" content="كيف يُدار BasisVR، وكيف يعمل التمويل، وكيف يمكنك دعم إطار العمل مفتوح المصدر للواقع الافتراضي الاجتماعي والشبكي." />
+    <meta property="og:title" content="BasisVR: كيف نموَّل" />
+    <meta property="og:description" content="حوكمة شفافة، ومصادر التمويل، والاستدامة لإطار عمل BasisVR." />
+    <meta property="og:image" content="https://basisvr.org/Images/basisdiscord2-og.jpg" />
+    <meta name="theme-color" content="#ef1237" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#100f27" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark" />
+    <meta name="robots" content="index,follow" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts & Tailwind -->
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/dist/tailwind.css" />
+
+    <!-- External config & theme -->
+    <script src="/theme.js" defer></script>
+
+    <!-- Custom styles (contains the backdrop & selection styles) -->
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="bg-white text-gray-800 dark:bg-basisbg dark:text-gray-100 antialiased">
+
+    <!-- =============================
+         Global Mesh Gradient Backdrop
+         ============================= -->
+    <div id="site-bg" aria-hidden="true" class="site-bg">
+        <!-- Decorative outline ring -->
+        <svg class="absolute bottom-[-20%] right-[-10%] h-[40rem] w-[40rem] opacity-20 dark:opacity-10"
+             viewBox="0 0 100 100" fill="none">
+            <defs>
+                <linearGradient id="g" x1="0" y1="0" x2="100" y2="100">
+                    <stop offset="0%" stop-color="#ef1237" />
+                    <stop offset="100%" stop-color="#9333ea" />
+                </linearGradient>
+            </defs>
+            <circle cx="50" cy="50" r="46" stroke="url(#g)" stroke-width="1.5" />
+        </svg>
+    </div>
+
+    <!-- =============================
+         Page Content
+         ============================= -->
+    <div class="mx-auto max-w-7xl px-6 py-8 sm:py-12">
+        <!-- Top bar -->
+        <div class="flex items-center justify-between">
+            <a href="/ar/" class="inline-flex items-center gap-3">
+                <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
+                     alt="شعار BasisVR"
+                     class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
+                <span class="font-semibold text-lg">BasisVR</span>
+            </a>
+            <div class="flex items-center">
+                <!-- Nav -->
+                <nav class="flex items-center gap-3 md:gap-6">
+                    <a href="/ar/"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">الرئيسية</a>
+                    <a href="/ar/features"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">الميزات</a>
+                    <a href="https://docs.basisvr.org" target="_blank"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">التوثيق</a>
+                    <a href="/ar/funding"
+                        class="hidden sm:inline text-sm font-semibold text-brand" aria-current="page">التمويل</a>
+                    <a href="/ar/philosophy"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">الفلسفة</a>
+                    <a href="/ar/packages"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">الحزم</a>
+                </nav>
+                <!-- Language and github -->
+                <div class="flex items-center sm:border-l border-slate-100 ml-6 pl-6">
+                    <button data-popover-target="chg-lang" data-popover-trigger="click" type="button" class="text-gray-500 hover:text-gray-700">
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M4.545 6.714 4.11 8H3l1.862-5h1.284L8 8H6.833l-.435-1.286zm1.634-.736L5.5 3.956h-.049l-.679 2.022z"/>
+                            <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31"/>
+                        </svg>
+                    </button>
+                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-44 max-h-[70vh] overflow-y-auto text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
+                        <div class="px-6 py-4">
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="en" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/')">English</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hans" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/cn/')">简体中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hant" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/tw/')">繁體中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es/')">Español</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es-MX" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es-mx' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es-mx/')">Español (México)</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="pt" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/pt/')">Português</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="fr" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/fr/')">Français</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="de" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/de/')">Deutsch</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="it" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/it' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/it/')">Italiano</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="nl" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/nl' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/nl/')">Nederlands</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ru" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ru' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ru/')">Русский</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ar" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ar' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ar/')">العربية</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="hi" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/hi' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/hi/')">हिन्दी</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="bn" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/bn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/bn/')">বাংলা</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ur" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ur' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ur/')">اردو</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ja" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ja/')">日本語</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="af" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/af/')">Afrikaans</a></div>
+                        </div>
+                        <div data-popper-arrow></div>
+                    </div>
+                    <a href="https://github.com/BasisVR/basis" target="_blank" class="ml-6 block text-gray-500 hover:text-gray-700">
+                        <span class="sr-only">BasisVR على GitHub</span>
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero -->
+        <header class="mt-12 text-center">
+            <h1 class="text-4xl font-extrabold sm:text-6xl">
+              Basis <span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">التمويل</span>
+            </h1>
+            <p class="mt-5 max-w-2xl mx-auto text-base text-gray-600 dark:text-gray-300">
+                BasisVR إطار عمل للواقع الافتراضي يضع المبدع أولًا ومرخّص بموجب MIT. تشرح هذه الصفحة <strong>كيف ندير المشروع</strong>،
+                و<strong>أين تذهب الأموال</strong>، و<strong>كيف يمكنك المساعدة</strong>.
+            </p>
+
+            <!-- Status pill -->
+            <div class="mx-auto mt-6 max-w-xl">
+                <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 px-4 py-3 text-sm text-amber-900 dark:text-amber-100">
+                    <strong>الحالة:</strong> نُصدر بشكل متكرر ونعمل نحو عملية أقوى (إدارة الإصدارات، وأدلة الترحيل، وأدوات الإشراف).
+                    بعض الأجزاء ما زالت قيد العمل، فشكرًا لصبرك بينما نُكمل تحقيق هذه الرؤية.
+                </div>
+            </div>
+
+            <div class="mt-8 flex flex-wrap justify-center gap-3">
+                <a href="https://opencollective.com/basis" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    ادعمنا عبر OpenCollective
+                </a>
+                <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    انضم إلى Discord
+                </a>
+                <a href="https://docs.basisvr.org" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-gray-900 shadow ring-1 ring-gray-200 hover:bg-gray-50 dark:bg-white/10 dark:text-white dark:ring-white/10">
+                    اقرأ التوثيق
+                </a>
+            </div>
+        </header>
+
+        <!-- How We Are Funded -->
+        <section id="funding" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">كيف نموَّل</h2>
+            <p class="mt-4 text-gray-700 dark:text-gray-300">
+                يستمر BasisVR بفضل مزيج من <strong>تبرعات المجتمع</strong> و<strong>التعاون مع الشركات</strong>
+                التي تبني على إطار العمل. تُجمَع الأموال لمعالجة مشكلات مشتركة (مثل الشبكات والتجسيد والأدوات) يستفيد منها الجميع.
+            </p>
+
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                <!-- Donations -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">تبرعات المجتمع</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        يساهم الأفراد عبر <a class="underline decoration-emerald-500/60 decoration-2 underline-offset-2 hover:text-emerald-600" href="https://opencollective.com/basis" target="_blank">OpenCollective</a>.
+                        تدعم هذه الأموال أساسًا أعمال الصيانة بدوام كامل وتجربة المطوّرين.
+                    </p>
+                    <ul class="mt-3 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>خيارات شهرية ولمرة واحدة</li>
+                        <li>جدار عام للداعمين وسجلّ مالي شفاف</li>
+                    </ul>
+                </article>
+
+                <!-- Collaborations -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">التعاون مع الشركات</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        ترعى الشركات بنودًا من خارطة الطريق أو تشارك في تمويل ميزات (مثل تحسينات الشبكات وأنظمة الأفاتار).
+                        يُدمَج العمل في المشروع الأصلي ويبقى مرخّصًا بموجب MIT افتراضيًا.
+                    </p>
+                    <ul class="mt-3 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>بنية تحتية مشتركة &gt; تفرعات مخصصة</li>
+                        <li>مُخرجات واضحة وتطوير مفتوح</li>
+                    </ul>
+                </article>
+
+                <!-- Grants -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">المنح والعمل الخيري</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        عند توفّرها، تموّل المنح البحث والتطوير الأساسي والتوثيق. لا تؤثر المنح في ترخيص المشروع أو استقلاليته.
+                    </p>
+                </article>
+
+                <!-- Services -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">خدمات اختيارية</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        نقدّم قدرًا محدودًا من الاستشارات والتدريب ودعم التكامل حين تسمح الطاقة بذلك. تساعد هذه الإيرادات على استقرار أعمال الصيانة.
+                    </p>
+                </article>
+            </div>
+
+            <!-- Allocation -->
+            <div class="mt-8 rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                <h3 class="text-xl font-semibold">كيف تُوزَّع الأموال</h3>
+                <p class="mt-2 text-gray-700 dark:text-gray-300">
+                    نعتمد نموذج توزيع بسيطًا وشفافًا. قد تتغير النسب بحسب احتياجات المشروع، ونوثّق التغييرات في ملاحظات شهرية.
+                </p>
+                <div class="mt-4 overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead class="text-gray-600 dark:text-gray-300">
+                            <tr>
+                                <th class="py-2 pr-4">الفئة</th>
+                                <th class="py-2 pr-4">أمثلة</th>
+                                <th class="py-2 pr-4">الحصة المعتادة</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200/70 dark:divide-white/10">
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">الصيانة الأساسية</td>
+                                <td class="py-3 pr-4">البنية المعمارية، والمراجعات، وإصلاح الأخطاء، والإصدارات</td>
+                                <td class="py-3 pr-4">~40–60%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">ميزات خارطة الطريق</td>
+                                <td class="py-3 pr-4">الشبكات، والتجسيد، وتحسينات تجربة المطوّرين</td>
+                                <td class="py-3 pr-4">~20–40%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">التوثيق والمجتمع</td>
+                                <td class="py-3 pr-4">الأدلة، والأمثلة، والتهيئة للقادمين الجدد</td>
+                                <td class="py-3 pr-4">~10–20%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">البنية التحتية والعمليات</td>
+                                <td class="py-3 pr-4">استضافة الاختبارات، وCI، والأدوات</td>
+                                <td class="py-3 pr-4">~5–10%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="mt-3 text-xs text-gray-500 dark:text-gray-400">
+                    هذه النطاقات استرشادية وليست تعاقدية. ننشر التعديلات مع ملاحظات الإصدار عندما تتغير الأولويات.
+                </p>
+            </div>
+
+            <!-- Transparency -->
+            <div class="mt-8 grid gap-5 sm:grid-cols-2">
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">الشفافية</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>سجلّ مالي عام على OpenCollective</li>
+                        <li>تحديثات ربع سنوية تلخّص النفقات وأثرها</li>
+                        <li>نسب الأعمال المموَّلة إلى رعاتها في ملاحظات الإصدار</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">الاستقلالية</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        لا يتحكم الرعاة في المشروع. الأعمدة (Pillars) مسؤولون أمام المجتمع وأمام صحة إطار العمل على المدى الطويل.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How We Operate -->
+        <section id="operate" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">كيف نعمل</h2>
+
+            <!-- Community Talent -->
+            <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                <h3 class="text-xl font-semibold">مواهب المجتمع</h3>
+                <p class="mt-2 text-gray-700 dark:text-gray-300">
+                    من أكثر ما يميّز BasisVR أنه <strong>يخلق فرصًا للمساهمين</strong>.
+                    فقد <strong>جرى توظيف كثيرين من مجتمعنا أو التعاقد معهم لبناء ميزات</strong> داخل المشروع مباشرة.
+                    والجميع رابح: يحصل المساهمون على أجر وخبرة حقيقية، ويزداد Basis قوة وتوافقًا مع احتياجات مبدعيه.
+                </p>
+                <p class="mt-2 text-gray-700 dark:text-gray-300">
+                    استقطاب المواهب مباشرة من قاعدة المساهمين يضمن أن ينجز العمل أشخاص يفهمون إطار العمل بعمق ويشاركوننا رؤيته.
+                </p>
+            </article>
+
+            <div class="mt-6 grid gap-5">
+                <!-- Pillars -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">الأعمدة (Pillars)</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        يتولى رعاية المشروع <strong>الأعمدة (Pillars)</strong>، وهم مساهمون موثوقون يُبقون العمل متسقًا وفي مساره الصحيح.
+                        يحافظون على الجودة، ويضبطون النطاق، ويساعدون في ترتيب ما يُدمج ومتى.
+                    </p>
+                    <ul class="mt-3 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>ضوابط على النطاق والبنية المعمارية</li>
+                        <li>رعاية خارطة الطريق واعتماد الإصدارات</li>
+                        <li>تأهيل المشرفين على الصيانة ومراجعة طلبات RFC</li>
+                    </ul>
+                </article>
+
+                <!-- Maintainers -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">المشرفون على الصيانة والعمل بدوام كامل</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        اليوم، <strong>يعمل Dooly بدوام كامل على Basis</strong>. يركّز المشرفون على الصيانة على البنية الأساسية والاستقرار وتجربة المطوّرين.
+                        وتموّل التبرعات والشراكات هذا العمل مباشرة.
+                    </p>
+                </article>
+
+                <!-- Decision Process -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">آلية اتخاذ القرار</h3>
+                    <ol class="mt-2 list-decimal pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li><strong>المشكلات / المقترحات:</strong> افتح مشكلة أو نقاشًا للأخطاء أو الميزات أو الأسئلة.</li>
+                        <li><strong>RFC (اختياري لكنه مستحسن):</strong> للتغييرات المهمة، قدّم RFC يلخّص المشكلة والنهج والمفاضلات.</li>
+                        <li><strong>المراجعة:</strong> يقدّم المشرفون على الصيانة والأعمدة ملاحظاتهم، ويحسّن المساهمون عملهم بناءً عليها.</li>
+                        <li><strong>الدمج والإصدار:</strong> عندما يستقر العمل، ندمجه خلف مفاتيح ميزات حيث يلزم ونخطط للإصدارات.</li>
+                    </ol>
+                </article>
+
+                <!-- Admins & Moderation -->
+                <article id="moderation" class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">المسؤولون والإشراف</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        نريد مساحات صحية للبناء والاختبار. يتأكد <strong>المسؤولون</strong> من حسن سلوك الناس ويتولّون
+                        المنشورات الإدارية (الإعلانات، والمفاتيح والوصول، ومعالجة الحوادث). ويحافظ <strong>المشرفون</strong> على أن تبقى النقاشات
+                        بنّاءة، ويهدّئون النزاعات، ويطبّقون إرشادات المجتمع.
+                    </p>
+                    <div class="mt-3 grid gap-4 sm:grid-cols-2">
+                        <div class="rounded-xl border border-gray-200/70 dark:border-white/10 p-4">
+                            <h4 class="font-semibold">مسؤوليات المسؤولين</h4>
+                            <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1 text-sm">
+                                <li>التحكم في الوصول وتنظيم الخوادم وفعاليات الاختبار</li>
+                                <li>تطبيق القواعد في المشكلات الخطيرة أو المتكررة</li>
+                                <li>الاستجابة للحوادث وملاحظات الشفافية</li>
+                            </ul>
+                        </div>
+                        <div class="rounded-xl border border-gray-200/70 dark:border-white/10 p-4">
+                            <h4 class="font-semibold">مسؤوليات المشرفين</h4>
+                            <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1 text-sm">
+                                <li>الإشراف اليومي على النقاشات</li>
+                                <li>توجيه القادمين الجدد والوساطة في النزاعات</li>
+                                <li>التصعيد إلى المسؤولين عند الحاجة</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="mt-3 text-xs text-gray-500 dark:text-gray-400">
+                        نطوّر أدوات وإجراءات وسياسات عامة أوضح لدعم المسؤولين والمشرفين والحفاظ على مساحات مجتمعية مرحِّبة.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Releases & Stability -->
+        <section id="releases" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">الإصدارات والاستقرار</h2>
+            <div class="mt-6 grid gap-5">
+                <article class="rounded-2xl border border-emerald-300/70 dark:border-emerald-200/20 bg-emerald-50/70 dark:bg-emerald-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">إصدارات متكررة</h3>
+                    <p class="mt-2 text-emerald-900 dark:text-emerald-100">
+                        <strong>نُصدر بشكل متكرر</strong> للحفاظ على وتيرة تطوير عالية. تتوفر الميزات التجريبية بسرعة، فيختبرها المتبنّون الأوائل ويقدّمون ملاحظاتهم قبل أن تستقر.
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">الدعم طويل الأمد (LTS)</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        كل بضعة أشهر نُطلق <strong>إصدار LTS (دعم طويل الأمد)</strong>. تجمع هذه الإصدارات التغييرات التجريبية التي اختبرها المجتمع وتحقق منها، وترقّيها إلى مستقرة.
+                    </p>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        تمنح إصدارات LTS الفرق ثقة: يمكنهم البناء على أساس مستقر مع العلم بأن الابتكار مستمر في الخلفية.
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">قيد العمل</h3>
+                    <ul class="mt-2 list-disc pl-5 text-amber-900 dark:text-amber-100 space-y-1">
+                        <li><strong>إدارة الإصدارات الدلالية</strong> عبر الحزم الأساسية غير مطبّقة بعد.</li>
+                        <li><strong>أدلة الترحيل</strong> للتغييرات الجذرية ما زالت قيد الإعداد.</li>
+                    </ul>
+                    <p class="mt-3 text-amber-900 dark:text-amber-100">
+                        نعمل نحو هذه المحطات، إلى جانب ملاحظات إصدار أفضل وأدوات للترقية. وحتى ذلك الحين، توقّع بعض التقلبات، لكن اعلم أن الاستقرار أولوية قصوى.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Releases & Stability (WIP honesty) -->
+        <section id="releases" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">الإصدارات والاستقرار (قيد العمل)</h2>
+            <div class="mt-6 grid gap-5">
+                <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">أين نحن اليوم</h3>
+                    <ul class="mt-2 list-disc pl-5 text-amber-900 dark:text-amber-100 space-y-1">
+                        <li><strong>نُصدر بشكل متكرر</strong> للحفاظ على الزخم.</li>
+                        <li><strong>لا توجد إدارة إصدارات دلالية رسمية</strong> عبر كل الحزم بعد.</li>
+                        <li><strong>لا توجد أدلة ترحيل كاملة</strong> للتغييرات الجذرية بعد.</li>
+                    </ul>
+                    <p class="mt-3 text-amber-900 dark:text-amber-100">
+                        إن كنت تتبنّى Basis الآن، فتوقّع التغيير. سننبّه إلى المناطق الخطرة في الملاحظات ونحاول تقليل التقلبات في المسارات الأساسية.
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">ما نعمل نحوه</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>اعتماد <strong>إدارة الإصدارات الدلالية</strong> للحزم الأساسية</li>
+                        <li>نشر <strong>أدلة الترحيل</strong> عند دمج تغييرات جذرية</li>
+                        <li>توسيع <strong>ملاحظات الإصدار</strong> بتنبيهات «جذري/خطر»</li>
+                        <li>تقوية CI وإضافة <strong>مجموعات اختبار للترقية</strong></li>
+                    </ul>
+                    <p class="mt-3 text-sm text-gray-500 dark:text-gray-400">
+                        سنعلن عن المحطات في Discord ونلخّص التغييرات في التوثيق وسلاسل الإصدارات مع نضوج ذلك.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Where We're Headed -->
+        <section id="roadmap" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">إلى أين نتجه</h2>
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">العملية والاستقرار</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>SemVer في الحزم الأساسية</li>
+                        <li>أدلة الترحيل وأدوات الترقية</li>
+                        <li>قنوات أفضل للإصدارات التمهيدية</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">المجتمع والإشراف</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>سياسات واضحة للمسؤولين والمشرفين</li>
+                        <li>خطط للتعامل مع الحوادث ومنشورات شفافية</li>
+                        <li>أدوات إشراف وواجهات للاختبارات والفعاليات</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">تجربة المطوّرين</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>مشاهد أمثلة وأدلة بدء سريع</li>
+                        <li>حزم أكثر نمطية</li>
+                        <li>أدلة للأداء والشبكات</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">الانفتاح وقابلية التشغيل البيني</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>بروتوكولات وحدود موثّقة</li>
+                        <li>تجارب على الاكتشاف الفدرالي</li>
+                        <li>أعراف تعاون تبدأ بالمشروع الأصلي</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="mt-4 text-sm text-gray-600 dark:text-gray-400">
+                ما زال هناك الكثير. إن أردت المساعدة، فرعاية الميزات أو المساهمة بالشيفرة يسرّعان كل شيء.
+            </p>
+        </section>
+
+        <!-- Ways to Support -->
+        <section id="support" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">طرق الدعم</h2>
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                <article class="rounded-2xl border border-emerald-300/70 dark:border-emerald-200/20 bg-emerald-50/70 dark:bg-emerald-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">ادعم المشروع</h3>
+                    <p class="mt-2 text-emerald-900 dark:text-emerald-100">
+                        كن داعمًا شهريًا على OpenCollective. دعمك يُبقي مشرفًا على الصيانة بدوام كامل ويسرّع الإصدارات.
+                    </p>
+                    <a href="https://opencollective.com/basis" target="_blank"
+                       class="mt-4 inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        OpenCollective
+                    </a>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">ارعَ ميزة</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        لديك حاجة في خارطة الطريق؟ موّل جزءًا من البنية التحتية الأساسية. نحدد المُخرجات معًا وندمج العمل في المشروع الأصلي ليستفيد الجميع.
+                    </p>
+                    <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                       class="mt-4 inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        تحدّث معنا على Discord
+                    </a>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft sm:col-span-2">
+                    <h3 class="text-xl font-semibold">ساهم بالشيفرة والمعرفة</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>أصلح المشكلات، أو حسّن التوثيق، أو أضف أمثلة</li>
+                        <li>شارك نتائج الأداء من اختبارات الحمل</li>
+                        <li>ساعد في فرز المشكلات ومراجعتها وإرشاد المساهمين الجدد</li>
+                    </ul>
+                    <div class="mt-4 flex flex-wrap gap-3">
+                        <a href="https://github.com/BasisVR/basis" target="_blank"
+                           class="inline-flex items-center gap-2 rounded-2xl bg-gray-900 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg hover:ring-2 hover:ring-brand">
+                            GitHub
+                        </a>
+                        <a href="https://docs.basisvr.org" target="_blank"
+                           class="inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-gray-900 shadow ring-1 ring-gray-200 hover:bg-gray-50 dark:bg-white/10 dark:text-white dark:ring-white/10">
+                            التوثيق
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">الأسئلة الشائعة</h2>
+            <div class="mt-6 divide-y divide-gray-200/70 dark:divide-white/10 rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft">
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">هل Basis منصة؟</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        لا. Basis <strong>إطار عمل</strong>. يمكنك بناء منصة به، لكن Basis نفسه لا يشغّل منصة.
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">من يقرر ما يُبنى؟</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        تُناقَش المقترحات علنًا. يرعى المشرفون على الصيانة والأعمدة النطاق والترتيب بناءً على الأثر والملاءمة والموارد المتاحة.
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">كيف يعمل التعاون المدفوع؟</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        نحدد معًا المُخرجات والجداول الزمنية ونقاط المراجعة. يُدمَج العمل في المشروع الأصلي افتراضيًا ويبقى مرخّصًا بموجب MIT ما لم يُتفاوض صراحةً على غير ذلك.
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">هل يمكنني تخصيص تمويل لميزة بعينها؟</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        نعم. يسعدنا تحديد نطاق رعاية لميزة. إذا قُبلت، تحصل على محطة موسومة ومتابعة علنية.
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">هل تنشرون تقارير الإنفاق؟</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        يوفّر OpenCollective سجلًّا ماليًا عامًا. كما نشارك ملخصات دورية تربط الإنفاق بالنتائج في ملاحظات الإصدار أو تحديثات المجتمع.
+                    </p>
+                </details>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section id="cta" class="mx-auto mt-16 max-w-4xl text-center">
+            <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-8">
+                <h2 class="text-2xl font-bold">ساعد في دفع الواقع الافتراضي المفتوح إلى الأمام</h2>
+                <p class="mt-3 text-gray-700 dark:text-gray-300">
+                    نتحرك بسرعة، ونُحكم عملياتنا، ونبني الأدوات التي يحتاجها المبدعون. إن لامست هذه الرؤية شيئًا فيك، فانضم إلينا.
+                </p>
+                <div class="mt-6 flex flex-wrap justify-center gap-3">
+                    <a href="https://opencollective.com/basis" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        كن داعمًا
+                    </a>
+                    <a href="https://github.com/BasisVR/basis" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-gray-900 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg hover:ring-2 hover:ring-brand">
+                        ساهم على GitHub
+                    </a>
+                    <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        تحدّث إلى الفريق
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mx-auto mt-16 max-w-7xl border-t border-gray-200 pt-6 text-sm text-gray-500 dark:border-white/10 dark:text-gray-400 text-center">
+            <p>&copy; <span id="year"></span> BasisVR. مرخّص بموجب MIT.</p>
+        </footer>
+    </div>
+
+    <!-- Footer Year -->
+    <script src="/footer.js" defer></script>
+    <!-- Flowbite -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BasisVR: আমাদের অর্থায়ন কীভাবে হয়</title>
+
+    <meta name="description" content="BasisVR কীভাবে চলে, অর্থায়ন কীভাবে কাজ করে এবং কীভাবে আপনি এই ওপেন-সোর্স সোশ্যাল ও নেটওয়ার্কড VR ফ্রেমওয়ার্ককে সহায়তা করতে পারেন।" />
+    <meta property="og:title" content="BasisVR: আমাদের অর্থায়ন কীভাবে হয়" />
+    <meta property="og:description" content="BasisVR ফ্রেমওয়ার্কের স্বচ্ছ পরিচালনা, অর্থায়নের উৎস ও টেকসই ভবিষ্যৎ।" />
+    <meta property="og:image" content="https://basisvr.org/Images/basisdiscord2-og.jpg" />
+    <meta name="theme-color" content="#ef1237" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#100f27" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark" />
+    <meta name="robots" content="index,follow" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts & Tailwind -->
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/dist/tailwind.css" />
+
+    <!-- External config & theme -->
+    <script src="/theme.js" defer></script>
+
+    <!-- Custom styles (contains the backdrop & selection styles) -->
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="bg-white text-gray-800 dark:bg-basisbg dark:text-gray-100 antialiased">
+
+    <!-- =============================
+         Global Mesh Gradient Backdrop
+         ============================= -->
+    <div id="site-bg" aria-hidden="true" class="site-bg">
+        <!-- Decorative outline ring -->
+        <svg class="absolute bottom-[-20%] right-[-10%] h-[40rem] w-[40rem] opacity-20 dark:opacity-10"
+             viewBox="0 0 100 100" fill="none">
+            <defs>
+                <linearGradient id="g" x1="0" y1="0" x2="100" y2="100">
+                    <stop offset="0%" stop-color="#ef1237" />
+                    <stop offset="100%" stop-color="#9333ea" />
+                </linearGradient>
+            </defs>
+            <circle cx="50" cy="50" r="46" stroke="url(#g)" stroke-width="1.5" />
+        </svg>
+    </div>
+
+    <!-- =============================
+         Page Content
+         ============================= -->
+    <div class="mx-auto max-w-7xl px-6 py-8 sm:py-12">
+        <!-- Top bar -->
+        <div class="flex items-center justify-between">
+            <a href="/bn/" class="inline-flex items-center gap-3">
+                <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
+                     alt="BasisVR লোগো"
+                     class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
+                <span class="font-semibold text-lg">BasisVR</span>
+            </a>
+            <div class="flex items-center">
+                <!-- Nav -->
+                <nav class="flex items-center gap-3 md:gap-6">
+                    <a href="/bn/"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">হোম</a>
+                    <a href="/bn/features"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">বৈশিষ্ট্য</a>
+                    <a href="https://docs.basisvr.org" target="_blank"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">ডকুমেন্টেশন</a>
+                    <a href="/bn/funding"
+                        class="hidden sm:inline text-sm font-semibold text-brand" aria-current="page">অর্থায়ন</a>
+                    <a href="/bn/philosophy"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">দর্শন</a>
+                    <a href="/bn/packages"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">প্যাকেজ</a>
+                </nav>
+                <!-- Language and github -->
+                <div class="flex items-center sm:border-l border-slate-100 ml-6 pl-6">
+                    <button data-popover-target="chg-lang" data-popover-trigger="click" type="button" class="text-gray-500 hover:text-gray-700">
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M4.545 6.714 4.11 8H3l1.862-5h1.284L8 8H6.833l-.435-1.286zm1.634-.736L5.5 3.956h-.049l-.679 2.022z"/>
+                            <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31"/>
+                        </svg>
+                    </button>
+                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-44 max-h-[70vh] overflow-y-auto text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
+                        <div class="px-6 py-4">
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="en" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/')">English</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hans" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/cn/')">简体中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hant" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/tw/')">繁體中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es/')">Español</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es-MX" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es-mx' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es-mx/')">Español (México)</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="pt" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/pt/')">Português</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="fr" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/fr/')">Français</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="de" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/de/')">Deutsch</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="it" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/it' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/it/')">Italiano</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="nl" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/nl' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/nl/')">Nederlands</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ru" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ru' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ru/')">Русский</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ar" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ar' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ar/')">العربية</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="hi" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/hi' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/hi/')">हिन्दी</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="bn" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/bn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/bn/')">বাংলা</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ur" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ur' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ur/')">اردو</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ja" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ja/')">日本語</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="af" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/af/')">Afrikaans</a></div>
+                        </div>
+                        <div data-popper-arrow></div>
+                    </div>
+                    <a href="https://github.com/BasisVR/basis" target="_blank" class="ml-6 block text-gray-500 hover:text-gray-700">
+                        <span class="sr-only">GitHub-এ BasisVR</span>
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero -->
+        <header class="mt-12 text-center">
+            <h1 class="text-4xl font-extrabold sm:text-6xl">
+              Basis <span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">অর্থায়ন</span>
+            </h1>
+            <p class="mt-5 max-w-2xl mx-auto text-base text-gray-600 dark:text-gray-300">
+                BasisVR একটি MIT লাইসেন্সপ্রাপ্ত, ক্রিয়েটর-প্রথম VR ফ্রেমওয়ার্ক। এই পাতায় ব্যাখ্যা করা হয়েছে <strong>আমরা কীভাবে প্রজেক্ট চালাই</strong>,
+                <strong>টাকা কোথায় যায়</strong> এবং <strong>আপনি কীভাবে সাহায্য করতে পারেন</strong>।
+            </p>
+
+            <!-- Status pill -->
+            <div class="mx-auto mt-6 max-w-xl">
+                <div class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 px-4 py-3 text-sm text-amber-900 dark:text-amber-100">
+                    <strong>অবস্থা:</strong> আমরা ঘন ঘন রিলিজ দিই এবং আরও শক্তিশালী প্রক্রিয়ার দিকে এগোচ্ছি (ভার্সনিং, মাইগ্রেশন গাইড, মডারেশন টুলিং)।
+                    কিছু অংশ এখনো কাজ চলছে। এই লক্ষ্য পূরণ পর্যন্ত ধৈর্য ধরার জন্য ধন্যবাদ।
+                </div>
+            </div>
+
+            <div class="mt-8 flex flex-wrap justify-center gap-3">
+                <a href="https://opencollective.com/basis" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    OpenCollective-এ আমাদের সহায়তা করুন
+                </a>
+                <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                    Discord-এ যোগ দিন
+                </a>
+                <a href="https://docs.basisvr.org" target="_blank"
+                   class="inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-gray-900 shadow ring-1 ring-gray-200 hover:bg-gray-50 dark:bg-white/10 dark:text-white dark:ring-white/10">
+                    ডকস পড়ুন
+                </a>
+            </div>
+        </header>
+
+        <!-- How We Are Funded -->
+        <section id="funding" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">আমাদের অর্থায়ন কীভাবে হয়</h2>
+            <p class="mt-4 text-gray-700 dark:text-gray-300">
+                BasisVR চলে <strong>কমিউনিটির অনুদান</strong> এবং ফ্রেমওয়ার্কের ওপর কাজ করা <strong>কোম্পানিগুলোর সাথে সহযোগিতার</strong>
+                মিশ্রণে। তহবিল একত্র করে এমন সব যৌথ সমস্যার সমাধান করা হয় (যেমন নেটওয়ার্কিং, এমবডিমেন্ট, টুলিং) যা সবার উপকারে আসে।
+            </p>
+
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                <!-- Donations -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">কমিউনিটির অনুদান</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        ব্যক্তিরা <a class="underline decoration-emerald-500/60 decoration-2 underline-offset-2 hover:text-emerald-600" href="https://opencollective.com/basis" target="_blank">OpenCollective</a>-এর মাধ্যমে অবদান রাখেন।
+                        এই তহবিল মূলত পূর্ণকালীন রক্ষণাবেক্ষণ ও ডেভেলপার অভিজ্ঞতার কাজে ব্যয় হয়।
+                    </p>
+                    <ul class="mt-3 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>মাসিক ও এককালীন বিকল্প</li>
+                        <li>সমর্থকদের প্রকাশ্য তালিকা ও স্বচ্ছ হিসাবখাতা</li>
+                    </ul>
+                </article>
+
+                <!-- Collaborations -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">কোম্পানির সাথে সহযোগিতা</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        কোম্পানিগুলো রোডম্যাপের কাজ স্পনসর করে বা ফিচারে যৌথ অর্থায়ন করে (যেমন নেটওয়ার্কিং উন্নতি, অবতার সিস্টেম)।
+                        কাজ আপস্ট্রিমে যুক্ত হয় এবং ডিফল্টভাবে MIT লাইসেন্সেই থাকে।
+                    </p>
+                    <ul class="mt-3 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>আলাদা ফর্কের চেয়ে যৌথ অবকাঠামো</li>
+                        <li>স্পষ্ট ডেলিভারেবল, উন্মুক্ত ডেভেলপমেন্ট</li>
+                    </ul>
+                </article>
+
+                <!-- Grants -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">অনুদান ও জনহিতৈষণা</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        যখন পাওয়া যায়, গ্রান্ট দিয়ে মৌলিক R&amp;D ও ডকুমেন্টেশনের অর্থায়ন হয়। গ্রান্ট প্রজেক্টের লাইসেন্স বা স্বাধীনতাকে প্রভাবিত করে না।
+                    </p>
+                </article>
+
+                <!-- Services -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">ঐচ্ছিক সেবা</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        সামর্থ্য থাকলে সীমিত পরামর্শ, প্রশিক্ষণ ও ইন্টিগ্রেশন সহায়তা দেওয়া হয়। এখানকার আয় রক্ষণাবেক্ষণকে স্থিতিশীল রাখতে সাহায্য করে।
+                    </p>
+                </article>
+            </div>
+
+            <!-- Allocation -->
+            <div class="mt-8 rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                <h3 class="text-xl font-semibold">তহবিল কীভাবে বণ্টন হয়</h3>
+                <p class="mt-2 text-gray-700 dark:text-gray-300">
+                    আমরা একটি সহজ ও স্বচ্ছ বণ্টন মডেল মেনে চলি। প্রজেক্টের প্রয়োজনে শতাংশ বদলাতে পারে; পরিবর্তনগুলো আমরা মাসিক নোটে লিখে রাখি।
+                </p>
+                <div class="mt-4 overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead class="text-gray-600 dark:text-gray-300">
+                            <tr>
+                                <th class="py-2 pr-4">বিভাগ</th>
+                                <th class="py-2 pr-4">উদাহরণ</th>
+                                <th class="py-2 pr-4">সাধারণ অংশ</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200/70 dark:divide-white/10">
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">মূল রক্ষণাবেক্ষণ</td>
+                                <td class="py-3 pr-4">আর্কিটেকচার, রিভিউ, বাগ ফিক্স, রিলিজ</td>
+                                <td class="py-3 pr-4">~40–60%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">রোডম্যাপ ফিচার</td>
+                                <td class="py-3 pr-4">নেটওয়ার্কিং, এমবডিমেন্ট, DX উন্নতি</td>
+                                <td class="py-3 pr-4">~20–40%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">ডকুমেন্টেশন ও কমিউনিটি</td>
+                                <td class="py-3 pr-4">গাইড, উদাহরণ, অনবোর্ডিং</td>
+                                <td class="py-3 pr-4">~10–20%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 pr-4 font-medium">অবকাঠামো ও পরিচালনা</td>
+                                <td class="py-3 pr-4">টেস্ট, CI ও টুলিংয়ের জন্য হোস্টিং</td>
+                                <td class="py-3 pr-4">~5–10%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="mt-3 text-xs text-gray-500 dark:text-gray-400">
+                    এই পরিসরগুলো আনুমানিক, চুক্তিভিত্তিক নয়। অগ্রাধিকার বদলালে আমরা রিলিজ নোটের সাথে পরিবর্তনগুলো প্রকাশ করি।
+                </p>
+            </div>
+
+            <!-- Transparency -->
+            <div class="mt-8 grid gap-5 sm:grid-cols-2">
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">স্বচ্ছতা</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>OpenCollective-এ প্রকাশ্য হিসাবখাতা</li>
+                        <li>ব্যয় ও তার প্রভাবের ত্রৈমাসিক সারসংক্ষেপ</li>
+                        <li>রিলিজ নোটে স্পনসর করা কাজের স্বীকৃতি</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">স্বাধীনতা</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        স্পনসররা প্রজেক্ট নিয়ন্ত্রণ করে না। Pillars কমিউনিটি এবং ফ্রেমওয়ার্কের দীর্ঘমেয়াদি সুস্থতার কাছে দায়বদ্ধ।
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How We Operate -->
+        <section id="operate" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">আমরা কীভাবে কাজ করি</h2>
+
+            <!-- Community Talent -->
+            <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                <h3 class="text-xl font-semibold">কমিউনিটির প্রতিভা</h3>
+                <p class="mt-2 text-gray-700 dark:text-gray-300">
+                    BasisVR-এর সবচেয়ে আনন্দের দিকগুলোর একটি হলো এটি কীভাবে <strong>অবদানকারীদের জন্য সুযোগ তৈরি করে</strong>।
+                    আমাদের কমিউনিটির অনেকেই সরাসরি প্রজেক্টের ভেতরে <strong>ফিচার তৈরির জন্য নিযুক্ত বা চুক্তিবদ্ধ হয়েছেন</strong>।
+                    এতে দুই পক্ষেরই লাভ: অবদানকারীরা পারিশ্রমিক ও বাস্তব অভিজ্ঞতা পান, আর Basis আরও শক্তিশালী হয় এবং ক্রিয়েটরদের চাহিদার সাথে আরও ভালোভাবে মেলে।
+                </p>
+                <p class="mt-2 text-gray-700 dark:text-gray-300">
+                    সরাসরি আমাদের অবদানকারীদের মধ্য থেকে প্রতিভা নেওয়ায় কাজটি এমন মানুষেরাই করেন যারা ফ্রেমওয়ার্কটি গভীরভাবে বোঝেন এবং এর লক্ষ্যে বিশ্বাস করেন।
+                </p>
+            </article>
+
+            <div class="mt-6 grid gap-5">
+                <!-- Pillars -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">The Pillars</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        প্রজেক্টটি পরিচালনা করেন <strong>Pillars</strong>, বিশ্বস্ত অবদানকারীরা যারা কাজকে লক্ষ্যের সাথে সামঞ্জস্যপূর্ণ রাখেন।
+                        তারা মান বজায় রাখেন, পরিধির শৃঙ্খলা নিশ্চিত করেন এবং কোন কাজ কখন যুক্ত হবে তার ক্রম ঠিক করতে সাহায্য করেন।
+                    </p>
+                    <ul class="mt-3 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>পরিধি ও আর্কিটেকচারের সীমারেখা</li>
+                        <li>রোডম্যাপ পরিচালনা ও রিলিজ অনুমোদন</li>
+                        <li>নতুন মেইনটেইনারদের অনবোর্ডিং ও RFC রিভিউ</li>
+                    </ul>
+                </article>
+
+                <!-- Maintainers -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">মেইনটেইনার ও পূর্ণকালীন কাজ</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        বর্তমানে <strong>Dooly পূর্ণকালীনভাবে Basis-এ কাজ করেন</strong>। মেইনটেইনাররা মূল আর্কিটেকচার, স্থিতিশীলতা ও ডেভেলপার অভিজ্ঞতায় মনোযোগ দেন।
+                        অনুদান ও সহযোগিতা সরাসরি এই কাজের অর্থায়ন করে।
+                    </p>
+                </article>
+
+                <!-- Decision Process -->
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">সিদ্ধান্ত গ্রহণের প্রক্রিয়া</h3>
+                    <ol class="mt-2 list-decimal pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li><strong>ইস্যু / প্রস্তাব:</strong> বাগ, ফিচার বা প্রশ্নের জন্য একটি ইস্যু বা আলোচনা খুলুন।</li>
+                        <li><strong>RFC (ঐচ্ছিক, তবে উৎসাহিত):</strong> গুরুত্বপূর্ণ পরিবর্তনের জন্য সমস্যা, পদ্ধতি ও সুবিধা-অসুবিধার সারসংক্ষেপসহ একটি RFC জমা দিন।</li>
+                        <li><strong>রিভিউ:</strong> মেইনটেইনার ও Pillars মতামত দেন; অবদানকারীরা সে অনুযায়ী উন্নতি করেন।</li>
+                        <li><strong>যুক্ত ও প্রকাশ:</strong> স্থিতিশীল হলে, যেখানে উপযুক্ত সেখানে ফিচার ফ্ল্যাগের পেছনে মার্জ করি এবং রিলিজের পরিকল্পনা করি।</li>
+                    </ol>
+                </article>
+
+                <!-- Admins & Moderation -->
+                <article id="moderation" class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">অ্যাডমিন ও মডারেশন</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        আমরা তৈরি ও পরীক্ষার জন্য সুস্থ পরিবেশ চাই। <strong>অ্যাডমিনরা</strong> নিশ্চিত করেন সবাই ঠিকঠাক আচরণ করছে এবং
+                        অ্যাডমিন-সংক্রান্ত পোস্ট সামলান (ঘোষণা, কী/অ্যাক্সেস, ঘটনা মোকাবিলা)। <strong>মডারেটররা</strong> আলোচনা
+                        গঠনমূলক রাখেন, বিরোধ প্রশমন করেন এবং কমিউনিটি নির্দেশিকা প্রয়োগ করেন।
+                    </p>
+                    <div class="mt-3 grid gap-4 sm:grid-cols-2">
+                        <div class="rounded-xl border border-gray-200/70 dark:border-white/10 p-4">
+                            <h4 class="font-semibold">অ্যাডমিনের দায়িত্ব</h4>
+                            <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1 text-sm">
+                                <li>অ্যাক্সেস নিয়ন্ত্রণ ও সার্ভার/টেস্ট ইভেন্টের ব্যবস্থাপনা</li>
+                                <li>গুরুতর বা পুনরাবৃত্ত সমস্যায় নিয়ম প্রয়োগ</li>
+                                <li>ঘটনা মোকাবিলা ও স্বচ্ছতা নোট</li>
+                            </ul>
+                        </div>
+                        <div class="rounded-xl border border-gray-200/70 dark:border-white/10 p-4">
+                            <h4 class="font-semibold">মডারেটরের দায়িত্ব</h4>
+                            <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1 text-sm">
+                                <li>দৈনন্দিন আলোচনা মডারেশন</li>
+                                <li>নবাগতদের দিকনির্দেশনা ও বিরোধ মীমাংসা</li>
+                                <li>প্রয়োজনে অ্যাডমিনদের কাছে বিষয় পাঠানো</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="mt-3 text-xs text-gray-500 dark:text-gray-400">
+                        অ্যাডমিন/মডদের সহায়তা করতে এবং কমিউনিটির পরিবেশ স্বাগতময় রাখতে আমরা আরও স্পষ্ট টুল, প্রক্রিয়া ও প্রকাশ্য নীতি তৈরি করছি।
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Releases & Stability -->
+        <section id="releases" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">রিলিজ ও স্থিতিশীলতা</h2>
+            <div class="mt-6 grid gap-5">
+                <article class="rounded-2xl border border-emerald-300/70 dark:border-emerald-200/20 bg-emerald-50/70 dark:bg-emerald-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">ঘন ঘন রিলিজ</h3>
+                    <p class="mt-2 text-emerald-900 dark:text-emerald-100">
+                        ডেভেলপমেন্টের গতি উঁচু রাখতে আমরা <strong>ঘন ঘন রিলিজ দিই</strong>। পরীক্ষামূলক ফিচার দ্রুত পাওয়া যায়, ফলে প্রথম দিকের ব্যবহারকারীরা স্থিতিশীল হওয়ার আগেই পরীক্ষা করে মতামত দিতে পারেন।
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">দীর্ঘমেয়াদি সাপোর্ট (LTS)</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        প্রতি কয়েক মাস পরপর আমরা একটি <strong>LTS (দীর্ঘমেয়াদি সাপোর্ট) রিলিজ</strong> প্রকাশ করি। এই সংস্করণগুলো কমিউনিটি দ্বারা পরীক্ষিত ও যাচাইকৃত পরীক্ষামূলক পরিবর্তনগুলো একত্র করে স্থিতিশীল হিসেবে উন্নীত করে।
+                    </p>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        LTS রিলিজ টিমগুলোকে আস্থা দেয়: তারা একটি স্থিতিশীল ভিত্তির ওপর কাজ করতে পারে, আবার জানে যে পেছনে উদ্ভাবনও চলছে।
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">কাজ চলছে</h3>
+                    <ul class="mt-2 list-disc pl-5 text-amber-900 dark:text-amber-100 space-y-1">
+                        <li><strong>সিমান্টিক ভার্সনিং</strong> এখনো মূল প্যাকেজগুলোতে চালু হয়নি।</li>
+                        <li><strong>মাইগ্রেশন গাইড</strong> ব্রেকিং পরিবর্তনের জন্য এখনো তৈরি হচ্ছে।</li>
+                    </ul>
+                    <p class="mt-3 text-amber-900 dark:text-amber-100">
+                        আরও ভালো রিলিজ নোট ও আপগ্রেড টুলিংয়ের পাশাপাশি আমরা এই লক্ষ্যগুলোর দিকে কাজ করছি। ততদিন কিছু পরিবর্তন আশা করুন, তবে জেনে রাখুন স্থিতিশীলতা আমাদের শীর্ষ অগ্রাধিকার।
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Releases & Stability (WIP honesty) -->
+        <section id="releases" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">রিলিজ ও স্থিতিশীলতা (কাজ চলছে)</h2>
+            <div class="mt-6 grid gap-5">
+                <article class="rounded-2xl border border-amber-300/70 dark:border-amber-200/20 bg-amber-50/70 dark:bg-amber-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">আজ আমরা কোথায় আছি</h3>
+                    <ul class="mt-2 list-disc pl-5 text-amber-900 dark:text-amber-100 space-y-1">
+                        <li>গতি ধরে রাখতে আমরা <strong>ঘন ঘন রিলিজ দিই</strong>।</li>
+                        <li><strong>আনুষ্ঠানিক সিমান্টিক ভার্সনিং</strong> এখনো সব প্যাকেজে নেই।</li>
+                        <li><strong>পূর্ণ মাইগ্রেশন গাইড</strong> এখনো ব্রেকিং পরিবর্তনের জন্য নেই।</li>
+                    </ul>
+                    <p class="mt-3 text-amber-900 dark:text-amber-100">
+                        আপনি যদি এখনই Basis গ্রহণ করেন, তাহলে পরিবর্তনের জন্য প্রস্তুত থাকুন। ঝুঁকিপূর্ণ জায়গাগুলো আমরা নোটে উল্লেখ করব এবং মূল অংশে পরিবর্তন যথাসম্ভব কম রাখার চেষ্টা করব।
+                    </p>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">আমরা যার দিকে কাজ করছি</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>মূল প্যাকেজে <strong>সিমান্টিক ভার্সনিং</strong> চালু করা</li>
+                        <li>ব্রেকিং পরিবর্তন এলে <strong>মাইগ্রেশন গাইড</strong> প্রকাশ করা</li>
+                        <li><strong>রিলিজ নোটে</strong> “ব্রেকিং/ঝুঁকিপূর্ণ” সতর্কতা যোগ করা</li>
+                        <li>CI আরও মজবুত করা এবং <strong>আপগ্রেড টেস্ট স্যুট যোগ করা</strong></li>
+                    </ul>
+                    <p class="mt-3 text-sm text-gray-500 dark:text-gray-400">
+                        এটি যত পরিণত হবে, আমরা Discord-এ মাইলফলক ঘোষণা করব এবং ডকস/রিলিজ থ্রেডে পরিবর্তনের সারসংক্ষেপ দেব।
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Where We're Headed -->
+        <section id="roadmap" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">আমরা কোন দিকে যাচ্ছি</h2>
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">প্রক্রিয়া ও স্থিতিশীলতা</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>মূল প্যাকেজে SemVer</li>
+                        <li>মাইগ্রেশন গাইড ও আপগ্রেড টুলিং</li>
+                        <li>আরও ভালো প্রি-রিলিজ চ্যানেল</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">কমিউনিটি ও মডারেশন</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>স্পষ্ট অ্যাডমিন/মড নীতি</li>
+                        <li>ঘটনা মোকাবিলার নির্দেশিকা ও স্বচ্ছতা পোস্ট</li>
+                        <li>টেস্ট ও ইভেন্টের জন্য মডারেশন/UI টুলিং</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">ডেভেলপার অভিজ্ঞতা</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>উদাহরণ সিন ও কুইকস্টার্ট</li>
+                        <li>আরও মডুলার প্যাকেজ</li>
+                        <li>পারফরম্যান্স ও নেটওয়ার্কিং গাইড</li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">উন্মুক্ততা ও আন্তঃকার্যক্ষমতা</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>নথিভুক্ত প্রোটোকল ও সীমারেখা</li>
+                        <li>ফেডারেটেড ডিসকভারি নিয়ে পরীক্ষা</li>
+                        <li>আপস্ট্রিম-প্রথম সহযোগিতার রীতি</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="mt-4 text-sm text-gray-600 dark:text-gray-400">
+                আরও অনেক কাজ বাকি। সাহায্য করতে চাইলে ফিচার স্পনসর করা বা কোড অবদান রাখা সবকিছুকে দ্রুততর করে।
+            </p>
+        </section>
+
+        <!-- Ways to Support -->
+        <section id="support" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">সহায়তার উপায়</h2>
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                <article class="rounded-2xl border border-emerald-300/70 dark:border-emerald-200/20 bg-emerald-50/70 dark:bg-emerald-200/10 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">প্রজেক্টের পাশে দাঁড়ান</h3>
+                    <p class="mt-2 text-emerald-900 dark:text-emerald-100">
+                        OpenCollective-এ মাসিক সমর্থক হোন। আপনার সহায়তা একজন মেইনটেইনারকে পূর্ণকালীন রাখে এবং রিলিজ দ্রুত করে।
+                    </p>
+                    <a href="https://opencollective.com/basis" target="_blank"
+                       class="mt-4 inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        OpenCollective
+                    </a>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft">
+                    <h3 class="text-xl font-semibold">একটি ফিচার স্পনসর করুন</h3>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">
+                        রোডম্যাপে কোনো প্রয়োজন আছে? মূল অবকাঠামোর একটি অংশে অর্থায়ন করুন। আমরা একসাথে ডেলিভারেবল ঠিক করি এবং সবার জন্য কাজ আপস্ট্রিমে যুক্ত করি।
+                    </p>
+                    <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                       class="mt-4 inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        Discord-এ আমাদের সাথে কথা বলুন
+                    </a>
+                </article>
+
+                <article class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 p-6 shadow-soft sm:col-span-2">
+                    <h3 class="text-xl font-semibold">কোড ও জ্ঞান দিয়ে অবদান রাখুন</h3>
+                    <ul class="mt-2 list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>ইস্যু ঠিক করুন, ডকস উন্নত করুন বা উদাহরণ যোগ করুন</li>
+                        <li>লোড টেস্টের পারফরম্যান্স ফলাফল শেয়ার করুন</li>
+                        <li>ট্রায়াজ, রিভিউ এবং নতুন অবদানকারীদের মেন্টরিংয়ে সাহায্য করুন</li>
+                    </ul>
+                    <div class="mt-4 flex flex-wrap gap-3">
+                        <a href="https://github.com/BasisVR/basis" target="_blank"
+                           class="inline-flex items-center gap-2 rounded-2xl bg-gray-900 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg hover:ring-2 hover:ring-brand">
+                            GitHub
+                        </a>
+                        <a href="https://docs.basisvr.org" target="_blank"
+                           class="inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-gray-900 shadow ring-1 ring-gray-200 hover:bg-gray-50 dark:bg-white/10 dark:text-white dark:ring-white/10">
+                            ডকস
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="mx-auto mt-16 max-w-4xl">
+            <h2 class="text-3xl font-bold">সাধারণ প্রশ্ন</h2>
+            <div class="mt-6 divide-y divide-gray-200/70 dark:divide-white/10 rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft">
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">Basis কি একটি প্ল্যাটফর্ম?</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        না। Basis একটি <strong>ফ্রেমওয়ার্ক</strong>। এটি দিয়ে আপনি প্ল্যাটফর্ম বানাতে পারেন, কিন্তু Basis নিজে কোনো প্ল্যাটফর্ম পরিচালনা করে না।
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">কী তৈরি হবে তা কে ঠিক করে?</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        প্রস্তাবগুলো প্রকাশ্যে আলোচনা করা হয়। প্রভাব, উপযুক্ততা ও সম্পদের ভিত্তিতে মেইনটেইনার ও Pillars পরিধি ও ক্রম ঠিক করেন।
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">পেইড সহযোগিতা কীভাবে কাজ করে?</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        আমরা একসাথে ডেলিভারেবল, সময়সীমা ও চেকপয়েন্ট নির্ধারণ করি। কাজ ডিফল্টভাবে আপস্ট্রিমে যুক্ত হয় এবং আলাদাভাবে স্পষ্ট চুক্তি না হলে MIT লাইসেন্সেই থাকে।
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">আমি কি নির্দিষ্ট কোনো ফিচারের জন্য তহবিল বরাদ্দ করতে পারি?</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        হ্যাঁ। ফিচার স্পনসরশিপের পরিধি ঠিক করতে আমরা আনন্দিত। গৃহীত হলে এটি একটি লেবেলযুক্ত মাইলফলক ও প্রকাশ্য ট্র্যাকিং পায়।
+                    </p>
+                </details>
+                <details class="p-5">
+                    <summary class="cursor-pointer font-semibold">আপনারা কি ব্যয়ের প্রতিবেদন প্রকাশ করেন?</summary>
+                    <p class="mt-3 text-gray-700 dark:text-gray-300">
+                        OpenCollective একটি প্রকাশ্য হিসাবখাতা দেয়। এছাড়া রিলিজ নোট বা কমিউনিটি আপডেটে আমরা ব্যয় ও ফলাফলের সংযোগ দেখিয়ে সময়ে সময়ে সারসংক্ষেপ শেয়ার করি।
+                    </p>
+                </details>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section id="cta" class="mx-auto mt-16 max-w-4xl text-center">
+            <div class="rounded-2xl border border-gray-200/70 dark:border-white/10 bg-white/70 dark:bg-white/5 shadow-soft p-8">
+                <h2 class="text-2xl font-bold">উন্মুক্ত VR-কে এগিয়ে নিতে সাহায্য করুন</h2>
+                <p class="mt-3 text-gray-700 dark:text-gray-300">
+                    আমরা দ্রুত এগোচ্ছি, প্রক্রিয়া আরও সুসংহত করছি এবং ক্রিয়েটরদের প্রয়োজনীয় টুল তৈরি করছি। এই লক্ষ্য যদি আপনার মনে সাড়া জাগায়, যোগ দিন।
+                </p>
+                <div class="mt-6 flex flex-wrap justify-center gap-3">
+                    <a href="https://opencollective.com/basis" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        সমর্থক হোন
+                    </a>
+                    <a href="https://github.com/BasisVR/basis" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-gray-900 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg hover:ring-2 hover:ring-brand">
+                        GitHub-এ অবদান রাখুন
+                    </a>
+                    <a href="https://discord.gg/v6ve6WT562" target="_blank"
+                       class="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+                        টিমের সাথে কথা বলুন
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mx-auto mt-16 max-w-7xl border-t border-gray-200 pt-6 text-sm text-gray-500 dark:border-white/10 dark:text-gray-400 text-center">
+            <p>&copy; <span id="year"></span> BasisVR. MIT লাইসেন্সপ্রাপ্ত।</p>
+        </footer>
+    </div>
+
+    <!-- Footer Year -->
+    <script src="/footer.js" defer></script>
+    <!-- Flowbite -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js" defer></script>
+</body>
+</html>

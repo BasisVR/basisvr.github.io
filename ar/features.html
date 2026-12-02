@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BasisVR - الميزات</title>
+
+    <meta name="description" content="استكشف قدرات BasisVR الحالية وخارطة طريقه: الشبكات، والصوت، والأفاتارات، والتفاعل، والعوالم، وحزم SDK، والعرض، والأداء، والأجهزة، وغير ذلك." />
+    <meta property="og:title" content="BasisVR - الميزات" />
+    <meta property="og:description" content="نظرة حديثة شاملة على كل ما في BasisVR وما هو قادم." />
+    <meta property="og:image" content="https://basisvr.org/Images/basisdiscord2-og.jpg" />
+    <meta name="theme-color" content="#ef1237" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#100f27" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&amp;display=swap" rel="stylesheet" />
+
+    <!-- Tailwind (CDN) -->
+    <link rel="stylesheet" href="/dist/tailwind.css" />
+
+    <!-- Theme (also provides the Tailwind CDN config) -->
+    <script src="/theme.js" defer></script>
+
+    <!-- Custom styles (no @apply so it works with CDN) -->
+    <style>
+        /* Section card wrapper (boxed look) */
+        .section-card {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 18px;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+            backdrop-filter: saturate(120%);
+            padding: 18px;
+        }
+
+        .dark .section-card {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+            box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+        }
+        /* Chips & badges */
+        .chip {
+            white-space: nowrap;
+            border: 1px solid rgba(0,0,0,0.1);
+            background: rgba(255,255,255,0.7);
+            color: rgba(17,24,39,1);
+            border-radius: 12px;
+            padding: 6px 10px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .dark .chip {
+            border-color: rgba(255,255,255,0.1);
+            background: rgba(255,255,255,0.08);
+            color: rgba(243,244,246,1);
+        }
+
+        .chip:hover {
+            background: rgba(249,250,251,0.9);
+        }
+
+        .dark .chip:hover {
+            background: rgba(255,255,255,0.12);
+        }
+
+        .chip.active {
+            background: rgba(17,24,39,1);
+            color: #fff;
+        }
+
+        .dark .chip.active {
+            background: #fff;
+            color: #111827;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            border: 1px solid rgba(0,0,0,0.1);
+            background: rgba(255,255,255,0.7);
+            color: rgba(75,85,99,1);
+            border-radius: 999px;
+            padding: 6px 10px;
+            font-size: 11px;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+        }
+
+        .dark .badge {
+            border-color: rgba(255,255,255,0.1);
+            background: rgba(255,255,255,0.08);
+            color: rgba(209,213,219,1);
+        }
+
+        /* Feature and mini cards */
+        .card {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 16px;
+            padding: 16px;
+            transition: transform .2s ease, box-shadow .2s ease;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+            backdrop-filter: saturate(120%);
+        }
+
+        .dark .card {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+        }
+
+        .mini-card {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 12px;
+            padding: 10px 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: saturate(120%);
+        }
+
+        .dark .mini-card {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+        }
+
+        .icn {
+            display: inline-flex;
+            width: 36px;
+            height: 36px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: #111827;
+            color: #fff;
+        }
+
+        .dark .icn {
+            background: #fff;
+            color: #111827;
+        }
+
+        .status {
+            margin-left: 8px;
+            border: 1px solid;
+            border-radius: 999px;
+            padding: 2px 8px;
+            font-size: 11px;
+        }
+
+            .status.available {
+                background: rgba(16,185,129,0.12);
+                color: rgb(5,150,105);
+                border-color: rgba(16,185,129,0.3);
+            }
+
+            .status.wip {
+                background: rgba(245,158,11,0.12);
+                color: rgb(217,119,6);
+                border-color: rgba(245,158,11,0.3);
+            }
+
+            .status.planned {
+                background: rgba(168,85,247,0.12);
+                color: rgb(147,51,234);
+                border-color: rgba(168,85,247,0.3);
+            }
+
+            .status.addon {
+                background: rgba(14,165,233,0.12);
+                color: rgb(2,132,199);
+                border-color: rgba(14,165,233,0.3);
+            }
+
+        .accordion {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 16px;
+            padding: 12px 14px;
+        }
+
+        .dark .accordion {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+        }
+
+        .accordion > summary {
+            list-style: none;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+            .accordion > summary::-webkit-details-marker {
+                display: none;
+            }
+
+        .toc-link {
+            display: block;
+            border-radius: 10px;
+            padding: 8px 10px;
+            color: rgba(75,85,99,1);
+        }
+
+        .dark .toc-link {
+            color: rgba(209,213,219,1);
+        }
+
+        .toc-link:hover {
+            background: rgba(0,0,0,0.05);
+        }
+
+        .dark .toc-link:hover {
+            background: rgba(255,255,255,0.08);
+        }
+
+        .toc-link.active {
+            color: var(--tw-brand, #ef1237);
+            background: rgba(239,18,55,0.08);
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+
+    <!-- Site styles -->
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="bg-white text-gray-800 dark:bg-basisbg dark:text-gray-100 antialiased">
+    <!-- Backdrop -->
+    <div id="site-bg" aria-hidden="true" class="site-bg"></div>
+
+    <!-- Shell -->
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <!-- Top bar -->
+        <div class="flex items-center justify-between pt-8 pb-5 sm:pt-12 lg:-mx-2">
+            <a href="/ar/" class="inline-flex items-center gap-3">
+                <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
+                     alt="شعار BasisVR"
+                     class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
+                <span class="font-semibold text-lg">BasisVR</span>
+            </a>
+            <div class="flex items-center">
+                <!-- Nav -->
+                <nav class="flex items-center gap-3 md:gap-6">
+                    <a href="/ar/"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">الرئيسية</a>
+                    <a href="/ar/features"
+                        class="hidden sm:inline text-sm font-semibold text-brand" aria-current="page">الميزات</a>
+                    <a href="https://docs.basisvr.org" target="_blank"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">التوثيق</a>
+                    <a href="/ar/funding"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">التمويل</a>
+                    <a href="/ar/philosophy"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">الفلسفة</a>
+                    <a href="/ar/packages"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">الحزم</a>
+                </nav>
+                <!-- Language and github -->
+                <div class="flex items-center sm:border-l border-slate-100 ml-6 pl-6">
+                    <button data-popover-target="chg-lang" data-popover-trigger="click" type="button" class="text-gray-500 hover:text-gray-700">
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M4.545 6.714 4.11 8H3l1.862-5h1.284L8 8H6.833l-.435-1.286zm1.634-.736L5.5 3.956h-.049l-.679 2.022z"/>
+                            <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31"/>
+                        </svg>
+                    </button>
+                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-44 max-h-[70vh] overflow-y-auto text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
+                        <div class="px-6 py-4">
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="en" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/')">English</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hans" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/cn/')">简体中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hant" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/tw/')">繁體中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es/')">Español</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es-MX" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es-mx' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es-mx/')">Español (México)</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="pt" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/pt/')">Português</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="fr" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/fr/')">Français</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="de" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/de/')">Deutsch</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="it" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/it' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/it/')">Italiano</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="nl" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/nl' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/nl/')">Nederlands</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ru" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ru' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ru/')">Русский</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ar" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ar' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ar/')">العربية</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="hi" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/hi' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/hi/')">हिन्दी</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="bn" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/bn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/bn/')">বাংলা</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ur" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ur' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ur/')">اردو</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ja" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ja/')">日本語</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="af" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/af/')">Afrikaans</a></div>
+                        </div>
+                        <div data-popper-arrow></div>
+                    </div>
+                    <a href="https://github.com/BasisVR/basis" target="_blank" class="ml-6 block text-gray-500 hover:text-gray-700">
+                        <span class="sr-only">BasisVR على GitHub</span>
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero -->
+        <header class="relative overflow-hidden rounded-3xl border border-black/5 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-6 sm:p-10">
+            <div class="grid gap-8 lg:grid-cols-[1.3fr_1fr] items-center">
+                <div>
+                    <h1 class="mt-4 text-4xl/tight sm:text-5xl/tight font-extrabold">
+                        ابنِ تطبيقات واقع افتراضي <span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">قابلة للتوسع</span>
+                    </h1>
+                    <p class="mt-4 max-w-xl text-sm sm:text-base text-gray-600 dark:text-gray-300">
+                        استكشف ما يقدّمه Basis Framework اليوم وما هو قادم.<br>نسعى إلى بنية معمارية نظيفة، وأنظمة فعّالة، وأدوات تضع المبدع أولًا.
+                    </p>
+                </div>
+
+                <!-- Visual -->
+                <div class="relative">
+                    <img width="1920" height="1080" decoding="async" loading="lazy" src="/Images/NameplateMassAmount.webp"
+                         alt="عرض BasisVR" class="aspect-video w-full rounded-2xl border border-black/10 dark:border-white/10 object-cover shadow" />
+                </div>
+            </div>
+        </header>
+
+        <!-- Controls: status filter + search + layout toggle -->
+        <div class="mt-6 rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 sm:p-4">
+            <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+                <div class="flex flex-wrap items-center gap-2">
+                    <button type="button" class="chip active" data-status="all">الكل</button>
+                    <button type="button" class="chip" data-status="available">متاح</button>
+                    <button type="button" class="chip" data-status="wip">قيد التنفيذ</button>
+                    <button type="button" class="chip" data-status="planned">مخطط له</button>
+                    <button type="button" class="chip" data-status="addon">إضافة</button>
+                    <button type="button" class="chip" data-status="thirdparty">طرف ثالث</button>
+                </div>
+                <div class="flex flex-wrap items-center gap-3">
+                    <input id="search" type="search" placeholder="ابحث في الميزات…"
+                           class="w-full sm:w-60 rounded-xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand" />
+                    <span id="count" class="text-xs text-gray-500 whitespace-nowrap"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main split layout -->
+        <div class="mt-8 grid gap-8 lg:grid-cols-[260px,1fr]">
+            <!-- Sticky Sidebar -->
+            <aside class="lg:sticky lg:top-4 h-fit">
+                <nav class="rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3">
+                    <p class="px-2 pb-2 text-[11px] uppercase tracking-wider text-gray-500 dark:text-gray-400">الأقسام</p>
+                    <ol id="toc" class="space-y-1 text-sm">
+                        <li><a href="#networking" class="toc-link">الشبكات والمزامنة</a></li>
+                        <li><a href="#voice" class="toc-link">الصوت والمحادثة الصوتية</a></li>
+                        <li><a href="#avatars" class="toc-link">الأفاتارات والحركة</a></li>
+                        <li><a href="#interaction" class="toc-link">التفاعل والتنقل</a></li>
+                        <li><a href="#social" class="toc-link">التواصل الاجتماعي والواجهة</a></li>
+                        <li><a href="#worlds" class="toc-link">العوالم وأدوات المبدعين</a></li>
+                        <li><a href="#devices" class="toc-link">الأجهزة</a></li>
+                        <li><a href="#rendering" class="toc-link">العرض والتوافق</a></li>
+                        <li><a href="#performance" class="toc-link">الأداء والأمان</a></li>
+                        <li><a href="#build" class="toc-link">البناء وخط الإنتاج</a></li>
+                        <li><a href="#thirdparty" class="toc-link">الأطراف الثالثة والمصادر المفتوحة</a></li>
+                        <li><a href="#roadmap" class="toc-link">خارطة الطريق</a></li>
+                    </ol>
+                </nav>
+
+                <!-- Quick links -->
+                <div class="mt-3 space-y-3">
+                    <a href="https://docs.basisvr.org" target="_blank"
+                       class="block rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 text-sm hover:ring-2 hover:ring-brand">
+                        <div class="flex items-center justify-between">
+                            <span>دليل البدء</span><span class="text-gray-500">↗</span>
+                        </div>
+                    </a>
+                    <a href="https://github.com/BasisVR/basis/issues" target="_blank"
+                       class="block rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 text-sm hover:ring-2 hover:ring-brand">
+                        <div class="flex items-center justify-between">
+                            <span>اطلب ميزة</span><span class="text-gray-500">↗</span>
+                        </div>
+                    </a>
+                </div>
+            </aside>
+
+            <!-- Content column (boxed sections) -->
+            <main id="contentRoot" class="space-y-8">
+                <!-- Networking & Sync -->
+                <section id="networking" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">الشبكات والمزامنة</h2>
+                        <span class="badge">الأساس</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="networking,sync,scalability,burst,multithreaded,litenetlib">
+                            <div class="icn">🌐</div>
+                            <h3 class="mt-3 font-semibold">طبقة الشبكات <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                أثبتت جدارتها مع <strong>آلاف المستخدمين المتزامنين</strong>، مع تحسينات مكثفة باستخدام Burst وتعدد الخيوط في كل مكان.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="protocols,worlds,props,avatars">
+                            <div class="icn">📡</div>
+                            <h3 class="mt-3 font-semibold">بروتوكولات العوالم والمجسمات والأفاتارات <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                بروتوكولات نسخ وتفاعل مصممة خصيصًا للعوالم والمجسمات والأفاتارات.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="avatars,sync,netcode,ik,tracking,blendshapes,interactions,expressions">
+                            <div class="icn">🧑‍🚀</div>
+                            <h3 class="mt-3 font-semibold">أفاتارات متزامنة <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                نسخ للأفاتارات بزمن استجابة منخفض مع محرّكات للعينين واليدين والحركة،
+                                و<strong>نسخ IK</strong> للجسم الكامل، و<strong>بروتوكول قابل للتوسيع لبيانات التتبع الإضافية</strong>
+                                (مثل <strong>blendshapes</strong> و<strong>التفاعلات المخصصة</strong> و<strong>التعابير</strong>).
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="objects,sync,ownership,replication,props,pickups,seats">
+                            <div class="icn">🧱</div>
+                            <h3 class="mt-3 font-semibold">مزامنة الأجسام <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                <strong>نسخ الملكية ومزامنة التحويلات</strong> للمجسمات والأجسام الفيزيائية القابلة للالتقاط والمقاعد، مع أنواع أجسام أخرى تُضاف بمرور الوقت.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="p2p,peer-to-peer,nat,hole-punching,direct,latency">
+                            <div class="icn">🤝</div>
+                            <h3 class="mt-3 font-semibold">اتصال نظير إلى نظير + اجتياز NAT <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                روابط مباشرة بين النظراء للبيانات والصوت بزمن استجابة منخفض، مع ثقب NAT تلقائي (بما في ذلك إرسال متعدد بتوقّع المنافذ لأجهزة NAT الصعبة/المتماثلة).
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="security,encryption,chacha20,poly1305,transport,privacy">
+                            <div class="icn">🔐</div>
+                            <h3 class="mt-3 font-semibold">نقل مشفّر <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                تشفير ChaCha20-Poly1305 على روابط النظير إلى النظير والاتصال المباشر يُبقي تلك الحركة خاصة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="compression,bandwidth,lz4,deflate,optimization">
+                            <div class="icn">🗜️</div>
+                            <h3 class="mt-3 font-semibold">ضغط الشبكة <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                ضغط LZ4 وDeflate عبر حزم الأفاتار وقنوات البيانات، إضافة إلى <strong>Zstandard</strong> بقاموس مدرَّب لحزم الأفاتار على الخادم، يقلّص استهلاك النطاق الترددي على نطاق واسع.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="hosting,server,client-hosted,.net,dedicated,cross-platform">
+                            <div class="icn">🖥️</div>
+                            <h3 class="mt-3 font-semibold">استضافة مرنة <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                استضف مباشرة من العميل لجلسات سريعة، أو شغّل خادمك المخصص.
+                                الخادم المخصص تطبيق <strong>.NET</strong> متعدد المنصات مع معالج إعداد عند أول تشغيل.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="moderation,admin,permissions,kick,block,shout,server">
+                            <div class="icn">🛡️</div>
+                            <h3 class="mt-3 font-semibold">إدارة الخادم والإشراف <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                مجموعات مسؤولين وصلاحيات مبنية على UUID، وأدوات للطرد والحظر المؤقت، وبثّ نداءات يقودها الخادم.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="crash,error,reporting,diagnostics,opt-in,telemetry">
+                            <div class="icn">🐞</div>
+                            <h3 class="mt-3 font-semibold">الإبلاغ عن الأعطال والأخطاء <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                تُرحَّل تقارير أخطاء العميل الاختيارية إلى الخادم (مضغوطة) للتشخيص، وتبقى معطّلة حتى يفعّلها الخادم.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="transport,backends,pluggable,litenetlib,modular,netcode">
+                            <div class="icn">🔌</div>
+                            <h3 class="mt-3 font-semibold">واجهات شبكة خلفية قابلة للتبديل <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                طبقة النقل قابلة للتوصيل: الافتراضي هو UDP الموثوق (LiteNetLib)، ويمكن تسجيل واجهات خلفية بديلة دون المساس بشيفرة اللعبة.
+                            </p>
+                        </li>
+                        <li class="card" data-status="addon" data-tags="websocket,transport,web,browser,udp blocked,networking">
+                            <div class="icn">🕸️</div>
+                            <h3 class="mt-3 font-semibold">نقل WebSocket <em class="status addon">إضافة</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                تتصل نسخ الويب عبر WebSocket، ويمكن للعملاء الأصليين استخدامه على الشبكات التي تحجب UDP. يُثبَّت على العميل والخادم من <a href="/ar/packages" class="underline hover:text-brand">سجلّ الحزم</a>.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="steam,lobby,relay,transport,friends,invites,no port forwarding">
+                            <div class="icn">🎮</div>
+                            <h3 class="mt-3 font-semibold">نقل Steam والردهات <em class="status addon">إضافة</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                انضم إلى مضيف أو خادم مخصص عبر معرّف Steam من خلال مرحّل Steam، دون إعادة توجيه منافذ ودون كشف عنوان IP. تضيف حزمة الردهات الاستضافة ودعوات الأصدقاء ومتصفح الردهات. لسطح المكتب فقط.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="lan,local network,discovery,mdns,dns-sd,servers">
+                            <div class="icn">🏠</div>
+                            <h3 class="mt-3 font-semibold">الاكتشاف على الشبكة المحلية <em class="status addon">إضافة</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                تظهر الخوادم الموجودة على شبكتك المحلية في لوحة الخوادم تلقائيًا، دون كتابة أي عنوان. يمكن للجلسات المستضافة والخوادم المخصصة الإعلان عن نفسها عبر mDNS/DNS-SD.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Voice & Audio -->
+                <section id="voice" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">الصوت والمحادثة الصوتية</h2>
+                        <span class="badge">الأساس</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="voice,opus,codec,fec,jitter,packet loss,microphone">
+                            <div class="icn">🎙️</div>
+                            <h3 class="mt-3 font-semibold">محادثة صوتية Opus <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                صوت فوري عبر <strong>Opus</strong> (48&nbsp;kHz) مع تصحيح الأخطاء الأمامي؛ ويحافظ مخزن التذبذب وإخفاء فقدان الحزم على سلاسة الكلام في الروابط غير المستقرة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="noise suppression,rnnoise,denoise,microphone,neural">
+                            <div class="icn">🔇</div>
+                            <h3 class="mt-3 font-semibold">كبت الضوضاء <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                بوابة <strong>RNNoise</strong> عصبية تزيل الضوضاء الخلفية من الميكروفون قبل أن يغادر صوتك جهازك.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="microphone,agc,noise gate,vad,limiter,processing">
+                            <div class="icn">🎚️</div>
+                            <h3 class="mt-3 font-semibold">مجموعة معالجة الميكروفون <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                تحكم تلقائي في الكسب، وبوابة ضوضاء، واكتشاف النشاط الصوتي، ومحدِّد للمدخلات، وكلها قابلة للضبط في الإعدادات، مع اختيار الجهاز.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="spatial,3d audio,proximity,positional,falloff">
+                            <div class="icn">🧭</div>
+                            <h3 class="mt-3 font-semibold">صوت ثلاثي الأبعاد مكاني <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                يصدر صوت كل متحدث من فمه مع تخفيف وتلاشٍ بحسب المسافة لمحادثة قرب طبيعية.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="talk modes,whisper,shout,private,direct,broadcast">
+                            <div class="icn">🗣️</div>
+                            <h3 class="mt-3 font-semibold">أوضاع التحدث <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                محادثة القرب العادية إضافة إلى أوضاع موجّهة، ومجموعة خاصة، ومباشرة P2P، و<strong>نداء</strong> المسؤول (بثّ غير مكاني).
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="volume,mute,block,per-player,audio">
+                            <div class="icn">🔊</div>
+                            <h3 class="mt-3 font-semibold">مستوى صوت وكتم لكل لاعب <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                اضبط صوت أي لاعب أو اكتمه بشكل فردي؛ وقائمة حظر شخصية تُسكت شخصًا ما كليًا.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="audiolink,audio-reactive,shaders,visuals,integration">
+                            <div class="icn">🎵</div>
+                            <h3 class="mt-3 font-semibold">AudioLink <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                بيانات متفاعلة مع الصوت للـ shaders (AudioLink) تصمد عند التبديل بين وضعي سطح المكتب والواقع الافتراضي، لعوالم وأفاتارات تتفاعل مع الصوت.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="steam audio,hrtf,spatial,occlusion,reflections,optional">
+                            <div class="icn">🌐</div>
+                            <h3 class="mt-3 font-semibold">Steam Audio <em class="status addon">إضافة</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Steam Audio مضمَّن لتوفير HRTF متقدم وحجب وانعكاسات مكانية عندما يختار عالم أو أفاتار تفعيله.
+                            </p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Avatars & Animation -->
+                <section id="avatars" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">الأفاتارات والحركة</h2>
+                        <span class="badge">الأساس</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="avatars,customization,sdk,upload">
+                            <div class="icn">🧩</div>
+                            <h3 class="mt-3 font-semibold">أفاتارات مخصصة <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                أحضر أفاتاراتك الخاصة مع <strong>بناء</strong> مبسّط، وخطافات للرفع، وSDK مرن للأفاتار.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="ik,animation,burst,full body">
+                            <div class="icn">🦵</div>
+                            <h3 class="mt-3 font-semibold">IK للجسم الكامل (Burst) <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                يحرّك محلِّل Eerie Movement العمود الفقري والذراعين والساقين باستخدام Burst، مع دعم متتبعات الصدر والورك، ومتتبعات المرفق والركبة، ورفع الكتف، وحدود ليّنة للمرفق والركبة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="lip sync,visemes,openlipsync,onnx,neural,mpeg-4">
+                            <div class="icn">🗣️</div>
+                            <h3 class="mt-3 font-semibold">مزامنة شفاه عصبية <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                يشغّل OpenLipSync <strong>شبكة عصبية ONNX</strong> لتحريك 15 من أشكال الفم (visemes) وفق MPEG-4 مباشرة من الصوت، مع استدلال مُجمَّع يتوسع ليشمل الردهات الكبيرة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="blink,facial,simulation,eyes,expressions">
+                            <div class="icn">😉</div>
+                            <h3 class="mt-3 font-semibold">رمش تلقائي ومحاكاة الوجه <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                رمش تلقائي ومحاكاة للوجه لوجوه نابضة بالحياة، مع تجاوزها عند وجود تتبع حقيقي للوجه.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="eyes,gaze,saccades,social,driver,eye tracking">
+                            <div class="icn">👀</div>
+                            <h3 class="mt-3 font-semibold">محرّك العينين والنظرة الاجتماعية <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                حركة عين إجرائية مع رمشات سريعة (saccades) وتتبّع سلس ونظرة اجتماعية مبنية على علم وظائف الأعضاء نحو الآخرين، مع تجاوزها عند وجود مدخلات تتبع حقيقي للعين.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="hands,fingers,animation,driver">
+                            <div class="icn">🤲</div>
+                            <h3 class="mt-3 font-semibold">محرّك اليد والأصابع <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                وضعيات وإيماءات لكل إصبع لحضور طبيعي.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="secondary motion,physics,jiggle,jobs,burst">
+                            <div class="icn">🪗</div>
+                            <h3 class="mt-3 font-semibold">فيزياء الاهتزاز (تفاعلية) <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                فيزياء اهتزاز بالضغط والتمدد مبنية على Jobs مع دعم التفاعل.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="animation,driver,avatars,blends,state">
+                            <div class="icn">🎛️</div>
+                            <h3 class="mt-3 font-semibold">محرّك الحركة <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                محرّك حركة مركزي لمزج وحالات متسقة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="foot,ik,locomotion,placement,terrain">
+                            <div class="icn">🦶</div>
+                            <h3 class="mt-3 font-semibold">IK لوضع القدمين <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                تثبيت إجرائي للقدمين على الأرض غير المستوية لوقفة وخطوة طبيعيتين.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="height,scale,calibration,proportions">
+                            <div class="icn">📐</div>
+                            <h3 class="mt-3 font-semibold">معايرة الطول والحجم <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                معايرة تلقائية لطول الأفاتار وحجمه من ارتفاع عينيك أو امتداد ذراعيك، ليطابق أفاتارك نِسب جسمك الحقيقية.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="full body tracking,fbt,trackers,calibration,constellation,steamvr">
+                            <div class="icn">🎯</div>
+                            <h3 class="mt-3 font-semibold">معايرة متتبعات الجسم الكامل <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                معايرة موجَّهة متعددة المراحل لمتتبعات SteamVR وأنظمة constellation، بما في ذلك إقران المتتبعات. تُحفظ معايرتك بين الجلسات.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="blendshapes,morphs,sync,expressions,network">
+                            <div class="icn">😶</div>
+                            <h3 class="mt-3 font-semibold">مزامنة Blendshapes <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Blendshapes متزامنة عبر الشبكة بحيث تصل التعابير والتحويرات المخصصة إلى الجميع، مع ترميز مضغوط لتوفير النطاق الترددي.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="motion recording,mocap,playback,capture,tooling">
+                            <div class="icn">🎥</div>
+                            <h3 class="mt-3 font-semibold">تسجيل الحركة <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                سجّل وضعية الأفاتار المحلي وحركة الجذر والعظام الإضافية على القرص في كل إطار، ثم حوّل التسجيلات إلى AnimationClips بشرية.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="face tracking,eye tracking,comms,arkit,unified expressions,osc,hvr">
+                            <div class="icn">😀</div>
+                            <h3 class="mt-3 font-semibold">اتصالات تتبع الوجه والعين <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                ينقل HVR Comms بيانات تتبع العين والوجه (ARKit / Unified Expressions) إلى اللاعبين الآخرين عبر بروتوكول الأفاتار.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="webcam,mediapipe,tracking,face,body,hands,gaze,blendshapes">
+                            <div class="icn">📷</div>
+                            <h3 class="mt-3 font-semibold">تتبع الوجه والجسم بكاميرا الويب <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                تتبع بكاميرا الويب يعمل بـ MediaPipe يغذّي وضعية الرأس والجسم واليد والأصابع، والنظرة، وblendshapes على نمط ARKit كمتتبعات اصطناعية (يتطلب إضافة MediaPipe).
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="avatars,ui,pedestals,selector,showcase">
+                            <div class="icn">🗿</div>
+                            <h3 class="mt-3 font-semibold">منصات عرض الأفاتار <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                منصات تفاعلية لعرض الأفاتارات واختيارها، مع دعم الإنشاء والمعاينة.
+                            </p>
+                        </li>
+                        <li class="card" data-status="wip" data-tags="vrm,gltf,glb,avatars,import,license,url">
+                            <div class="icn">📦</div>
+                            <h3 class="mt-3 font-semibold">أفاتارات VRM وglTF <em class="status wip">قيد التنفيذ</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                ارتدِ أفاتارات VRM وglTF مباشرة بإفلات ملف أو عبر رابط مباشر، ويمرّر الخادم الملف إلى اللاعبين الآخرين. تُعرض رخص VRM المقيّدة قبل أن ترتدي الأفاتار.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="fingers,grasp,pose override,hands,props,api">
+                            <div class="icn">✊</div>
+                            <h3 class="mt-3 font-semibold">تجاوزات الأصابع والإمساك <em class="status wip">قيد التنفيذ</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                يمكن للنصوص البرمجية تجاوز وضعيات الأصابع إصبعًا إصبعًا أو مفصلًا مفصلًا، ويلفّ محلِّل الإمساك الأصابع حول المجسمات المحمولة والأسطح.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="constraints,aim,look-at,parent,damped,chains,burst">
+                            <div class="icn">🔗</div>
+                            <h3 class="mt-3 font-semibold">محلِّل القيود <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                محلِّل Burst لقيود الموضع والدوران والحجم والأب والتصويب والنظر والتخميد في SDK، إضافة إلى سلاسل القيود.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="authored motion,procedural,oscillation,spin,animation,burst">
+                            <div class="icn">🌀</div>
+                            <h3 class="mt-3 font-semibold">حركة من تأليف المبدع <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                حركة إجرائية يؤلفها المبدع (تذبذبات ودورانات وسلاسل) على الأفاتارات والمجسمات، يحرّكها نظام مهام Burst.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Interaction & Movement -->
+                <section id="interaction" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">التفاعل والتنقل</h2>
+                        <span class="badge">أسلوب اللعب</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="wip" data-tags="locomotion,walk,fly,no-clip,movement,crouch">
+                            <div class="icn">🚶</div>
+                            <h3 class="mt-3 font-semibold">أوضاع التنقل <em class="status wip">قيد التنفيذ</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                المشي والطيران والحركة عبر الجدران (no-clip) مع انتقالات سلسة، إضافة إلى مزج الانحناء والوقفات.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="controller,character,movement,responsive">
+                            <div class="icn">🏃</div>
+                            <h3 class="mt-3 font-semibold">متحكم شخصية سريع <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                حركة سريعة الاستجابة مضبوطة للواقع الافتراضي الاجتماعي والجلسات المزدحمة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="pickup,grab,physics,joints,constraints,interactables">
+                            <div class="icn">✋</div>
+                            <h3 class="mt-3 font-semibold">التقاط الأجسام الفيزيائية والإمساك بها <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                أمسِك المجسمات وارمها وتحكّم بها باستخدام المفاصل الفيزيائية وقيود الأب وتأثيرات التمييز. على سطح المكتب، يغيّر Shift + عجلة الفأرة حجم المجسم المحمول.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="seat,sitting,networked,pose">
+                            <div class="icn">🪑</div>
+                            <h3 class="mt-3 font-semibold">المقاعد والجلوس <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                اجلس على مقاعد تفاعلية بوضعية متزامنة عبر الشبكة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="snap,knob,lever,switch,detent,interactables,controls">
+                            <div class="icn">🎚️</div>
+                            <h3 class="mt-3 font-semibold">أدوات تحكم بالتثبيت <em class="status addon">إضافة</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                مقابض دوّارة وروافع ومفاتيح تثبت على مواضع محددة وتطلق أحداثًا لكل موضع، بالإمساك أو الليزر أو مدخلات سطح المكتب.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="vehicles,physics,driving,seats,wheels,thrusters,networked">
+                            <div class="icn">🚗</div>
+                            <h3 class="mt-3 font-semibold">المركبات <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                نظام مركبات فيزيائي متعدد الأغراض مع مقاعد وعجلات/دوافع وأصوات محرك ونسخ عبر الشبكة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="camera,photo,depth of field,360,stereo,pip,streaming">
+                            <div class="icn">📸</div>
+                            <h3 class="mt-3 font-semibold">كاميرا محمولة <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                كاميرا داخل العالم يمكن الإمساك بها، تلتقط PNG/EXR/360°، مع عمق المجال، ومعالجة لاحقة وتمريرات عرض لكل كاميرا، إضافة إلى إخراج فيديو مباشر إلى Spout (Windows) وSyphon (macOS) وv4l2loopback (Linux).
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="prop,game,pool,billiards">
+                            <div class="icn">🎱</div>
+                            <h3 class="mt-3 font-semibold">طاولة بلياردو (منقولة) <em class="status addon">إضافة</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                طاولة بلياردو كاملة متعددة اللاعبين، رائعة للمراكز الاجتماعية والعروض.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="images,gif,drag and drop,pickup,png,jpeg">
+                            <div class="icn">🖼️</div>
+                            <h3 class="mt-3 font-semibold">صور قابلة للالتقاط <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                أفلت صورة PNG أو JPEG أو GIF على النافذة لإنشاء صورة متزامنة عبر الشبكة يمكنك الإمساك بها. تُعرض صور GIF المتحركة بتزامن للجميع، ولا تُخزَّن بيانات الصور على الخادم أبدًا.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="trackers,props,bind,steamvr,openxr,pickup">
+                            <div class="icn">📍</div>
+                            <h3 class="mt-3 font-semibold">مجسمات مرتبطة بمتتبع <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                اربط متتبع SteamVR أو OpenXR بمجسم منشأ لتحرّك وضعيته المجسم في كل إطار، مع بثّها إلى اللاعبين الآخرين.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="accessibility,one handed,controller,input">
+                            <div class="icn">🖐️</div>
+                            <h3 class="mt-3 font-semibold">وضع اليد الواحدة <em class="status wip">قيد التنفيذ</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                العب بوحدة تحكم واحدة. يختار وضع اليد الواحدة اليد تلقائيًا أو يمكن ضبطه على اليسرى أو اليمنى.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Social & UI -->
+                <section id="social" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">التواصل الاجتماعي والواجهة</h2>
+                        <span class="badge">اجتماعي</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="nameplates,chat bubble,typing,speaking,ui">
+                            <div class="icn">🏷️</div>
+                            <h3 class="mt-3 font-semibold">لوحات الأسماء <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                لوحات أسماء ثلاثية الأبعاد مع مؤشر التحدث وفقاعات الدردشة وحالة الكتابة فوق كل أفاتار، مخبوزة وموزَّعة التكلفة للردهات الكبيرة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="text chat,messages,typing,history,communication">
+                            <div class="icn">💬</div>
+                            <h3 class="mt-3 font-semibold">الدردشة النصية <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                دردشة نصية عبر الشبكة مع مؤشرات الكتابة والسجل.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="keyboard,virtual,text input,vr,layouts,mobile">
+                            <div class="icn">⌨️</div>
+                            <h3 class="mt-3 font-semibold">لوحة مفاتيح افتراضية <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                لوحة مفاتيح داخل العالم للكتابة في الواقع الافتراضي بتخطيطات قابلة للتخصيص؛ كما تُدعم لوحات المفاتيح الفعلية على سطح المكتب والأجهزة المحمولة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="player list,users,roster,mute,interact">
+                            <div class="icn">👥</div>
+                            <h3 class="mt-3 font-semibold">قائمة اللاعبين <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                شاهد كل من في النسخة وتصرّف معهم: اكتم الصوت، أو اضبط مستواه، أو احظر.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="mute,block,moderation,temp-block,safety">
+                            <div class="icn">🔕</div>
+                            <h3 class="mt-3 font-semibold">الكتم والحظر والإشراف <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                كتم وضبط صوت لكل لاعب، وقائمة حظر شخصية، وأدوات حظر مؤقت للمشرفين.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="notifications,toast,alerts,join,leave">
+                            <div class="icn">🔔</div>
+                            <h3 class="mt-3 font-semibold">الإشعارات <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                مركز إشعارات داخل التطبيق للانضمام والمغادرة والتنزيلات وأحداث النظام.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="settings,ux,players,live-apply">
+                            <div class="icn">⚙️</div>
+                            <h3 class="mt-3 font-semibold">نظام إعدادات سهل <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                إعدادات سهلة للاعبين بقيم افتراضية معقولة تُطبَّق فورًا أثناء تغييرها.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="localization,language,cjk,font fallback,i18n,accessibility">
+                            <div class="icn">🌍</div>
+                            <h3 class="mt-3 font-semibold">الترجمة والخطوط البديلة <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                ترجمة مدمجة للواجهة مع خطوط بديلة تلقائية لنصوص CJK اليابانية والصينية والكورية.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="url,deep link,prompt,safety,web">
+                            <div class="icn">🔗</div>
+                            <h3 class="mt-3 font-semibold">مطالبات الروابط العميقة / URL <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                مطالبات آمنة داخل العالم قبل فتح الروابط الخارجية والروابط العميقة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="ui,programmatic,code,api,panels">
+                            <div class="icn">🔧</div>
+                            <h3 class="mt-3 font-semibold">واجهة برمجية <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                ابنِ واجهة داخل العالم وتحكّم بها من الشيفرة لواجهات مخصصة بالكامل.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="ui,panel,spawner,system">
+                            <div class="icn">🪟</div>
+                            <h3 class="mt-3 font-semibold">نظام اللوحات <em class="status wip">قيد التنفيذ</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                أنشئ لوحات وأدِر سير عمل الواجهة داخل العالم.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="sharing,content share,portals,links,folders,settings,orbs">
+                            <div class="icn">🔮</div>
+                            <h3 class="mt-3 font-semibold">مشاركة المحتوى <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                سلّم الأفاتارات والمجسمات والروابط والنصوص ومجلدات المكتبة والإعدادات وبوابات العوالم إلى من حولك على هيئة كرات قابلة للمشاركة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="favourites,favorites,settings,quick access">
+                            <div class="icn">⭐</div>
+                            <h3 class="mt-3 font-semibold">المفضلة <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                ثبّت الإعدادات التي تغيّرها كثيرًا لتكون على بُعد نقرة واحدة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="servers,directory,connect,host,panel,optional">
+                            <div class="icn">🗂️</div>
+                            <h3 class="mt-3 font-semibold">لوحة الخوادم <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                دليل خوادم مع أدوات الاتصال والاستضافة. إنها حزمة اختيارية، لذا يمكن إصدار تطبيق بدونها.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="freehand,radial,hand menu,props,api">
+                            <div class="icn">🌸</div>
+                            <h3 class="mt-3 font-semibold">القائمة اليدوية الحرة <em class="status wip">قيد التنفيذ</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                قائمة يد دائرية، مع واجهة برمجية للاستدعاء المباشر يمكن للمجسمات استخدامها لإضافة عناصرها الخاصة.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Worlds & Creator Tools -->
+                <section id="worlds" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">العوالم وأدوات المبدعين</h2>
+                        <span class="badge">المبدع</span>
+                    </header>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="sdk,worlds,props,avatars,developers">
+                            <div class="icn">🧰</div>
+                            <h3 class="mt-3 font-semibold">SDK للأفاتارات والعوالم والمجسمات <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">وسّع BasisVR بالأمثلة والمكوّنات والخطافات.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="mirrors,debug,avatars">
+                            <div class="icn">🪞</div>
+                            <h3 class="mt-3 font-semibold">المرايا <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">مرايا قابلة للضبط للإعداد وتصحيح الأخطاء والمساحات الاجتماعية.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="gizmos,scene,tools,debug">
+                            <div class="icn">🧭</div>
+                            <h3 class="mt-3 font-semibold">أدوات تحريك في فضاء العالم <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">أدوات تحويل مباشرة وعناصر تصحيح أساسية في فضاء العالم لتكرار سريع.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="bundles,build,content,loading">
+                            <div class="icn">📦</div>
+                            <h3 class="mt-3 font-semibold">إدارة الحزم <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">نظّم حزم المحتوى وعبّئها وحمّلها وأزل تحميلها.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="video,media player,rtsp,rtmp,hardware decode,streaming">
+                            <div class="icn">🎬</div>
+                            <h3 class="mt-3 font-semibold">مشغّل الوسائط <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                فيديو وصوت مباشر وعند الطلب. يفك محرك مكتوب بـ Rust الترميز على مفككات الترميز العتادية للمنصة مباشرة إلى نسيج على GPU، مع صوت لكل مكبّر، وتعليقات وترجمات، وقوائم تشغيل، ومزامنة للمنضمين المتأخرين. يعمل اليوم على Windows وAndroid وLinux. وتحوّل إضافة yt-dlp اختيارية روابط الصفحات إلى بثّ.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="cilbox,sandbox,scripting,security,cil,untrusted">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold">برمجة نصية معزولة (CILBox) <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                بيئة معزولة لمفسّر CIL (C#) تشغّل نصوص العوالم والأفاتارات والمجسمات غير الموثوقة خلف واجهة برمجية مدرجة في قائمة سماح، ليتمكن محتوى المجتمع من تضمين المنطق بأمان. تغطي الطبقات الوسيطة المدخلات والاهتزاز اللمسي والصوت والشبكات والحفظ والقوائم وcompute shaders وتتبّع الأشعة على المجسمات المرسومة وغير ذلك، ويُظهر محلّل أداء مدمج تكلفة كل نص برمجي.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="console,debug,tools,diagnostics">
+                            <div class="icn">🖥️</div>
+                            <h3 class="mt-3 font-semibold">عرض وحدة تحكم مخصص <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">تشخيصات وأدوات للمطوّرين داخل التطبيق.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="audiolink,audio-reactive,worlds,shaders">
+                            <div class="icn">🎆</div>
+                            <h3 class="mt-3 font-semibold">عوالم متفاعلة مع الصوت <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">يتيح تكامل AudioLink لـ shaders العوالم والأفاتارات التفاعل مع الموسيقى والصوت.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="screen share,desktop,window,h.264,streaming,audio">
+                            <div class="icn">🖥️</div>
+                            <h3 class="mt-3 font-semibold">مشاركة الشاشة <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                شارك شاشة أو نافذة مع صوتها على شاشة داخل العالم. تُرمَّز الإطارات عتاديًا بـ H.264 ولا تُرسل إلا إلى اللاعبين الناظرين إلى الشاشة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="capture,blender,recording,machinima,export,animation">
+                            <div class="icn">🎬</div>
+                            <h3 class="mt-3 font-semibold">التقاط المشهد إلى Blender <em class="status wip">قيد التنفيذ</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                سجّل مشهدًا (عظام كل أفاتار وblend shapes والعينين والاهتزاز، والعالم والمجسمات بخاماتها، والأضواء والكاميرات وصوت الميكروفون) وأعد بناءه في Blender 4.2+ باستخدام المستورد المرفق.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="inspector,hierarchy,debug,tools,read only">
+                            <div class="icn">🔍</div>
+                            <h3 class="mt-3 font-semibold">Basis Inspector <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                مجسم مدمج يعرض المشهد الجاري مثل التسلسل الهرمي والمفتش في Unity. تصفّح كل مشهد محمّل واقرأ قيم المكوّنات مباشرة. للقراءة فقط.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="creator guide,editor,docs,onboarding,sdk">
+                            <div class="icn">📘</div>
+                            <h3 class="mt-3 font-semibold">دليل المبدعين <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                دليل داخل المحرر يرشد المبدعين خطوة بخطوة خلال إعداد الأفاتارات والعوالم والمجسمات وبنائها.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Devices -->
+                <section id="devices" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">الأجهزة</h2>
+                        <span class="badge">وقت التشغيل</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="runtime,vr,desktop,hot swap,mode switch,on-the-fly">
+                            <div class="icn">🔥</div>
+                            <h3 class="mt-3 font-semibold">التبديل الفوري أثناء التشغيل <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                بدّل فورًا بين سطح المكتب والواقع الافتراضي دون إعادة التشغيل.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="steamvr,openvr,pcvr,integration">
+                            <div class="icn">🕹️</div>
+                            <h3 class="mt-3 font-semibold">SteamVR / OpenVR <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                دعم أجهزة PCVR وبيئات تشغيلها.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="openxr,standard,integration">
+                            <div class="icn">🧩</div>
+                            <h3 class="mt-3 font-semibold">OpenXR <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                معيار XR الحديث لتوافق واسع مع الأجهزة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="android,standalone,builds,quest">
+                            <div class="icn">🤖</div>
+                            <h3 class="mt-3 font-semibold">Android / مستقل <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                خط بناء مستقل لسماعات الرأس المحمولة/المستقلة مثل Quest.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="windows,linux,desktop,cross-platform">
+                            <div class="icn">🐧</div>
+                            <h3 class="mt-3 font-semibold">سطح مكتب Windows وLinux <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                تُبنى عملاء سطح المكتب لكل من Windows وLinux.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="devices,management,enumeration,status,drivers,controls">
+                            <div class="icn">🧰</div>
+                            <h3 class="mt-3 font-semibold">نظام إدارة الأجهزة <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                إدارة أجهزة على غرار أنظمة التشغيل: عدّ العتاد، وتفعيله/تعطيله، وتطبيق تعيينات التحكم لكل جهاز.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="trackers,steamvr,full body,pucks,visual,models">
+                            <div class="icn">🎯</div>
+                            <h3 class="mt-3 font-semibold">متتبعات الجسم الكامل <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                دعم متتبعات SteamVR مع نماذج مرئية للمتتبعات وعرض بديل عند عدم وجود المتتبعات.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="facetracking,eye tracking,addons,hardware">
+                            <div class="icn">👁️</div>
+                            <h3 class="mt-3 font-semibold">تتبع الوجه والعين (طرف ثالث) <em class="status addon">إضافة</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                تكاملات عتادية لتتبع الوجه/العين تدعمها حزمة محرّكات الأفاتار.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="meta,quest,body tracking,full body,openxr,no trackers">
+                            <div class="icn">🧍</div>
+                            <h3 class="mt-3 font-semibold">تتبع الجسم من Meta <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                تحرّك سماعات Quest الجسم كاملًا عبر تتبع الجسم في OpenXR من Meta، دون متتبعات فعلية. يعمل في الوضع المستقل وعبر Link.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="slimevr,solarxr,trackers,measurements,calibration">
+                            <div class="icn">🦴</div>
+                            <h3 class="mt-3 font-semibold">تكامل SlimeVR <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                يقرأ قياسات جسمك من خادم SlimeVR قيد التشغيل، فتُطبَّق ارتفاع العينين وامتداد الذراعين والنِّسب دون معايرة يدوية للطول. وتأتي معها حالة المتتبعات ومستويات البطارية أيضًا.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="web,webxr,webgpu,browser,player">
+                            <div class="icn">🌍</div>
+                            <h3 class="mt-3 font-semibold">مشغّل الويب وWebXR <em class="status wip">قيد التنفيذ</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                نسخة متصفح من Basis، مع واقع افتراضي غامر عبر WebXR وWebGPU.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Rendering & Compatibility -->
+                <section id="rendering" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">العرض والتوافق</h2>
+                        <span class="badge">الرسوميات</span>
+                    </header>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="urp,rendering,graphics,pipeline">
+                            <div class="icn">🎨</div>
+                            <h3 class="mt-3 font-semibold">URP مدمج <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">يأتي مع Universal Render Pipeline من Unity مضبوطًا للواقع الافتراضي.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="render pipeline,swap,customization,hdrp,built-in rp">
+                            <div class="icn">🔀</div>
+                            <h3 class="mt-3 font-semibold">خط عرض قابل للتبديل <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                يتطلب بعض العمل، لكن كل شيء ينبغي أن يكتمل بمجرد تحويل الواجهات البرمجية إلى HDRP أو Built-in RP.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="fog,volumetric,urp,lighting,shadows,cookies">
+                            <div class="icn">🌫️</div>
+                            <h3 class="mt-3 font-semibold">ضباب حجمي <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ضباب حجمي لـ URP مع تشتت لكل مصدر ضوء وظلال وcookies؛ جاهز لـ render graph على Unity 6.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="shaders,prewarm,fallback,hitches,materials">
+                            <div class="icn">🎛️</div>
+                            <h3 class="mt-3 font-semibold">التحمية المسبقة للـ Shaders والبدائل <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">التحمية المسبقة الاختيارية للـ shaders تقلل التقطّع داخل العالم؛ وتصحيح البدائل يُبقي الخامات صالحة عند تبديل واجهة العرض البرمجية.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="unity,versions,compatibility,bleeding edge,lts">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold">جاهز لأحدث الإصدارات <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">مصمَّم لمواكبة أحدث إصدارات Unity مع <strong>دعم الإصدارات الأقدم في الغالب</strong> (مع التركيز على Unity 6.4).</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="performance,efficiency,burst,jobs,optimization">
+                            <div class="icn">🧠</div>
+                            <h3 class="mt-3 font-semibold">أنظمة تضع الكفاءة أولًا <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">نعطي الأولوية لأنظمة فائقة الكفاءة في كل مكان: مبنية على القياس، وتستخدم Burst، وتراعي التزامن.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="urp,vr,renderer,performance,bug fixes,custom pipeline">
+                            <div class="icn">🥽</div>
+                            <h3 class="mt-3 font-semibold">عارض URP محسَّن للواقع الافتراضي <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                حسّنّا العارض للواقع الافتراضي.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="validation,upgrade guides,compatibility docs">
+                            <div class="icn">📚</div>
+                            <h3 class="mt-3 font-semibold">أدلة توافق الإصدارات <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300"><a href="https://github.com/BasisVR/Basis/blob/developer/UPGRADING.md" target="_blank" rel="noopener" class="underline hover:text-brand">UPGRADING.md</a> يغطي نقل Basis بين إصدارات Unity، ودمج تفريعة URP، والمزالق المعروفة.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="global illumination,gi,radiance cascades,ray tracing,path tracing,bounce light">
+                            <div class="icn">💡</div>
+                            <h3 class="mt-3 font-semibold">إضاءة شاملة فورية <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                ضوء منعكس دون خبز lightmap، بأوضاع فضاء الشاشة أو radiance cascades أو تتبع الأشعة، تتشارك مزيل ضوضاء واحدًا. ويعمل وضع تتبع المسارات في عملية منفصلة خارج Unity.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="rtao,ambient occlusion,ray tracing,gtao,specular occlusion">
+                            <div class="icn">🌑</div>
+                            <h3 class="mt-3 font-semibold">إظلام محيطي بتتبع الأشعة <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                AO بتتبع الأشعة على بنية تسريع للمشهد، مع إزالة ضوضاء زمنية واستدعاء واحد لكلتا العينين في الواقع الافتراضي.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="reflections,ssr,ray traced reflections,specular">
+                            <div class="icn">🪞</div>
+                            <h3 class="mt-3 font-semibold">انعكاسات فضاء الشاشة وتتبع الأشعة <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                انعكاسات فضاء الشاشة وتتبع الأشعة تمر عبر مزيل الضوضاء نفسه المستخدم للإضاءة الشاملة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="upscaling,dlss,fsr,fsr 2,fsr 3,fsr 4,temporal">
+                            <div class="icn">🔼</div>
+                            <h3 class="mt-3 font-semibold">رفع الدقة بـ DLSS وFSR <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                رفع دقة زمني باستخدام DLSS وFSR 2 و3 و4.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="vrs,variable rate shading,foveated rendering,dx11,dx12,vulkan">
+                            <div class="icn">🎯</div>
+                            <h3 class="mt-3 font-semibold">العرض المتمركز (VRS) <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                التظليل بمعدل متغير يخفّض تكلفة التظليل عند أطراف مجال رؤيتك، على DX11 وكذلك الواجهات البرمجية الأحدث.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Performance & Safety -->
+                <section id="performance" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">الأداء والأمان</h2>
+                        <span class="badge">السرعة</span>
+                    </header>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="performance,burst,multithreaded,optimizations,jobs">
+                            <div class="icn">⚡</div>
+                            <h3 class="mt-3 font-semibold">تحسينات المحرك <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">مسارات حرجة أُعيدت كتابتها باستخدام Burst وأنماط التوازي لأعداد كبيرة من اللاعبين.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="safety,performance limits,polys,bones,materials,content police">
+                            <div class="icn">🛡️</div>
+                            <h3 class="mt-3 font-semibold">حدود أداء الأفاتار <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">حدود من جهة العميل بالحظر الصارم (قبل التحميل) والتقليص المرن (بعد التحميل) على المضلعات والعظام والخامات والأضواء والجسيمات والمصادمات وتجهيزات الاهتزاز.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="lod,distance,reduction,optimization,scaling">
+                            <div class="icn">📉</div>
+                            <h3 class="mt-3 font-semibold">تقليصات حسب المسافة <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">تخفيض تلقائي للجودة ومعدل التحديث للأفاتارات والأجسام البعيدة.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="compression,quantization,blendshape packing,bandwidth">
+                            <div class="icn">🗜️</div>
+                            <h3 class="mt-3 font-semibold">ضغط حالة الأفاتار <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">التحويلات المكمّمة وblendshapes المضغوطة تقلّص النطاق الترددي لكل أفاتار على نطاق واسع.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="profiler,monitoring,network,diagnostics,in-app">
+                            <div class="icn">📈</div>
+                            <h3 class="mt-3 font-semibold">محلّل أداء داخل التطبيق <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">وحدات محلّل أداء مدمجة (الشبكة، ومحرّك الأحداث، والاتصالات المباشرة) لرؤية الأداء مباشرة.</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="tests,ci,automation,performance,regressions">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold">اختبارات أسبوعية <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">تتحقق الاختبارات الأسبوعية من الميزات الجديدة وتقيس الأداء لاكتشاف التراجعات قبل وصولها إلى LTS.</p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Build & Pipeline -->
+                <section id="build" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">البناء وخط الإنتاج</h2>
+                        <span class="badge">المبدع</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="upload,build,pipeline">
+                            <div class="icn">🚀</div>
+                            <h3 class="mt-3 font-semibold">عملية الرفع والبناء <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                بناء محتوى مباشر وبسيط للمبدعين.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="build,stats,analysis,assets,size">
+                            <div class="icn">📊</div>
+                            <h3 class="mt-3 font-semibold">حجم البناء وإحصاءات الأصول <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                افحص أحجام الملفات المبنية مع تفصيل لكل أصل لاكتشاف الملفات الثقيلة وتقليص حزمتك.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="validation,avatars,scenes,props,errors,pre-build">
+                            <div class="icn">✅</div>
+                            <h3 class="mt-3 font-semibold">مدقّقات المحتوى <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                تحقق قبل البناء للأفاتارات والمشاهد والمجسمات يكشف الأخطاء قبل الرفع.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="addressables,dependencies,groups,bundles,memory">
+                            <div class="icn">🗂️</div>
+                            <h3 class="mt-3 font-semibold">أدوات تبعيات Addressable <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                أدوات محرر لتنظيم مجموعات الأصول والإبلاغ عن التبعيات من أجل حزم أصغر ومعزولة.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="ndmf,non-destructive,avatar,build hook,interop">
+                            <div class="icn">🧱</div>
+                            <h3 class="mt-3 font-semibold">خط إنتاج الأفاتار NDMF <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                خطاف بناء غير مدمّر للأفاتار (NDMF) مع ربط تلقائي لأشكال الفم والعينين لتشغيل بيني سلس، ويعمل عند تثبيت NDMF.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="security,password,bundles,encryption">
+                            <div class="icn">🔒</div>
+                            <h3 class="mt-3 font-semibold">حزم محمية بكلمة مرور <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                تحكّم في الوصول إلى النسخ بكلمات مرور على مستوى الحزمة (ذاكرة التخزين المؤقت مفهرسة لكل كلمة مرور) لحماية المحتوى قبل إصداره.
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="bee,basis,encryption,range requests,assets">
+                            <div class="icn">🐝</div>
+                            <h3 class="mt-3 font-semibold">دعم ملفات BEE (.bee) <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Basis Encrypted Extension مع دعم طلبات النطاقات.
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="packages,registry,shaders,transports,community,install">
+                            <div class="icn">📚</div>
+                            <h3 class="mt-3 font-semibold">سجلّ الحزم <em class="status available">متاح</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                تُثبَّت الحزم الاختيارية والمجتمعية (shaders، وطبقات النقل، والإضاءة، والمحوّلات) من <a href="/ar/packages" class="underline hover:text-brand">سجلّ الحزم</a> الخاص بـ Basis.
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Third-Party & Open Source -->
+                <section id="thirdparty" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">الأطراف الثالثة والمصادر المفتوحة</h2>
+                        <span class="badge">شكر وتقدير</span>
+                    </header>
+                    <p class="mt-3 text-sm text-gray-600 dark:text-gray-300">
+                        يقف Basis على أكتاف أعمال مفتوحة المصدر ممتازة. هذه هي حزم الأطراف الثالثة التي نضمّنها ونبني عليها، وكل منها برخصة متساهلة (MIT أو Apache-2.0 أو BSD). كما تُستخدم حزم Unity نفسها (URP وOpenXR)، وتحمل لوحة <strong>رخص الأطراف الثالثة</strong> داخل التطبيق النصوص الكاملة.
+                    </p>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="thirdparty" data-tags="opus,voice,codec,audio,avionblock,bsd,mit">
+                            <div class="icn">🎙️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/AvionBlock/OpusSharp" target="_blank" rel="noopener" class="hover:text-brand">OpusSharp</a> <span class="badge">BSD / MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ربط برمجي لترميز الصوت Opus خلف المحادثة الصوتية الفورية. <span class="text-gray-400 dark:text-gray-500">من AvionBlock</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="rnnoise,noise suppression,denoise,audio,mit">
+                            <div class="icn">🔇</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/Yellow-Dog-Man/RNNoise.Net" target="_blank" rel="noopener" class="hover:text-brand">RNNoise.Net</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">كبت عصبي لضوضاء الميكروفون. <span class="text-gray-400 dark:text-gray-500">Yellow-Dog-Man · xiph</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="steam audio,spatial,hrtf,audio,valve,apache">
+                            <div class="icn">🔊</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/steam-audio" target="_blank" rel="noopener" class="hover:text-brand">Steam Audio</a> <span class="badge">Apache-2.0</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">صوت مكاني HRTF مع الحجب والانعكاسات. <span class="text-gray-400 dark:text-gray-500">من Valve</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="audiolink,audio-reactive,shaders,mit,llealloo">
+                            <div class="icn">🎵</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://audiolink.dev/" target="_blank" rel="noopener" class="hover:text-brand">AudioLink</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">بيانات متفاعلة مع الصوت للـ shaders والتأثيرات. <span class="text-gray-400 dark:text-gray-500">من llealloo</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="steamvr,pcvr,xr,valve,bsd">
+                            <div class="icn">🕹️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/steamvr_unity_plugin" target="_blank" rel="noopener" class="hover:text-brand">SteamVR</a> <span class="badge">BSD-3-Clause</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">بيئة تشغيل SteamVR والمدخلات (مقلّصة لـ Basis). <span class="text-gray-400 dark:text-gray-500">من Valve</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="openvr,xr,plugin,rendering,valve,bsd">
+                            <div class="icn">🥽</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/unity-xr-plugin" target="_blank" rel="noopener" class="hover:text-brand">OpenVR XR Plugin</a> <span class="badge">BSD-3-Clause</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">دعم العرض لأجهزة OpenVR في Unity XR. <span class="text-gray-400 dark:text-gray-500">من Valve</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="jiggle,physics,secondary motion,jobs,mit,naelstrof">
+                            <div class="icn">🪗</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/naelstrof/UnityJigglePhysics" target="_blank" rel="noopener" class="hover:text-brand">Jiggle Physics</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">حركة ثانوية بالضغط والتمدد مبنية على Jobs. <span class="text-gray-400 dark:text-gray-500">من naelstrof</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="face tracking,eye tracking,comms,hai,mit">
+                            <div class="icn">😀</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://docs.hai-vr.dev/docs/basis" target="_blank" rel="noopener" class="hover:text-brand">HVR Basis Comms</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">اتصالات تتبع الوجه/العين وتشغيل blendshapes. <span class="text-gray-400 dark:text-gray-500">من Haï~</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="ndmf,non-destructive,avatar,build,hai,mit">
+                            <div class="icn">🧱</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://docs.hai-vr.dev/docs/basis" target="_blank" rel="noopener" class="hover:text-brand">HVR Basis NDMF Hook</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">خطاف لخط بناء الأفاتار غير المدمّر. <span class="text-gray-400 dark:text-gray-500">من Haï~</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="mediapipe,webcam,tracking,homuler,mit">
+                            <div class="icn">📷</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/homuler/MediaPipeUnityPlugin" target="_blank" rel="noopener" class="hover:text-brand">MediaPipe Unity Plugin</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">يدعم تتبع الوجه/الجسم الاختياري بكاميرا الويب. <span class="text-gray-400 dark:text-gray-500">من homuler</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="fog,volumetric,urp,rendering,mit,cristian qiu">
+                            <div class="icn">🌫️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://cristianqiu.github.io/web" target="_blank" rel="noopener" class="hover:text-brand">URP Volumetric Fog</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ضباب حجمي مدمج في نظام volume الخاص بـ URP. <span class="text-gray-400 dark:text-gray-500">من Cristian Qiu Félez</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="cilbox,sandbox,cil,scripting,cnlohr,mit">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/cnlohr" target="_blank" rel="noopener" class="hover:text-brand">Cilbox</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">مفسّر C# CIL معزول للنصوص البرمجية غير الموثوقة. <span class="text-gray-400 dark:text-gray-500">من cnlohr</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="litenetlib,udp,networking,transport,revenantx,mit">
+                            <div class="icn">📡</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/RevenantX/LiteNetLib" target="_blank" rel="noopener" class="hover:text-brand">LiteNetLib</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">UDP موثوق وخفيف، الواجهة الخلفية الافتراضية للشبكة. <span class="text-gray-400 dark:text-gray-500">من RevenantX</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="dns,mdns,discovery,networking,meamod,mit">
+                            <div class="icn">🌐</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/meamod/MeaMod.DNS" target="_blank" rel="noopener" class="hover:text-brand">MeaMod.DNS</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">مكتبة DNS / mDNS للاكتشاف. <span class="text-gray-400 dark:text-gray-500">من MeaMod</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="json,serialization,newtonsoft,jamesnk,mit">
+                            <div class="icn">🧾</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/JamesNK/Newtonsoft.Json" target="_blank" rel="noopener" class="hover:text-brand">Newtonsoft.Json</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">تسلسل JSON عالي الأداء. <span class="text-gray-400 dark:text-gray-500">من James Newton-King</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="lz4,compression,bandwidth,k4os,mit">
+                            <div class="icn">🗜️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/MiloszKrajewski/K4os.Compression.LZ4" target="_blank" rel="noopener" class="hover:text-brand">K4os.Compression.LZ4</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ضغط LZ4 للحزم والبيانات. <span class="text-gray-400 dark:text-gray-500">من Milosz Krajewski</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="base128,varint,serialization,wojmik,mit">
+                            <div class="icn">🔢</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/Wojmik/Base128" target="_blank" rel="noopener" class="hover:text-brand">Base128</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">تسلسل الأعداد الصحيحة متغيرة الطول (varint). <span class="text-gray-400 dark:text-gray-500">من Wojmik</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="simplebase,base32,base58,encoding,ssg,mit">
+                            <div class="icn">🔡</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ssg/SimpleBase" target="_blank" rel="noopener" class="hover:text-brand">SimpleBase</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ترميز Base16/32/58/85 وفك ترميزه. <span class="text-gray-400 dark:text-gray-500">من Sedat Kapanoğlu</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="generator.equals,source generator,equality,diegofrata,mit">
+                            <div class="icn">🟰</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/diegofrata/Generator.Equals" target="_blank" rel="noopener" class="hover:text-brand">Generator.Equals</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">مقارنة تساوٍ مولّدة من الشيفرة المصدرية عبر السمات. <span class="text-gray-400 dark:text-gray-500">من Diego Frata</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="bouncycastle,crypto,cryptography,bcgit,mit">
+                            <div class="icn">🔐</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/bcgit/bc-csharp" target="_blank" rel="noopener" class="hover:text-brand">BouncyCastle</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">مكتبة لأساسيات التشفير. <span class="text-gray-400 dark:text-gray-500">من Legion of the Bouncy Castle</span></p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Roadmap -->
+                <section id="roadmap" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">خارطة الطريق</h2>
+                        <span class="badge">في تطور مستمر</span>
+                    </header>
+
+                    <div class="mt-5 space-y-3">
+                        <!-- Recently Shipped -->
+                        <details class="accordion" open>
+                            <summary>صدر مؤخرًا</summary>
+                            <ul class="mt-3 grid gap-3 sm:grid-cols-2">
+                                <li class="mini-card" data-status="available" data-tags="objects,sync,ownership,replication,props,pickups,seats">
+                                    مزامنة الأجسام <em class="status available">صدر</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="objects,sync,ownership,expanded,object types">
+                                    مزامنة الأجسام الموسّعة <em class="status available">صدر</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="modules,packages,architecture">
+                                    الحزم النمطية <em class="status available">صدر</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="global illumination,gi,ray tracing,rendering">
+                                    الإضاءة الشاملة الفورية <em class="status available">صدر</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="screen share,media,video">
+                                    مشاركة الشاشة ومحرك الوسائط الجديد <em class="status available">صدر</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="meta,slimevr,body tracking,webcam">
+                                    تتبع الجسم من Meta وSlimeVR وكاميرا الويب <em class="status available">صدر</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="docs,compatibility,guides,upgrade">
+                                    ترقية Unity ودليل التوافق <em class="status available">صدر</em>
+                                </li>
+                            </ul>
+                        </details>
+
+                        <!-- In Progress -->
+                        <details class="accordion" open>
+                            <summary>قيد التنفيذ</summary>
+                            <ul class="mt-3 grid gap-3 sm:grid-cols-2">
+                                <li class="mini-card" data-status="wip" data-tags="web,webxr,webgpu,browser">
+                                    مشغّل الويب وWebXR <em class="status wip">قيد العمل</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="vrm,gltf,avatars">
+                                    أفاتارات VRM وglTF <em class="status wip">قيد العمل</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="capture,blender">
+                                    التقاط المشهد إلى Blender <em class="status wip">قيد العمل</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="fingers,grasp,hinge,pickups,one handed">
+                                    إمساك الأصابع، ومفصلات الالتقاط، ووضع اليد الواحدة <em class="status wip">قيد العمل</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="locomotion,movement,walk,fly">
+                                    أوضاع التنقل <em class="status wip">قيد العمل</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="ui,panel,system">
+                                    نظام اللوحات <em class="status wip">قيد العمل</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="steam frame,android,target,platform">
+                                    ملف تعريف استهداف Steam Frame <em class="status wip">قيد العمل</em>
+                                </li>
+                            </ul>
+                        </details>
+
+                        <!-- Planned -->
+                        <details class="accordion" open>
+                            <summary>مخطط له</summary>
+                            <ul class="mt-3 grid gap-3 sm:grid-cols-2">
+                                <li class="mini-card" data-status="planned" data-tags="ik,animation,improvements">
+                                    مزيد من تحسينات IK <em class="status planned">مخطط له</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="samples,templates">
+                                    أمثلة موسّعة للأفاتارات والعوالم <em class="status planned">مخطط له</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="demo,scene,showcase">
+                                    صالة العرض (نسخة تجريبية مثالية) <em class="status planned">مخطط له</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="testing,community">
+                                    منصة اختبار المجتمع <em class="status planned">مخطط له</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="docs,getting-started">
+                                    دليل البدء في 5 دقائق <em class="status planned">مخطط له</em>
+                                </li>
+                            </ul>
+                        </details>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-16 border-t border-black/5 dark:border-white/10 py-6 text-center text-sm text-gray-500">
+            <p>&copy; <span id="year"></span> BasisVR. مرخّص بموجب MIT.</p>
+        </footer>
+    </div>
+
+    <!-- Footer JS -->
+    <script src="/footer.js" defer></script>
+    <!-- Flowbite -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js" defer></script>
+
+    <!-- Interactions: filter + search + scrollspy + layout toggle -->
+    <script>
+        (function () {
+            const chips = Array.from(document.querySelectorAll('.chip'));
+            const search = document.getElementById('search');
+            const count = document.getElementById('count');
+            const cards = Array.from(document.querySelectorAll('.card, .mini-card'));
+            const tocLinks = Array.from(document.querySelectorAll('.toc-link'));
+            const sections = tocLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+            const contentRoot = document.getElementById('contentRoot');
+
+            const norm = s => (s || '').toLowerCase().trim();
+
+            function applyFilters() {
+                const status = document.querySelector('.chip.active')?.dataset.status || 'all';
+                const q = norm(search ? search.value : '');
+                let visible = 0;
+
+                cards.forEach(el => {
+                    const s = el.dataset.status || '';
+                    const tags = el.dataset.tags || '';
+                    const hay = norm(el.textContent + ' ' + tags);
+                    const sMatch = (status === 'all') || (s === status);
+                    const tMatch = !q || hay.includes(q);
+                    const show = sMatch && tMatch;
+                    el.style.display = show ? '' : 'none';
+                    if (show) visible++;
+                });
+
+                if (count) count.textContent = (visible === 1 ? "يُعرض {n} عنصر" : "يُعرض {n} من العناصر").replace('{n}', visible);
+            }
+
+            chips.forEach(chip => chip.addEventListener('click', () => {
+                chips.forEach(c => c.classList.remove('active'));
+                chip.classList.add('active');
+                const url = new URL(window.location);
+                url.searchParams.set('status', chip.dataset.status);
+                history.replaceState({}, '', url);
+                applyFilters();
+            }));
+
+            if (search) search.addEventListener('input', applyFilters);
+
+            // Initialize from ?status=
+            const initial = new URLSearchParams(location.search).get('status');
+            if (initial) {
+                const target = chips.find(c => c.dataset.status === initial);
+                if (target) { chips.forEach(c => c.classList.remove('active')); target.classList.add('active'); }
+            }
+            applyFilters();
+
+            // Scrollspy for sidebar
+            const opts = { rootMargin: '-40% 0px -55% 0px', threshold: [0, 1] };
+            const obs = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) return;
+                    const id = entry.target.id;
+                    const link = tocLinks.find(a => a.getAttribute('href') === '#' + id);
+                    if (!link) return;
+                    tocLinks.forEach(l => l.classList.remove('active'));
+                    link.classList.add('active');
+                });
+            }, opts);
+            sections.forEach(s => obs.observe(s));
+        })();
+    </script>
+</body>
+</html>

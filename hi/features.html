@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BasisVR – फ़ीचर्स</title>
+
+    <meta name="description" content="BasisVR की मौजूदा क्षमताएँ और रोडमैप देखें: नेटवर्किंग, वॉइस, अवतार, इंटरैक्शन, दुनियाएँ, SDK, रेंडरिंग, परफ़ॉर्मेंस, डिवाइस और बहुत कुछ।" />
+    <meta property="og:title" content="BasisVR – फ़ीचर्स" />
+    <meta property="og:description" content="BasisVR में मौजूद हर चीज़ और आगे आने वाली चीज़ों का एक आधुनिक अवलोकन।" />
+    <meta property="og:image" content="https://basisvr.org/Images/basisdiscord2-og.jpg" />
+    <meta name="theme-color" content="#ef1237" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#100f27" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&amp;display=swap" rel="stylesheet" />
+
+    <!-- Tailwind (CDN) -->
+    <link rel="stylesheet" href="/dist/tailwind.css" />
+
+    <!-- Theme (also provides the Tailwind CDN config) -->
+    <script src="/theme.js" defer></script>
+
+    <!-- Custom styles (no @apply so it works with CDN) -->
+    <style>
+        /* Section card wrapper (boxed look) */
+        .section-card {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 18px;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+            backdrop-filter: saturate(120%);
+            padding: 18px;
+        }
+
+        .dark .section-card {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+            box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+        }
+        /* Chips & badges */
+        .chip {
+            white-space: nowrap;
+            border: 1px solid rgba(0,0,0,0.1);
+            background: rgba(255,255,255,0.7);
+            color: rgba(17,24,39,1);
+            border-radius: 12px;
+            padding: 6px 10px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .dark .chip {
+            border-color: rgba(255,255,255,0.1);
+            background: rgba(255,255,255,0.08);
+            color: rgba(243,244,246,1);
+        }
+
+        .chip:hover {
+            background: rgba(249,250,251,0.9);
+        }
+
+        .dark .chip:hover {
+            background: rgba(255,255,255,0.12);
+        }
+
+        .chip.active {
+            background: rgba(17,24,39,1);
+            color: #fff;
+        }
+
+        .dark .chip.active {
+            background: #fff;
+            color: #111827;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            border: 1px solid rgba(0,0,0,0.1);
+            background: rgba(255,255,255,0.7);
+            color: rgba(75,85,99,1);
+            border-radius: 999px;
+            padding: 6px 10px;
+            font-size: 11px;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+        }
+
+        .dark .badge {
+            border-color: rgba(255,255,255,0.1);
+            background: rgba(255,255,255,0.08);
+            color: rgba(209,213,219,1);
+        }
+
+        /* Feature and mini cards */
+        .card {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 16px;
+            padding: 16px;
+            transition: transform .2s ease, box-shadow .2s ease;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+            backdrop-filter: saturate(120%);
+        }
+
+        .dark .card {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+        }
+
+        .mini-card {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 12px;
+            padding: 10px 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: saturate(120%);
+        }
+
+        .dark .mini-card {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+        }
+
+        .icn {
+            display: inline-flex;
+            width: 36px;
+            height: 36px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: #111827;
+            color: #fff;
+        }
+
+        .dark .icn {
+            background: #fff;
+            color: #111827;
+        }
+
+        .status {
+            margin-left: 8px;
+            border: 1px solid;
+            border-radius: 999px;
+            padding: 2px 8px;
+            font-size: 11px;
+        }
+
+            .status.available {
+                background: rgba(16,185,129,0.12);
+                color: rgb(5,150,105);
+                border-color: rgba(16,185,129,0.3);
+            }
+
+            .status.wip {
+                background: rgba(245,158,11,0.12);
+                color: rgb(217,119,6);
+                border-color: rgba(245,158,11,0.3);
+            }
+
+            .status.planned {
+                background: rgba(168,85,247,0.12);
+                color: rgb(147,51,234);
+                border-color: rgba(168,85,247,0.3);
+            }
+
+            .status.addon {
+                background: rgba(14,165,233,0.12);
+                color: rgb(2,132,199);
+                border-color: rgba(14,165,233,0.3);
+            }
+
+        .accordion {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255,255,255,0.7);
+            border-radius: 16px;
+            padding: 12px 14px;
+        }
+
+        .dark .accordion {
+            border-color: rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.06);
+        }
+
+        .accordion > summary {
+            list-style: none;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+            .accordion > summary::-webkit-details-marker {
+                display: none;
+            }
+
+        .toc-link {
+            display: block;
+            border-radius: 10px;
+            padding: 8px 10px;
+            color: rgba(75,85,99,1);
+        }
+
+        .dark .toc-link {
+            color: rgba(209,213,219,1);
+        }
+
+        .toc-link:hover {
+            background: rgba(0,0,0,0.05);
+        }
+
+        .dark .toc-link:hover {
+            background: rgba(255,255,255,0.08);
+        }
+
+        .toc-link.active {
+            color: var(--tw-brand, #ef1237);
+            background: rgba(239,18,55,0.08);
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+
+    <!-- Site styles -->
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="bg-white text-gray-800 dark:bg-basisbg dark:text-gray-100 antialiased">
+    <!-- Backdrop -->
+    <div id="site-bg" aria-hidden="true" class="site-bg"></div>
+
+    <!-- Shell -->
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <!-- Top bar -->
+        <div class="flex items-center justify-between pt-8 pb-5 sm:pt-12 lg:-mx-2">
+            <a href="/hi/" class="inline-flex items-center gap-3">
+                <img width="256" height="256" decoding="async" src="/Images/BasisLogoN.webp"
+                     alt="BasisVR लोगो"
+                     class="h-10 w-10 rounded-lg ring-1 ring-gray-200 dark:ring-white/10" />
+                <span class="font-semibold text-lg">BasisVR</span>
+            </a>
+            <div class="flex items-center">
+                <!-- Nav -->
+                <nav class="flex items-center gap-3 md:gap-6">
+                    <a href="/hi/"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">होम</a>
+                    <a href="/hi/features"
+                        class="hidden sm:inline text-sm font-semibold text-brand" aria-current="page">फ़ीचर्स</a>
+                    <a href="https://docs.basisvr.org" target="_blank"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">दस्तावेज़</a>
+                    <a href="/hi/funding"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">फ़ंडिंग</a>
+                    <a href="/hi/philosophy"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">दर्शन</a>
+                    <a href="/hi/packages"
+                        class="hidden sm:inline text-sm text-gray-600 dark:text-gray-300 hover:text-brand">पैकेज</a>
+                </nav>
+                <!-- Language and github -->
+                <div class="flex items-center sm:border-l border-slate-100 ml-6 pl-6">
+                    <button data-popover-target="chg-lang" data-popover-trigger="click" type="button" class="text-gray-500 hover:text-gray-700">
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M4.545 6.714 4.11 8H3l1.862-5h1.284L8 8H6.833l-.435-1.286zm1.634-.736L5.5 3.956h-.049l-.679 2.022z"/>
+                            <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31"/>
+                        </svg>
+                    </button>
+                    <div data-popover id="chg-lang" role="tooltip" class="absolute z-10 invisible inline-block w-44 max-h-[70vh] overflow-y-auto text-sm text-body transition-opacity duration-300 rounded-2xl border border-gray-200 bg-white shadow-xs opacity-0">
+                        <div class="px-6 py-4">
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="en" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/')">English</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hans" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/cn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/cn/')">简体中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="zh-Hant" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/tw' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/tw/')">繁體中文</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es/')">Español</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="es-MX" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/es-mx' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/es-mx/')">Español (México)</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="pt" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/pt' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/pt/')">Português</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="fr" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/fr' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/fr/')">Français</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="de" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/de' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/de/')">Deutsch</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="it" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/it' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/it/')">Italiano</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="nl" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/nl' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/nl/')">Nederlands</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ru" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ru' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ru/')">Русский</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ar" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ar' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ar/')">العربية</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="hi" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/hi' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/hi/')">हिन्दी</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="bn" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/bn' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/bn/')">বাংলা</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ur" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ur' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ur/')">اردو</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="ja" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/ja' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/ja/')">日本語</a></div>
+                            <div class="px-2 py-1"><a href="javascript:void(0)" lang="af" onclick="this.href=location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '') === location.pathname ? '/af' + location.pathname : location.pathname.replace(/^\/(es-mx|ar|bn|de|es|fr|hi|it|ja|nl|pt|ru|ur|cn|tw|af)\//, '/af/')">Afrikaans</a></div>
+                        </div>
+                        <div data-popper-arrow></div>
+                    </div>
+                    <a href="https://github.com/BasisVR/basis" target="_blank" class="ml-6 block text-gray-500 hover:text-gray-700">
+                        <span class="sr-only">GitHub पर BasisVR</span>
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero -->
+        <header class="relative overflow-hidden rounded-3xl border border-black/5 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-6 sm:p-10">
+            <div class="grid gap-8 lg:grid-cols-[1.3fr_1fr] items-center">
+                <div>
+                    <h1 class="mt-4 text-4xl/tight sm:text-5xl/tight font-extrabold">
+                        ऐसे VR ऐप बनाएँ जो <span class="bg-gradient-to-r from-brand to-purple-600 bg-clip-text text-transparent">बड़े पैमाने पर चलें</span>
+                    </h1>
+                    <p class="mt-4 max-w-xl text-sm sm:text-base text-gray-600 dark:text-gray-300">
+                        देखें कि Basis Framework आज क्या देता है और आगे क्या आने वाला है।<br>हम साफ़ आर्किटेक्चर, कुशल सिस्टम और क्रिएटर-फ़र्स्ट टूलचेन के लिए प्रयास करते हैं।
+                    </p>
+                </div>
+
+                <!-- Visual -->
+                <div class="relative">
+                    <img width="1920" height="1080" decoding="async" loading="lazy" src="/Images/NameplateMassAmount.webp"
+                         alt="BasisVR शोकेस" class="aspect-video w-full rounded-2xl border border-black/10 dark:border-white/10 object-cover shadow" />
+                </div>
+            </div>
+        </header>
+
+        <!-- Controls: status filter + search + layout toggle -->
+        <div class="mt-6 rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 sm:p-4">
+            <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+                <div class="flex flex-wrap items-center gap-2">
+                    <button type="button" class="chip active" data-status="all">सभी</button>
+                    <button type="button" class="chip" data-status="available">उपलब्ध</button>
+                    <button type="button" class="chip" data-status="wip">प्रगति पर</button>
+                    <button type="button" class="chip" data-status="planned">योजना में</button>
+                    <button type="button" class="chip" data-status="addon">ऐड-ऑन</button>
+                    <button type="button" class="chip" data-status="thirdparty">थर्ड-पार्टी</button>
+                </div>
+                <div class="flex flex-wrap items-center gap-3">
+                    <input id="search" type="search" placeholder="फ़ीचर्स खोजें…"
+                           class="w-full sm:w-60 rounded-xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand" />
+                    <span id="count" class="text-xs text-gray-500 whitespace-nowrap"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main split layout -->
+        <div class="mt-8 grid gap-8 lg:grid-cols-[260px,1fr]">
+            <!-- Sticky Sidebar -->
+            <aside class="lg:sticky lg:top-4 h-fit">
+                <nav class="rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3">
+                    <p class="px-2 pb-2 text-[11px] uppercase tracking-wider text-gray-500 dark:text-gray-400">सेक्शन</p>
+                    <ol id="toc" class="space-y-1 text-sm">
+                        <li><a href="#networking" class="toc-link">नेटवर्किंग और सिंक</a></li>
+                        <li><a href="#voice" class="toc-link">वॉइस और ऑडियो</a></li>
+                        <li><a href="#avatars" class="toc-link">अवतार और एनिमेशन</a></li>
+                        <li><a href="#interaction" class="toc-link">इंटरैक्शन और मूवमेंट</a></li>
+                        <li><a href="#social" class="toc-link">सोशल और UI</a></li>
+                        <li><a href="#worlds" class="toc-link">दुनियाएँ और क्रिएटर टूल</a></li>
+                        <li><a href="#devices" class="toc-link">डिवाइस</a></li>
+                        <li><a href="#rendering" class="toc-link">रेंडरिंग और संगतता</a></li>
+                        <li><a href="#performance" class="toc-link">परफ़ॉर्मेंस और सुरक्षा</a></li>
+                        <li><a href="#build" class="toc-link">बिल्ड और पाइपलाइन</a></li>
+                        <li><a href="#thirdparty" class="toc-link">थर्ड-पार्टी और ओपन सोर्स</a></li>
+                        <li><a href="#roadmap" class="toc-link">रोडमैप</a></li>
+                    </ol>
+                </nav>
+
+                <!-- Quick links -->
+                <div class="mt-3 space-y-3">
+                    <a href="https://docs.basisvr.org" target="_blank"
+                       class="block rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 text-sm hover:ring-2 hover:ring-brand">
+                        <div class="flex items-center justify-between">
+                            <span>शुरुआती गाइड</span><span class="text-gray-500">↗</span>
+                        </div>
+                    </a>
+                    <a href="https://github.com/BasisVR/basis/issues" target="_blank"
+                       class="block rounded-2xl border border-black/10 dark:border-white/10 bg-white/70 dark:bg-white/[0.06] p-3 text-sm hover:ring-2 hover:ring-brand">
+                        <div class="flex items-center justify-between">
+                            <span>फ़ीचर का अनुरोध करें</span><span class="text-gray-500">↗</span>
+                        </div>
+                    </a>
+                </div>
+            </aside>
+
+            <!-- Content column (boxed sections) -->
+            <main id="contentRoot" class="space-y-8">
+                <!-- Networking & Sync -->
+                <section id="networking" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">नेटवर्किंग और सिंक</h2>
+                        <span class="badge">कोर</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="networking,sync,scalability,burst,multithreaded,litenetlib">
+                            <div class="icn">🌐</div>
+                            <h3 class="mt-3 font-semibold">नेटवर्किंग लेयर <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                <strong>हज़ारों एक साथ जुड़े यूज़र्स</strong> तक परखा हुआ, हर जगह भारी Burst + मल्टीथ्रेडेड ऑप्टिमाइज़ेशन के साथ।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="protocols,worlds,props,avatars">
+                            <div class="icn">📡</div>
+                            <h3 class="mt-3 font-semibold">दुनिया/प्रॉप/अवतार प्रोटोकॉल <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                दुनियाओं, प्रॉप्स और अवतारों के लिए ख़ास तौर पर बनाए गए रेप्लिकेशन और इंटरैक्शन प्रोटोकॉल।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="avatars,sync,netcode,ik,tracking,blendshapes,interactions,expressions">
+                            <div class="icn">🧑‍🚀</div>
+                            <h3 class="mt-3 font-semibold">सिंक किए गए अवतार <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                आँख, हाथ और एनिमेशन ड्राइवर के साथ कम लेटेंसी वाला अवतार रेप्लिकेशन,
+                                फ़ुल-बॉडी <strong>IK रेप्लिकेशन</strong>, और <strong>अतिरिक्त ट्रैक किए गए डेटा के लिए</strong> एक बढ़ाया जा सकने वाला प्रोटोकॉल
+                                (जैसे <strong>ब्लेंडशेप</strong>, <strong>कस्टम इंटरैक्शन</strong> और <strong>एक्सप्रेशन</strong>)।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="objects,sync,ownership,replication,props,pickups,seats">
+                            <div class="icn">🧱</div>
+                            <h3 class="mt-3 font-semibold">ऑब्जेक्ट सिंक <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                <strong>ओनरशिप रेप्लिकेशन और ट्रांसफ़ॉर्म सिंक</strong> प्रॉप्स, फ़िज़िक्स पिकअप और सीटों के लिए, और समय के साथ और ऑब्जेक्ट टाइप जुड़ते जा रहे हैं।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="p2p,peer-to-peer,nat,hole-punching,direct,latency">
+                            <div class="icn">🤝</div>
+                            <h3 class="mt-3 font-semibold">पीयर-टू-पीयर + NAT ट्रैवर्सल <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                कम लेटेंसी वाले डेटा और वॉइस के लिए सीधे पीयर लिंक, अपने आप NAT होल-पंचिंग के साथ (कठिन/सिमेट्रिक NAT के लिए पोर्ट-प्रेडिक्शन स्प्रे सहित)।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="security,encryption,chacha20,poly1305,transport,privacy">
+                            <div class="icn">🔐</div>
+                            <h3 class="mt-3 font-semibold">एन्क्रिप्टेड ट्रांसपोर्ट <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                पीयर-टू-पीयर / डायरेक्ट-कनेक्ट लिंक पर ChaCha20-Poly1305 एन्क्रिप्शन उस ट्रैफ़िक को निजी रखता है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="compression,bandwidth,lz4,deflate,optimization">
+                            <div class="icn">🗜️</div>
+                            <h3 class="mt-3 font-semibold">नेटवर्क कम्प्रेशन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                अवतार बंडल और डेटा चैनलों पर LZ4 और Deflate कम्प्रेशन, साथ ही सर्वर-साइड अवतार बंडलों के लिए डिक्शनरी-ट्रेंड <strong>Zstandard</strong>, बड़े पैमाने पर बैंडविड्थ घटाते हैं।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="hosting,server,client-hosted,.net,dedicated,cross-platform">
+                            <div class="icn">🖥️</div>
+                            <h3 class="mt-3 font-semibold">लचीली होस्टिंग <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                छोटे सेशन के लिए सीधे क्लाइंट से होस्ट करें, या अपना ख़ुद का डेडिकेटेड सर्वर चलाएँ।
+                                डेडिकेटेड सर्वर एक क्रॉस-प्लेटफ़ॉर्म <strong>.NET</strong> ऐप है जिसमें पहली बार चलाने पर सेटअप विज़ार्ड आता है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="moderation,admin,permissions,kick,block,shout,server">
+                            <div class="icn">🛡️</div>
+                            <h3 class="mt-3 font-semibold">सर्वर एडमिन और मॉडरेशन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                UUID-आधारित एडमिन/अनुमति समूह, किक और अस्थायी ब्लॉक कंट्रोल, और सर्वर से भेजे जाने वाले शाउट ब्रॉडकास्ट।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="crash,error,reporting,diagnostics,opt-in,telemetry">
+                            <div class="icn">🐞</div>
+                            <h3 class="mt-3 font-semibold">क्रैश और एरर रिपोर्टिंग <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                ऑप्ट-इन क्लाइंट एरर रिपोर्ट जाँच के लिए सर्वर तक (कम्प्रेस करके) भेजी जाती हैं; जब तक सर्वर इसे चालू न करे, यह बंद रहता है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="transport,backends,pluggable,litenetlib,modular,netcode">
+                            <div class="icn">🔌</div>
+                            <h3 class="mt-3 font-semibold">बदले जा सकने वाले नेटवर्क बैकएंड <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                ट्रांसपोर्ट लेयर प्लग करने योग्य है: डिफ़ॉल्ट रिलायबल-UDP (LiteNetLib) है, और गेम कोड को छुए बिना दूसरे बैकएंड रजिस्टर किए जा सकते हैं।
+                            </p>
+                        </li>
+                        <li class="card" data-status="addon" data-tags="websocket,transport,web,browser,udp blocked,networking">
+                            <div class="icn">🕸️</div>
+                            <h3 class="mt-3 font-semibold">WebSocket ट्रांसपोर्ट <em class="status addon">ऐड-ऑन</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                वेब बिल्ड WebSocket के ज़रिए कनेक्ट होते हैं, और नेटिव क्लाइंट इसे उन नेटवर्क पर इस्तेमाल कर सकते हैं जो UDP ब्लॉक करते हैं। <a href="/hi/packages" class="underline hover:text-brand">पैकेज रजिस्ट्री</a> से क्लाइंट और सर्वर दोनों पर इंस्टॉल होता है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="steam,lobby,relay,transport,friends,invites,no port forwarding">
+                            <div class="icn">🎮</div>
+                            <h3 class="mt-3 font-semibold">Steam ट्रांसपोर्ट और लॉबी <em class="status addon">ऐड-ऑन</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Steam रिले के ज़रिए Steam ID से किसी होस्ट या डेडिकेटेड सर्वर से जुड़ें, बिना पोर्ट फ़ॉरवर्डिंग और बिना IP पता उजागर किए। लॉबी पैकेज होस्टिंग, दोस्तों को इनवाइट और लॉबी ब्राउज़र जोड़ता है। केवल डेस्कटॉप।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="lan,local network,discovery,mdns,dns-sd,servers">
+                            <div class="icn">🏠</div>
+                            <h3 class="mt-3 font-semibold">LAN डिस्कवरी <em class="status addon">ऐड-ऑन</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                आपके लोकल नेटवर्क के सर्वर अपने आप Servers पैनल में दिखते हैं, कोई पता टाइप करने की ज़रूरत नहीं। होस्ट किए गए सेशन और डेडिकेटेड सर्वर दोनों mDNS/DNS-SD पर अपनी घोषणा कर सकते हैं।
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Voice & Audio -->
+                <section id="voice" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">वॉइस और ऑडियो</h2>
+                        <span class="badge">कोर</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="voice,opus,codec,fec,jitter,packet loss,microphone">
+                            <div class="icn">🎙️</div>
+                            <h3 class="mt-3 font-semibold">Opus वॉइस चैट <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                फ़ॉरवर्ड एरर करेक्शन के साथ <strong>Opus</strong> (48&nbsp;kHz) पर रियल-टाइम वॉइस; जिटर बफ़र और पैकेट-लॉस कंसीलमेंट ख़राब कनेक्शन पर भी आवाज़ को सहज रखते हैं।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="noise suppression,rnnoise,denoise,microphone,neural">
+                            <div class="icn">🔇</div>
+                            <h3 class="mt-3 font-semibold">शोर दबाना <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                एक न्यूरल <strong>RNNoise</strong> गेट आपके माइक से बैकग्राउंड शोर को आपकी मशीन से निकलने से पहले ही हटा देता है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="microphone,agc,noise gate,vad,limiter,processing">
+                            <div class="icn">🎚️</div>
+                            <h3 class="mt-3 font-semibold">माइक प्रोसेसिंग सूट <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                ऑटोमैटिक गेन कंट्रोल, नॉइज़ गेट, वॉइस-एक्टिविटी डिटेक्शन और इनपुट लिमिटर, सभी सेटिंग्स में ट्यून किए जा सकते हैं, डिवाइस चुनने के विकल्प के साथ।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="spatial,3d audio,proximity,positional,falloff">
+                            <div class="icn">🧭</div>
+                            <h3 class="mt-3 font-semibold">स्पेशियलाइज़्ड 3D वॉइस <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                हर बोलने वाले की आवाज़ उसके मुँह से आती है, दूरी के साथ घटती है, ताकि नज़दीकी बातचीत स्वाभाविक लगे।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="talk modes,whisper,shout,private,direct,broadcast">
+                            <div class="icn">🗣️</div>
+                            <h3 class="mt-3 font-semibold">टॉक मोड <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                सामान्य नज़दीकी चैट के साथ टार्गेटेड, निजी-समूह, P2P-डायरेक्ट और एडमिन <strong>शाउट</strong> (बिना स्पेशियल ब्रॉडकास्ट) मोड।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="volume,mute,block,per-player,audio">
+                            <div class="icn">🔊</div>
+                            <h3 class="mt-3 font-semibold">हर प्लेयर का वॉल्यूम और म्यूट <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                किसी भी प्लेयर का वॉल्यूम अलग से बदलें या म्यूट करें; निजी ब्लॉक सूची किसी को पूरी तरह चुप कर देती है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="audiolink,audio-reactive,shaders,visuals,integration">
+                            <div class="icn">🎵</div>
+                            <h3 class="mt-3 font-semibold">AudioLink <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                शेडर्स के लिए ऑडियो-रिएक्टिव डेटा (AudioLink), जो डेस्कटॉप/VR मोड बदलने पर भी बना रहता है, रिएक्टिव दुनियाओं और अवतारों के लिए।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="steam audio,hrtf,spatial,occlusion,reflections,optional">
+                            <div class="icn">🌐</div>
+                            <h3 class="mt-3 font-semibold">Steam Audio <em class="status addon">ऐड-ऑन</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                जब कोई दुनिया या अवतार इसे चुनता है, तो उन्नत HRTF, ऑक्लूज़न और रिफ़्लेक्शन स्पेशियलाइज़ेशन के लिए Steam Audio साथ में आता है।
+                            </p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Avatars & Animation -->
+                <section id="avatars" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">अवतार और एनिमेशन</h2>
+                        <span class="badge">कोर</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="avatars,customization,sdk,upload">
+                            <div class="icn">🧩</div>
+                            <h3 class="mt-3 font-semibold">कस्टम अवतार <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                सरल <strong>बिल्ड</strong>, अपलोड हुक और लचीले अवतार SDK के साथ अपने ख़ुद के अवतार लाएँ।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="ik,animation,burst,full body">
+                            <div class="icn">🦵</div>
+                            <h3 class="mt-3 font-semibold">फ़ुल-बॉडी IK (Burst) <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Eerie Movement सॉल्वर Burst के साथ रीढ़, बाँहें और पैर चलाता है, जिसमें चेस्ट और हिप ट्रैकर, कोहनी और घुटने के ट्रैकर, कंधे उचकाना और कोहनी/घुटने की नरम सीमाएँ शामिल हैं।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="lip sync,visemes,openlipsync,onnx,neural,mpeg-4">
+                            <div class="icn">🗣️</div>
+                            <h3 class="mt-3 font-semibold">न्यूरल लिप सिंक <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                OpenLipSync एक <strong>ONNX न्यूरल नेटवर्क</strong> चलाकर आवाज़ से सीधे 15 MPEG-4 विज़ीम चलाता है, पूल किए गए इन्फ़रेंस के साथ जो बड़ी लॉबी तक स्केल होता है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="blink,facial,simulation,eyes,expressions">
+                            <div class="icn">😉</div>
+                            <h3 class="mt-3 font-semibold">ऑटो ब्लिंक और फ़ेशियल सिम <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                जीवंत चेहरों के लिए अपने आप पलक झपकना और चेहरे का सिमुलेशन, असली फ़ेस-ट्रैकिंग होने पर ओवरराइड के साथ।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="eyes,gaze,saccades,social,driver,eye tracking">
+                            <div class="icn">👀</div>
+                            <h3 class="mt-3 font-semibold">आई ड्राइवर और सोशल नज़र <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                सैकेड, स्मूद परस्यूट और शरीर-विज्ञान पर आधारित सोशल नज़र के साथ प्रोसीजरल आँखों की हरकत, असली आई-ट्रैकिंग इनपुट के लिए ओवरराइड के साथ।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="hands,fingers,animation,driver">
+                            <div class="icn">🤲</div>
+                            <h3 class="mt-3 font-semibold">हाथ/उँगली ड्राइवर <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                स्वाभाविक मौजूदगी के लिए हर उँगली के पोज़ और जेस्चर।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="secondary motion,physics,jiggle,jobs,burst">
+                            <div class="icn">🪗</div>
+                            <h3 class="mt-3 font-semibold">जिगल फ़िज़िक्स (इंटरैक्टिव) <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                इंटरैक्शन सपोर्ट के साथ Jobs-आधारित स्क्वैश-एंड-स्ट्रेच जिगल फ़िज़िक्स।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="animation,driver,avatars,blends,state">
+                            <div class="icn">🎛️</div>
+                            <h3 class="mt-3 font-semibold">एनिमेशन ड्राइवर <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                एक जैसे ब्लेंड और स्टेट के लिए केंद्रीकृत एनिमेशन ड्राइवर।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="foot,ik,locomotion,placement,terrain">
+                            <div class="icn">🦶</div>
+                            <h3 class="mt-3 font-semibold">फ़ुट प्लेसमेंट IK <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                स्वाभाविक मुद्रा और चाल के लिए ऊबड़-खाबड़ ज़मीन पर प्रोसीजरल पैर टिकाना।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="height,scale,calibration,proportions">
+                            <div class="icn">📐</div>
+                            <h3 class="mt-3 font-semibold">ऊँचाई और स्केल कैलिब्रेशन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                आपकी आँखों की ऊँचाई या बाँहों के फैलाव से अवतार की ऊँचाई और स्केल का अपने आप कैलिब्रेशन, ताकि आपका अवतार आपके असली शरीर के अनुपात से मेल खाए।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="full body tracking,fbt,trackers,calibration,constellation,steamvr">
+                            <div class="icn">🎯</div>
+                            <h3 class="mt-3 font-semibold">फ़ुल-बॉडी ट्रैकर कैलिब्रेशन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                SteamVR ट्रैकर और कॉन्स्टेलेशन सेटअप के लिए कई चरणों वाला गाइडेड कैलिब्रेशन, ट्रैकर पेयरिंग सहित। आपका कैलिब्रेशन सेशन के बीच याद रखा जाता है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="blendshapes,morphs,sync,expressions,network">
+                            <div class="icn">😶</div>
+                            <h3 class="mt-3 font-semibold">ब्लेंडशेप सिंक <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                नेटवर्क्ड ब्लेंडशेप, ताकि कस्टम एक्सप्रेशन और मॉर्फ सबको दिखें, बैंडविड्थ के लिए पैक्ड एन्कोडिंग के साथ।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="motion recording,mocap,playback,capture,tooling">
+                            <div class="icn">🎥</div>
+                            <h3 class="mt-3 font-semibold">मोशन रिकॉर्डिंग <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                लोकल अवतार का पोज़, रूट मोशन और अतिरिक्त हड्डियाँ हर फ़्रेम डिस्क पर रिकॉर्ड करें, फिर रिकॉर्डिंग को ह्यूमनॉइड AnimationClip में बदलें।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="face tracking,eye tracking,comms,arkit,unified expressions,osc,hvr">
+                            <div class="icn">😀</div>
+                            <h3 class="mt-3 font-semibold">फ़ेस और आई ट्रैकिंग Comms <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                HVR Comms आँख और फ़ेस-ट्रैकिंग डेटा (ARKit / Unified Expressions) को अवतार प्रोटोकॉल के ज़रिए दूसरे प्लेयर्स तक पहुँचाता है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="webcam,mediapipe,tracking,face,body,hands,gaze,blendshapes">
+                            <div class="icn">📷</div>
+                            <h3 class="mt-3 font-semibold">वेबकैम फ़ेस और बॉडी ट्रैकिंग <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                MediaPipe-आधारित वेबकैम ट्रैकिंग सिर, शरीर, हाथ और उँगलियों का पोज़, नज़र और ARKit-शैली के ब्लेंडशेप सिंथेटिक ट्रैकर के रूप में देती है (MediaPipe प्लगइन ज़रूरी)।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="avatars,ui,pedestals,selector,showcase">
+                            <div class="icn">🗿</div>
+                            <h3 class="mt-3 font-semibold">अवतार पेडेस्टल <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                अवतार दिखाने और चुनने के लिए इंटरैक्टिव पेडेस्टल, स्पॉन/प्रीव्यू सपोर्ट के साथ।
+                            </p>
+                        </li>
+                        <li class="card" data-status="wip" data-tags="vrm,gltf,glb,avatars,import,license,url">
+                            <div class="icn">📦</div>
+                            <h3 class="mt-3 font-semibold">VRM और glTF अवतार <em class="status wip">प्रगति पर</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                VRM और glTF अवतार सीधे फ़ाइल ड्रॉप या डायरेक्ट URL से पहनें, और सर्वर वह फ़ाइल दूसरे प्लेयर्स तक पहुँचाता है। प्रतिबंधित VRM लाइसेंस पहनने से पहले दिखाए जाते हैं।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="fingers,grasp,pose override,hands,props,api">
+                            <div class="icn">✊</div>
+                            <h3 class="mt-3 font-semibold">उँगली ओवरराइड और पकड़ <em class="status wip">प्रगति पर</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                स्क्रिप्ट एक-एक उँगली या एक-एक जोड़ के हिसाब से उँगलियों के पोज़ ओवरराइड कर सकती हैं, और एक ग्रैस्प सॉल्वर उँगलियों को पकड़े गए प्रॉप्स और सतहों के चारों ओर लपेटता है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="constraints,aim,look-at,parent,damped,chains,burst">
+                            <div class="icn">🔗</div>
+                            <h3 class="mt-3 font-semibold">कंस्ट्रेंट सॉल्वर <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                SDK के पोज़िशन, रोटेशन, स्केल, पैरेंट, एम, लुक-एट और डैम्प्ड कंस्ट्रेंट के लिए एक Burst सॉल्वर, साथ में कंस्ट्रेंट चेन।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="authored motion,procedural,oscillation,spin,animation,burst">
+                            <div class="icn">🌀</div>
+                            <h3 class="mt-3 font-semibold">ऑथर्ड मोशन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                अवतारों और प्रॉप्स पर क्रिएटर की बनाई प्रोसीजरल हरकत (दोलन, घुमाव, चेन), Burst जॉब सिस्टम से एनिमेट।
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Interaction & Movement -->
+                <section id="interaction" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">इंटरैक्शन और मूवमेंट</h2>
+                        <span class="badge">गेमप्ले</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="wip" data-tags="locomotion,walk,fly,no-clip,movement,crouch">
+                            <div class="icn">🚶</div>
+                            <h3 class="mt-3 font-semibold">लोकोमोशन मोड <em class="status wip">प्रगति पर</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                सहज बदलाव के साथ चलना, उड़ना और नो-क्लिप मूवमेंट, साथ ही झुकने/मुद्रा की ब्लेंडिंग।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="controller,character,movement,responsive">
+                            <div class="icn">🏃</div>
+                            <h3 class="mt-3 font-semibold">तेज़ कैरेक्टर कंट्रोलर <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                सोशल VR और भीड़ वाले सेशन के लिए ट्यून की गई फुर्तीली मूवमेंट।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="pickup,grab,physics,joints,constraints,interactables">
+                            <div class="icn">✋</div>
+                            <h3 class="mt-3 font-semibold">फ़िज़िक्स पिकअप और पकड़ना <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                फ़िज़िक्स जॉइंट, पैरेंट कंस्ट्रेंट और हाइलाइट फ़ीडबैक के साथ प्रॉप्स पकड़ें, फेंकें और घुमाएँ। डेस्कटॉप पर Shift + माउस व्हील पकड़े गए प्रॉप का साइज़ बदलता है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="seat,sitting,networked,pose">
+                            <div class="icn">🪑</div>
+                            <h3 class="mt-3 font-semibold">सीटें और बैठना <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                नेटवर्क्ड, सिंक किए गए पोज़ के साथ इंटरैक्टिव सीटों पर बैठें।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="snap,knob,lever,switch,detent,interactables,controls">
+                            <div class="icn">🎚️</div>
+                            <h3 class="mt-3 font-semibold">स्नैप कंट्रोल <em class="status addon">ऐड-ऑन</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                घुमाने वाले नॉब, लीवर और स्विच जो तय पोज़िशन पर स्नैप होते हैं और हर पोज़िशन पर इवेंट चलाते हैं: पकड़कर, लेज़र से या डेस्कटॉप इनपुट से।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="vehicles,physics,driving,seats,wheels,thrusters,networked">
+                            <div class="icn">🚗</div>
+                            <h3 class="mt-3 font-semibold">वाहन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                सीटों, पहियों/थ्रस्टर, इंजन ऑडियो और नेटवर्क्ड रेप्लिकेशन के साथ सामान्य उपयोग वाला, फ़िज़िक्स-आधारित वाहन सिस्टम।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="camera,photo,depth of field,360,stereo,pip,streaming">
+                            <div class="icn">📸</div>
+                            <h3 class="mt-3 font-semibold">हाथ में पकड़ने वाला कैमरा <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                दुनिया के अंदर पकड़ा जा सकने वाला कैमरा, PNG/EXR/360° कैप्चर, डेप्थ-ऑफ़-फ़ील्ड, हर कैमरे के लिए पोस्ट-प्रोसेसिंग और रेंडर पास के साथ, और Spout (Windows), Syphon (macOS) और v4l2loopback (Linux) पर लाइव वीडियो आउटपुट।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="prop,game,pool,billiards">
+                            <div class="icn">🎱</div>
+                            <h3 class="mt-3 font-semibold">पूल टेबल (पोर्ट किया गया) <em class="status addon">ऐड-ऑन</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                एक पूरी मल्टीप्लेयर बिलियर्ड्स टेबल, सोशल हब और डेमो के लिए बढ़िया।
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="images,gif,drag and drop,pickup,png,jpeg">
+                            <div class="icn">🖼️</div>
+                            <h3 class="mt-3 font-semibold">इमेज पिकअप <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                विंडो पर PNG, JPEG या GIF छोड़ें और एक नेटवर्क्ड इमेज स्पॉन करें जिसे आप पकड़ सकें। एनिमेटेड GIF सबके लिए एक साथ चलते हैं, और इमेज का डेटा कभी सर्वर पर सेव नहीं होता।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="trackers,props,bind,steamvr,openxr,pickup">
+                            <div class="icn">📍</div>
+                            <h3 class="mt-3 font-semibold">ट्रैकर से बँधे प्रॉप्स <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                SteamVR या OpenXR ट्रैकर को किसी स्पॉन किए गए प्रॉप से बाँधें, और उसका पोज़ हर फ़्रेम प्रॉप को चलाता है, दूसरे प्लेयर्स तक स्ट्रीम होकर।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="accessibility,one handed,controller,input">
+                            <div class="icn">🖐️</div>
+                            <h3 class="mt-3 font-semibold">एक-हाथ मोड <em class="status wip">प्रगति पर</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                एक ही कंट्रोलर से खेलें। एक-हाथ मोड अपने आप हाथ चुनता है, या उसे बाएँ या दाएँ पर सेट किया जा सकता है।
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Social & UI -->
+                <section id="social" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">सोशल और UI</h2>
+                        <span class="badge">सोशल</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="nameplates,chat bubble,typing,speaking,ui">
+                            <div class="icn">🏷️</div>
+                            <h3 class="mt-3 font-semibold">नेमप्लेट <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                हर अवतार के ऊपर बोलने का संकेत, चैट बबल और टाइपिंग स्टेटस वाले 3D नेमप्लेट, बड़ी लॉबी के लिए बेक और बाँटकर प्रोसेस किए गए।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="text chat,messages,typing,history,communication">
+                            <div class="icn">💬</div>
+                            <h3 class="mt-3 font-semibold">टेक्स्ट चैट <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                टाइपिंग संकेत और हिस्ट्री के साथ नेटवर्क्ड टेक्स्ट चैट।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="keyboard,virtual,text input,vr,layouts,mobile">
+                            <div class="icn">⌨️</div>
+                            <h3 class="mt-3 font-semibold">वर्चुअल कीबोर्ड <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                VR में टेक्स्ट लिखने के लिए दुनिया के अंदर कीबोर्ड, कस्टम लेआउट के साथ; डेस्कटॉप और मोबाइल के हार्डवेयर कीबोर्ड भी सपोर्टेड हैं।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="player list,users,roster,mute,interact">
+                            <div class="icn">👥</div>
+                            <h3 class="mt-3 font-semibold">प्लेयर सूची <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                इंस्टेंस में सभी को देखें और उन पर कार्रवाई करें: म्यूट करें, वॉल्यूम सेट करें या ब्लॉक करें।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="mute,block,moderation,temp-block,safety">
+                            <div class="icn">🔕</div>
+                            <h3 class="mt-3 font-semibold">म्यूट, ब्लॉक और मॉडरेशन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                हर प्लेयर का म्यूट/वॉल्यूम, निजी ब्लॉक सूची, और मॉडरेटर के अस्थायी ब्लॉक कंट्रोल।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="notifications,toast,alerts,join,leave">
+                            <div class="icn">🔔</div>
+                            <h3 class="mt-3 font-semibold">सूचनाएँ <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                जुड़ने, जाने, डाउनलोड और सिस्टम इवेंट के लिए ऐप के अंदर सूचना केंद्र।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="settings,ux,players,live-apply">
+                            <div class="icn">⚙️</div>
+                            <h3 class="mt-3 font-semibold">आसान सेटिंग्स सिस्टम <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                समझदार डिफ़ॉल्ट वाली, प्लेयर के लिए आसान सेटिंग्स जो बदलते ही तुरंत लागू होती हैं।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="localization,language,cjk,font fallback,i18n,accessibility">
+                            <div class="icn">🌍</div>
+                            <h3 class="mt-3 font-semibold">लोकलाइज़ेशन और फ़ॉन्ट फ़ॉलबैक <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                जापानी, चीनी और कोरियाई टेक्स्ट के लिए अपने आप CJK फ़ॉन्ट फ़ॉलबैक के साथ बिल्ट-इन UI लोकलाइज़ेशन।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="url,deep link,prompt,safety,web">
+                            <div class="icn">🔗</div>
+                            <h3 class="mt-3 font-semibold">डीप लिंक / URL प्रॉम्प्ट <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                बाहरी URL और डीप लिंक खोलने से पहले दुनिया के अंदर सुरक्षित प्रॉम्प्ट।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="ui,programmatic,code,api,panels">
+                            <div class="icn">🔧</div>
+                            <h3 class="mt-3 font-semibold">प्रोग्रामैटिक UI <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                पूरी तरह कस्टम इंटरफ़ेस के लिए कोड से दुनिया के अंदर UI बनाएँ और चलाएँ।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="ui,panel,spawner,system">
+                            <div class="icn">🪟</div>
+                            <h3 class="mt-3 font-semibold">पैनल UI सिस्टम <em class="status wip">प्रगति पर</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                पैनल स्पॉन करें और दुनिया के अंदर UI वर्कफ़्लो संभालें।
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="sharing,content share,portals,links,folders,settings,orbs">
+                            <div class="icn">🔮</div>
+                            <h3 class="mt-3 font-semibold">कंटेंट शेयरिंग <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                अवतार, प्रॉप्स, लिंक, टेक्स्ट, लाइब्रेरी फ़ोल्डर, सेटिंग्स और वर्ल्ड पोर्टल अपने आसपास के लोगों को शेयर करने लायक ऑर्ब के रूप में दें।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="favourites,favorites,settings,quick access">
+                            <div class="icn">⭐</div>
+                            <h3 class="mt-3 font-semibold">पसंदीदा <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                जो सेटिंग्स आप सबसे ज़्यादा बदलते हैं, उन्हें पिन करें ताकि वे बस एक टैप दूर रहें।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="servers,directory,connect,host,panel,optional">
+                            <div class="icn">🗂️</div>
+                            <h3 class="mt-3 font-semibold">सर्वर पैनल <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                कनेक्ट और होस्ट कंट्रोल वाली सर्वर डायरेक्टरी। यह एक वैकल्पिक पैकेज है, इसलिए कोई ऐप इसके बिना भी आ सकता है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="freehand,radial,hand menu,props,api">
+                            <div class="icn">🌸</div>
+                            <h3 class="mt-3 font-semibold">फ़्रीहैंड मेनू <em class="status wip">प्रगति पर</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                एक गोलाकार हैंड मेनू, एक डायरेक्ट-कॉल API के साथ जिससे प्रॉप्स अपनी एंट्री जोड़ सकते हैं।
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Worlds & Creator Tools -->
+                <section id="worlds" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">दुनियाएँ और क्रिएटर टूल</h2>
+                        <span class="badge">क्रिएटर</span>
+                    </header>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="sdk,worlds,props,avatars,developers">
+                            <div class="icn">🧰</div>
+                            <h3 class="mt-3 font-semibold">अवतार, दुनिया और प्रॉप्स के लिए SDK <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">सैंपल, कंपोनेंट और हुक के साथ BasisVR को आगे बढ़ाएँ।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="mirrors,debug,avatars">
+                            <div class="icn">🪞</div>
+                            <h3 class="mt-3 font-semibold">मिरर <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">सेटअप, डिबगिंग और सोशल स्पेस के लिए कॉन्फ़िगर करने योग्य मिरर।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="gizmos,scene,tools,debug">
+                            <div class="icn">🧭</div>
+                            <h3 class="mt-3 font-semibold">वर्ल्ड-स्पेस गिज़्मो <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">तेज़ बदलावों के लिए वर्ल्ड स्पेस में सीधे ट्रांसफ़ॉर्म गिज़्मो और डिबग प्रिमिटिव।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="bundles,build,content,loading">
+                            <div class="icn">📦</div>
+                            <h3 class="mt-3 font-semibold">बंडल मैनेजमेंट <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">कंटेंट बंडलों को व्यवस्थित, पैकेज और लोड/अनलोड करें।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="video,media player,rtsp,rtmp,hardware decode,streaming">
+                            <div class="icn">🎬</div>
+                            <h3 class="mt-3 font-semibold">मीडिया प्लेयर <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                लाइव और ऑन-डिमांड वीडियो और ऑडियो। एक Rust इंजन प्लेटफ़ॉर्म के हार्डवेयर डिकोडर पर सीधे GPU टेक्सचर में डिकोड करता है, हर स्पीकर का अलग ऑडियो, कैप्शन और सबटाइटल, प्लेलिस्ट और देर से जुड़ने वालों के लिए सिंक के साथ। फ़िलहाल Windows, Android और Linux पर। एक वैकल्पिक yt-dlp ऐड-ऑन पेज URL को स्ट्रीम में बदलता है।
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="cilbox,sandbox,scripting,security,cil,untrusted">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold">सैंडबॉक्स्ड स्क्रिप्टिंग (CILBox) <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                एक CIL (C#) इंटरप्रेटर सैंडबॉक्स अविश्वसनीय दुनिया/अवतार/प्रॉप स्क्रिप्ट को व्हाइटलिस्ट किए गए API के पीछे चलाता है, ताकि कम्युनिटी कंटेंट सुरक्षित रूप से लॉजिक ला सके। शिम इनपुट, हैप्टिक्स, ऑडियो, नेटवर्किंग, सेव, मेनू, कंप्यूट शेडर, रेंडरर रेकास्ट और बहुत कुछ कवर करते हैं, और एक बिल्ट-इन प्रोफ़ाइलर दिखाता है कि हर स्क्रिप्ट की लागत कितनी है।
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="console,debug,tools,diagnostics">
+                            <div class="icn">🖥️</div>
+                            <h3 class="mt-3 font-semibold">कस्टम कंसोल डिस्प्ले <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ऐप के अंदर डायग्नोस्टिक्स और डेवलपर टूलिंग।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="audiolink,audio-reactive,worlds,shaders">
+                            <div class="icn">🎆</div>
+                            <h3 class="mt-3 font-semibold">ऑडियो-रिएक्टिव दुनियाएँ <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">AudioLink इंटीग्रेशन से दुनिया और अवतार के शेडर संगीत और आवाज़ पर प्रतिक्रिया देते हैं।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="screen share,desktop,window,h.264,streaming,audio">
+                            <div class="icn">🖥️</div>
+                            <h3 class="mt-3 font-semibold">स्क्रीन शेयर <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                किसी डिस्प्ले या विंडो को उसकी आवाज़ के साथ दुनिया की किसी स्क्रीन पर शेयर करें। फ़्रेम हार्डवेयर H.264 से एन्कोड होते हैं और सिर्फ़ उन प्लेयर्स को भेजे जाते हैं जो स्क्रीन देख रहे हैं।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="capture,blender,recording,machinima,export,animation">
+                            <div class="icn">🎬</div>
+                            <h3 class="mt-3 font-semibold">सीन कैप्चर से Blender <em class="status wip">प्रगति पर</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                एक सीन रिकॉर्ड करें (हर अवतार की हड्डियाँ, ब्लेंड शेप, आँखें और जिगल, दुनिया और प्रॉप्स उनके मटीरियल, लाइट, कैमरा और माइक ऑडियो के साथ) और साथ आने वाले इम्पोर्टर से उसे Blender 4.2+ में फिर से बनाएँ।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="inspector,hierarchy,debug,tools,read only">
+                            <div class="icn">🔍</div>
+                            <h3 class="mt-3 font-semibold">Basis Inspector <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                एक बिल्ट-इन प्रॉप जो चल रहे सीन को Unity के hierarchy और inspector की तरह दिखाता है। हर लोड किए गए सीन को ब्राउज़ करें और कंपोनेंट की वैल्यू लाइव पढ़ें। यह सिर्फ़ पढ़ने के लिए है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="creator guide,editor,docs,onboarding,sdk">
+                            <div class="icn">📘</div>
+                            <h3 class="mt-3 font-semibold">क्रिएटर गाइड <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                एडिटर के अंदर एक गाइड जो क्रिएटर्स को अवतार, दुनिया और प्रॉप्स सेट अप करने और बिल्ड करने में क़दम-दर-क़दम ले जाती है।
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Devices -->
+                <section id="devices" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">डिवाइस</h2>
+                        <span class="badge">रनटाइम</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="runtime,vr,desktop,hot swap,mode switch,on-the-fly">
+                            <div class="icn">🔥</div>
+                            <h3 class="mt-3 font-semibold">रनटाइम हॉट-स्विचिंग <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                बिना रीस्टार्ट किए डेस्कटॉप और VR के बीच तुरंत स्विच करें।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="steamvr,openvr,pcvr,integration">
+                            <div class="icn">🕹️</div>
+                            <h3 class="mt-3 font-semibold">SteamVR / OpenVR <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                PCVR डिवाइस और रनटाइम सपोर्टेड।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="openxr,standard,integration">
+                            <div class="icn">🧩</div>
+                            <h3 class="mt-3 font-semibold">OpenXR <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                व्यापक डिवाइस संगतता के लिए आधुनिक XR मानक।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="android,standalone,builds,quest">
+                            <div class="icn">🤖</div>
+                            <h3 class="mt-3 font-semibold">Android / स्टैंडअलोन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Quest जैसे मोबाइल/स्टैंडअलोन हेडसेट के लिए स्टैंडअलोन बिल्ड पाइपलाइन।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="windows,linux,desktop,cross-platform">
+                            <div class="icn">🐧</div>
+                            <h3 class="mt-3 font-semibold">Windows और Linux डेस्कटॉप <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                डेस्कटॉप क्लाइंट Windows और Linux दोनों के लिए बनते हैं।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="devices,management,enumeration,status,drivers,controls">
+                            <div class="icn">🧰</div>
+                            <h3 class="mt-3 font-semibold">डिवाइस मैनेजमेंट सिस्टम <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                OS जैसा डिवाइस मैनेजमेंट: हार्डवेयर की सूची बनाएँ, चालू/बंद करें, और हर डिवाइस के लिए कंट्रोल मैपिंग लागू करें।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="trackers,steamvr,full body,pucks,visual,models">
+                            <div class="icn">🎯</div>
+                            <h3 class="mt-3 font-semibold">फ़ुल-बॉडी ट्रैकर <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                विज़ुअल ट्रैकर मॉडल के साथ SteamVR ट्रैकर सपोर्ट, और पक मौजूद न होने पर फ़ॉलबैक डिस्प्ले।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="addon" data-tags="facetracking,eye tracking,addons,hardware">
+                            <div class="icn">👁️</div>
+                            <h3 class="mt-3 font-semibold">फ़ेस और आई ट्रैकिंग (थर्ड-पार्टी) <em class="status addon">ऐड-ऑन</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                अवतार ड्राइवर स्टैक द्वारा सपोर्टेड हार्डवेयर फ़ेस/आई-ट्रैकिंग इंटीग्रेशन।
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="meta,quest,body tracking,full body,openxr,no trackers">
+                            <div class="icn">🧍</div>
+                            <h3 class="mt-3 font-semibold">Meta बॉडी ट्रैकिंग <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Quest हेडसेट Meta की OpenXR बॉडी ट्रैकिंग से पूरा शरीर चलाते हैं, बिना किसी फ़िज़िकल ट्रैकर के। स्टैंडअलोन और Link दोनों पर काम करता है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="slimevr,solarxr,trackers,measurements,calibration">
+                            <div class="icn">🦴</div>
+                            <h3 class="mt-3 font-semibold">SlimeVR इंटीग्रेशन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                चल रहे SlimeVR सर्वर से आपके शरीर का माप पढ़ता है, ताकि आँखों की ऊँचाई, बाँहों का फैलाव और अनुपात बिना मैनुअल ऊँचाई कैलिब्रेशन के लागू हो जाएँ। ट्रैकर स्टेटस और बैटरी लेवल भी साथ आते हैं।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="wip" data-tags="web,webxr,webgpu,browser,player">
+                            <div class="icn">🌍</div>
+                            <h3 class="mt-3 font-semibold">वेब प्लेयर और WebXR <em class="status wip">प्रगति पर</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                Basis का ब्राउज़र बिल्ड, WebXR और WebGPU के ज़रिए इमर्सिव VR के साथ।
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Rendering & Compatibility -->
+                <section id="rendering" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">रेंडरिंग और संगतता</h2>
+                        <span class="badge">ग्राफ़िक्स</span>
+                    </header>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="urp,rendering,graphics,pipeline">
+                            <div class="icn">🎨</div>
+                            <h3 class="mt-3 font-semibold">बिल्ट-इन URP <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">VR के लिए ट्यून की गई Unity की Universal Render Pipeline के साथ आता है।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="render pipeline,swap,customization,hdrp,built-in rp">
+                            <div class="icn">🔀</div>
+                            <h3 class="mt-3 font-semibold">बदली जा सकने वाली रेंडर पाइपलाइन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                थोड़ा काम लगता है, लेकिन API को HDRP या Built-in RP में बदलने के बाद सब ठीक बैठ जाना चाहिए।
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="fog,volumetric,urp,lighting,shadows,cookies">
+                            <div class="icn">🌫️</div>
+                            <h3 class="mt-3 font-semibold">वॉल्यूमेट्रिक फ़ॉग <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">हर लाइट के स्कैटरिंग, शैडो और कुकी के साथ URP वॉल्यूमेट्रिक फ़ॉग; Unity 6 पर render-graph के लिए तैयार।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="shaders,prewarm,fallback,hitches,materials">
+                            <div class="icn">🎛️</div>
+                            <h3 class="mt-3 font-semibold">शेडर प्रीवॉर्म और फ़ॉलबैक <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">वैकल्पिक शेडर प्रीवॉर्मिंग दुनिया के अंदर अटकाव कम करती है; फ़ॉलबैक सुधार रेंडर-API बदलने पर भी मटीरियल को सही रखता है।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="unity,versions,compatibility,bleeding edge,lts">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold">नवीनतम वर्ज़न के लिए तैयार <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">नवीनतम Unity रिलीज़ के साथ चलने के लिए डिज़ाइन किया गया, जबकि <strong>पुराने वर्ज़न भी ज़्यादातर सपोर्टेड हैं</strong> (Unity 6.4 पर केंद्रित)।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="performance,efficiency,burst,jobs,optimization">
+                            <div class="icn">🧠</div>
+                            <h3 class="mt-3 font-semibold">दक्षता-प्रथम सिस्टम <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">हम हर जगह बेहद कुशल सिस्टम को प्राथमिकता देते हैं: प्रोफ़ाइलिंग पर आधारित, Burst-सक्षम और कॉन्करेंसी का ध्यान रखने वाले।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="urp,vr,renderer,performance,bug fixes,custom pipeline">
+                            <div class="icn">🥽</div>
+                            <h3 class="mt-3 font-semibold">VR के लिए ऑप्टिमाइज़्ड URP रेंडरर <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                हमने रेंडरर को VR के लिए ऑप्टिमाइज़ किया है।
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="validation,upgrade guides,compatibility docs">
+                            <div class="icn">📚</div>
+                            <h3 class="mt-3 font-semibold">वर्ज़न संगतता गाइड <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300"><a href="https://github.com/BasisVR/Basis/blob/developer/UPGRADING.md" target="_blank" rel="noopener" class="underline hover:text-brand">UPGRADING.md</a> में Basis को Unity वर्ज़न के बीच ले जाना, URP फ़ोर्क मर्ज और जानी-पहचानी मुश्किलें शामिल हैं।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="global illumination,gi,radiance cascades,ray tracing,path tracing,bounce light">
+                            <div class="icn">💡</div>
+                            <h3 class="mt-3 font-semibold">रियल-टाइम ग्लोबल इल्युमिनेशन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                बिना लाइटमैप बेक के बाउंस लाइट, स्क्रीन स्पेस, radiance cascades या रे ट्रेस्ड मोड में, एक ही डिनॉइज़र साझा करते हुए। एक पाथ-ट्रेस्ड मोड Unity के बाहर अलग प्रोसेस में चलता है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="rtao,ambient occlusion,ray tracing,gtao,specular occlusion">
+                            <div class="icn">🌑</div>
+                            <h3 class="mt-3 font-semibold">रे ट्रेस्ड एम्बिएंट ऑक्लूज़न <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                सीन एक्सेलरेशन स्ट्रक्चर पर रे ट्रेस्ड AO, टेम्पोरल डिनॉइज़िंग के साथ और दोनों VR आँखों के लिए एक ही डिस्पैच।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="reflections,ssr,ray traced reflections,specular">
+                            <div class="icn">🪞</div>
+                            <h3 class="mt-3 font-semibold">स्क्रीन-स्पेस और रे ट्रेस्ड रिफ़्लेक्शन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                स्क्रीन-स्पेस और रे ट्रेस्ड रिफ़्लेक्शन जो ग्लोबल इल्युमिनेशन वाले ही डिनॉइज़र से होकर चलते हैं।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="upscaling,dlss,fsr,fsr 2,fsr 3,fsr 4,temporal">
+                            <div class="icn">🔼</div>
+                            <h3 class="mt-3 font-semibold">DLSS और FSR अपस्केलिंग <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                DLSS और FSR 2, 3 और 4 के साथ टेम्पोरल अपस्केलिंग।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="vrs,variable rate shading,foveated rendering,dx11,dx12,vulkan">
+                            <div class="icn">🎯</div>
+                            <h3 class="mt-3 font-semibold">फ़ोवियेटेड रेंडरिंग (VRS) <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                वेरिएबल रेट शेडिंग आपकी नज़र के किनारों में शेडिंग की लागत घटाती है, DX11 पर भी और नए API पर भी।
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Performance & Safety -->
+                <section id="performance" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">परफ़ॉर्मेंस और सुरक्षा</h2>
+                        <span class="badge">रफ़्तार</span>
+                    </header>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="performance,burst,multithreaded,optimizations,jobs">
+                            <div class="icn">⚡</div>
+                            <h3 class="mt-3 font-semibold">इंजन ऑप्टिमाइज़ेशन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ज़्यादा प्लेयर्स के लिए हॉट पाथ Burst और पैरलल पैटर्न से दोबारा लिखे गए।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="safety,performance limits,polys,bones,materials,content police">
+                            <div class="icn">🛡️</div>
+                            <h3 class="mt-3 font-semibold">अवतार परफ़ॉर्मेंस सीमाएँ <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">पॉली, हड्डियों, मटीरियल, लाइट, पार्टिकल, कोलाइडर और जिगल रिग पर क्लाइंट-साइड हार्ड-ब्लॉक (लोड से पहले) और सॉफ़्ट-ट्रिम (लोड के बाद) सीमाएँ।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="lod,distance,reduction,optimization,scaling">
+                            <div class="icn">📉</div>
+                            <h3 class="mt-3 font-semibold">दूरी के हिसाब से कटौती <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">दूर के अवतारों और ऑब्जेक्ट्स के लिए क्वालिटी और अपडेट रेट में अपने आप कटौती।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="compression,quantization,blendshape packing,bandwidth">
+                            <div class="icn">🗜️</div>
+                            <h3 class="mt-3 font-semibold">अवतार स्टेट कम्प्रेशन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">क्वांटाइज़्ड ट्रांसफ़ॉर्म और पैक्ड ब्लेंडशेप बड़े पैमाने पर हर अवतार की बैंडविड्थ घटाते हैं।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="profiler,monitoring,network,diagnostics,in-app">
+                            <div class="icn">📈</div>
+                            <h3 class="mt-3 font-semibold">ऐप के अंदर प्रोफ़ाइलर <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">लाइव परफ़ॉर्मेंस जानकारी के लिए बिल्ट-इन प्रोफ़ाइलर मॉड्यूल (नेटवर्क, इवेंट ड्राइवर, डायरेक्ट कनेक्शन)।</p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="tests,ci,automation,performance,regressions">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold">साप्ताहिक टेस्ट <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">साप्ताहिक टेस्ट नए फ़ीचर्स जाँचते हैं और परफ़ॉर्मेंस परखते हैं, ताकि LTS तक पहुँचने से पहले रिग्रेशन पकड़े जा सकें।</p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Build & Pipeline -->
+                <section id="build" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">बिल्ड और पाइपलाइन</h2>
+                        <span class="badge">क्रिएटर</span>
+                    </header>
+
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="available" data-tags="upload,build,pipeline">
+                            <div class="icn">🚀</div>
+                            <h3 class="mt-3 font-semibold">अपलोड और बिल्ड प्रक्रिया <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                क्रिएटर्स के लिए सीधे-सादे कंटेंट बिल्ड।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="build,stats,analysis,assets,size">
+                            <div class="icn">📊</div>
+                            <h3 class="mt-3 font-semibold">बिल्ड साइज़ और एसेट आँकड़े <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                भारी फ़ाइलें पहचानने और अपना बंडल छोटा करने के लिए हर एसेट के ब्योरे के साथ बिल्ड फ़ाइलों का साइज़ देखें।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="validation,avatars,scenes,props,errors,pre-build">
+                            <div class="icn">✅</div>
+                            <h3 class="mt-3 font-semibold">कंटेंट वैलिडेटर <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                अवतार, सीन और प्रॉप्स के लिए बिल्ड से पहले की जाँच, अपलोड से पहले ही गलतियाँ पकड़ लेती है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="addressables,dependencies,groups,bundles,memory">
+                            <div class="icn">🗂️</div>
+                            <h3 class="mt-3 font-semibold">Addressable डिपेंडेंसी टूल <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                छोटे, अलग-थलग बंडलों के लिए एसेट समूह व्यवस्थित करने और डिपेंडेंसी की रिपोर्ट देने वाले एडिटर टूल।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="ndmf,non-destructive,avatar,build hook,interop">
+                            <div class="icn">🧱</div>
+                            <h3 class="mt-3 font-semibold">NDMF अवतार पाइपलाइन <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                आसान इंटरऑप के लिए अपने आप विज़ीम/आँख मैपिंग के साथ एक नॉन-डिस्ट्रक्टिव अवतार बिल्ड हुक (NDMF), जो NDMF इंस्टॉल होने पर सक्रिय होता है।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="security,password,bundles,encryption">
+                            <div class="icn">🔒</div>
+                            <h3 class="mt-3 font-semibold">पासवर्ड-सुरक्षित बंडल <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                रिलीज़ से पहले के कंटेंट की सुरक्षा के लिए बंडल-स्तर के पासवर्ड से बिल्ड तक पहुँच नियंत्रित करें (कैश हर पासवर्ड के हिसाब से अलग रहता है)।
+                            </p>
+                        </li>
+
+                        <li class="card" data-status="available" data-tags="bee,basis,encryption,range requests,assets">
+                            <div class="icn">🐝</div>
+                            <h3 class="mt-3 font-semibold">BEE फ़ाइल सपोर्ट (.bee) <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                रेंज रिक्वेस्ट सपोर्ट के साथ Basis Encrypted Extension।
+                            </p>
+                        </li>
+                        <li class="card" data-status="available" data-tags="packages,registry,shaders,transports,community,install">
+                            <div class="icn">📚</div>
+                            <h3 class="mt-3 font-semibold">पैकेज रजिस्ट्री <em class="status available">उपलब्ध</em></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                                वैकल्पिक और कम्युनिटी पैकेज (शेडर, ट्रांसपोर्ट, लाइटिंग, कन्वर्टर) Basis <a href="/hi/packages" class="underline hover:text-brand">पैकेज रजिस्ट्री</a> से इंस्टॉल होते हैं।
+                            </p>
+                        </li>
+
+                    </ul>
+                </section>
+
+                <!-- Third-Party & Open Source -->
+                <section id="thirdparty" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">थर्ड-पार्टी और ओपन सोर्स</h2>
+                        <span class="badge">श्रेय</span>
+                    </header>
+                    <p class="mt-3 text-sm text-gray-600 dark:text-gray-300">
+                        Basis बेहतरीन ओपन-सोर्स काम के कंधों पर खड़ा है। ये वे थर्ड-पार्टी पैकेज हैं जिन्हें हम साथ में देते हैं और जिन पर हम बनाते हैं, सभी उदार लाइसेंस (MIT, Apache-2.0 या BSD) के तहत। Unity के अपने पैकेज (URP, OpenXR) भी इस्तेमाल होते हैं, और ऐप के अंदर <strong>थर्ड-पार्टी लाइसेंस</strong> पैनल में पूरे टेक्स्ट मौजूद हैं।
+                    </p>
+                    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <li class="card" data-status="thirdparty" data-tags="opus,voice,codec,audio,avionblock,bsd,mit">
+                            <div class="icn">🎙️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/AvionBlock/OpusSharp" target="_blank" rel="noopener" class="hover:text-brand">OpusSharp</a> <span class="badge">BSD / MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">रियल-टाइम वॉइस चैट के पीछे Opus वॉइस कोडेक बाइंडिंग। <span class="text-gray-400 dark:text-gray-500">AvionBlock द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="rnnoise,noise suppression,denoise,audio,mit">
+                            <div class="icn">🔇</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/Yellow-Dog-Man/RNNoise.Net" target="_blank" rel="noopener" class="hover:text-brand">RNNoise.Net</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">न्यूरल माइक्रोफ़ोन नॉइज़ सप्रेशन। <span class="text-gray-400 dark:text-gray-500">Yellow-Dog-Man · xiph</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="steam audio,spatial,hrtf,audio,valve,apache">
+                            <div class="icn">🔊</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/steam-audio" target="_blank" rel="noopener" class="hover:text-brand">Steam Audio</a> <span class="badge">Apache-2.0</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">ऑक्लूज़न और रिफ़्लेक्शन के साथ HRTF स्पेशियल ऑडियो। <span class="text-gray-400 dark:text-gray-500">Valve द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="audiolink,audio-reactive,shaders,mit,llealloo">
+                            <div class="icn">🎵</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://audiolink.dev/" target="_blank" rel="noopener" class="hover:text-brand">AudioLink</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">शेडर और इफ़ेक्ट के लिए ऑडियो-रिएक्टिव डेटा। <span class="text-gray-400 dark:text-gray-500">llealloo द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="steamvr,pcvr,xr,valve,bsd">
+                            <div class="icn">🕹️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/steamvr_unity_plugin" target="_blank" rel="noopener" class="hover:text-brand">SteamVR</a> <span class="badge">BSD-3-Clause</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">SteamVR रनटाइम और इनपुट (Basis के लिए छोटा किया गया)। <span class="text-gray-400 dark:text-gray-500">Valve द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="openvr,xr,plugin,rendering,valve,bsd">
+                            <div class="icn">🥽</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ValveSoftware/unity-xr-plugin" target="_blank" rel="noopener" class="hover:text-brand">OpenVR XR Plugin</a> <span class="badge">BSD-3-Clause</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Unity XR में OpenVR डिवाइस के लिए रेंडरिंग सपोर्ट। <span class="text-gray-400 dark:text-gray-500">Valve द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="jiggle,physics,secondary motion,jobs,mit,naelstrof">
+                            <div class="icn">🪗</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/naelstrof/UnityJigglePhysics" target="_blank" rel="noopener" class="hover:text-brand">Jiggle Physics</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Jobs-आधारित स्क्वैश-एंड-स्ट्रेच सेकेंडरी मोशन। <span class="text-gray-400 dark:text-gray-500">naelstrof द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="face tracking,eye tracking,comms,hai,mit">
+                            <div class="icn">😀</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://docs.hai-vr.dev/docs/basis" target="_blank" rel="noopener" class="hover:text-brand">HVR Basis Comms</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">फ़ेस/आई-ट्रैकिंग comms और ब्लेंडशेप एक्चुएशन। <span class="text-gray-400 dark:text-gray-500">Haï~ द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="ndmf,non-destructive,avatar,build,hai,mit">
+                            <div class="icn">🧱</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://docs.hai-vr.dev/docs/basis" target="_blank" rel="noopener" class="hover:text-brand">HVR Basis NDMF Hook</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">नॉन-डिस्ट्रक्टिव अवतार बिल्ड पाइपलाइन हुक। <span class="text-gray-400 dark:text-gray-500">Haï~ द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="mediapipe,webcam,tracking,homuler,mit">
+                            <div class="icn">📷</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/homuler/MediaPipeUnityPlugin" target="_blank" rel="noopener" class="hover:text-brand">MediaPipe Unity Plugin</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">वैकल्पिक वेबकैम फ़ेस/बॉडी ट्रैकिंग का आधार। <span class="text-gray-400 dark:text-gray-500">homuler द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="fog,volumetric,urp,rendering,mit,cristian qiu">
+                            <div class="icn">🌫️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://cristianqiu.github.io/web" target="_blank" rel="noopener" class="hover:text-brand">URP Volumetric Fog</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">URP के वॉल्यूम सिस्टम में जुड़ा वॉल्यूमेट्रिक फ़ॉग। <span class="text-gray-400 dark:text-gray-500">Cristian Qiu Félez द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="cilbox,sandbox,cil,scripting,cnlohr,mit">
+                            <div class="icn">🧪</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/cnlohr" target="_blank" rel="noopener" class="hover:text-brand">Cilbox</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">अविश्वसनीय स्क्रिप्ट के लिए सैंडबॉक्स्ड C# CIL इंटरप्रेटर। <span class="text-gray-400 dark:text-gray-500">cnlohr द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="litenetlib,udp,networking,transport,revenantx,mit">
+                            <div class="icn">📡</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/RevenantX/LiteNetLib" target="_blank" rel="noopener" class="hover:text-brand">LiteNetLib</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">हल्का रिलायबल UDP, डिफ़ॉल्ट नेटवर्क बैकएंड। <span class="text-gray-400 dark:text-gray-500">RevenantX द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="dns,mdns,discovery,networking,meamod,mit">
+                            <div class="icn">🌐</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/meamod/MeaMod.DNS" target="_blank" rel="noopener" class="hover:text-brand">MeaMod.DNS</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">डिस्कवरी के लिए DNS / mDNS लाइब्रेरी। <span class="text-gray-400 dark:text-gray-500">MeaMod द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="json,serialization,newtonsoft,jamesnk,mit">
+                            <div class="icn">🧾</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/JamesNK/Newtonsoft.Json" target="_blank" rel="noopener" class="hover:text-brand">Newtonsoft.Json</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">हाई-परफ़ॉर्मेंस JSON सीरियलाइज़ेशन। <span class="text-gray-400 dark:text-gray-500">James Newton-King द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="lz4,compression,bandwidth,k4os,mit">
+                            <div class="icn">🗜️</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/MiloszKrajewski/K4os.Compression.LZ4" target="_blank" rel="noopener" class="hover:text-brand">K4os.Compression.LZ4</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">बंडल और डेटा के लिए LZ4 कम्प्रेशन। <span class="text-gray-400 dark:text-gray-500">Milosz Krajewski द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="base128,varint,serialization,wojmik,mit">
+                            <div class="icn">🔢</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/Wojmik/Base128" target="_blank" rel="noopener" class="hover:text-brand">Base128</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">वेरिएबल-लेंथ इंटीजर (varint) सीरियलाइज़ेशन। <span class="text-gray-400 dark:text-gray-500">Wojmik द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="simplebase,base32,base58,encoding,ssg,mit">
+                            <div class="icn">🔡</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/ssg/SimpleBase" target="_blank" rel="noopener" class="hover:text-brand">SimpleBase</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Base16/32/58/85 एन्कोडिंग और डिकोडिंग। <span class="text-gray-400 dark:text-gray-500">Sedat Kapanoğlu द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="generator.equals,source generator,equality,diegofrata,mit">
+                            <div class="icn">🟰</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/diegofrata/Generator.Equals" target="_blank" rel="noopener" class="hover:text-brand">Generator.Equals</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">एट्रिब्यूट से सोर्स-जनरेटेड इक्वालिटी। <span class="text-gray-400 dark:text-gray-500">Diego Frata द्वारा</span></p>
+                        </li>
+                        <li class="card" data-status="thirdparty" data-tags="bouncycastle,crypto,cryptography,bcgit,mit">
+                            <div class="icn">🔐</div>
+                            <h3 class="mt-3 font-semibold"><a href="https://github.com/bcgit/bc-csharp" target="_blank" rel="noopener" class="hover:text-brand">BouncyCastle</a> <span class="badge">MIT</span></h3>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">क्रिप्टोग्राफ़ी प्रिमिटिव लाइब्रेरी। <span class="text-gray-400 dark:text-gray-500">Legion of the Bouncy Castle द्वारा</span></p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Roadmap -->
+                <section id="roadmap" class="section-card">
+                    <header class="flex items-center justify-between gap-4">
+                        <h2 class="text-2xl font-bold">रोडमैप</h2>
+                        <span class="badge">विकसित हो रहा</span>
+                    </header>
+
+                    <div class="mt-5 space-y-3">
+                        <!-- Recently Shipped -->
+                        <details class="accordion" open>
+                            <summary>हाल ही में रिलीज़</summary>
+                            <ul class="mt-3 grid gap-3 sm:grid-cols-2">
+                                <li class="mini-card" data-status="available" data-tags="objects,sync,ownership,replication,props,pickups,seats">
+                                    ऑब्जेक्ट सिंक <em class="status available">रिलीज़</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="objects,sync,ownership,expanded,object types">
+                                    विस्तारित ऑब्जेक्ट सिंक <em class="status available">रिलीज़</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="modules,packages,architecture">
+                                    मॉड्यूलर पैकेज <em class="status available">रिलीज़</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="global illumination,gi,ray tracing,rendering">
+                                    रियल-टाइम ग्लोबल इल्युमिनेशन <em class="status available">रिलीज़</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="screen share,media,video">
+                                    स्क्रीन शेयर और नया मीडिया इंजन <em class="status available">रिलीज़</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="meta,slimevr,body tracking,webcam">
+                                    Meta बॉडी, SlimeVR और वेबकैम बॉडी ट्रैकिंग <em class="status available">रिलीज़</em>
+                                </li>
+                                <li class="mini-card" data-status="available" data-tags="docs,compatibility,guides,upgrade">
+                                    Unity अपग्रेड और संगतता गाइड <em class="status available">रिलीज़</em>
+                                </li>
+                            </ul>
+                        </details>
+
+                        <!-- In Progress -->
+                        <details class="accordion" open>
+                            <summary>प्रगति पर</summary>
+                            <ul class="mt-3 grid gap-3 sm:grid-cols-2">
+                                <li class="mini-card" data-status="wip" data-tags="web,webxr,webgpu,browser">
+                                    वेब प्लेयर और WebXR <em class="status wip">जारी काम</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="vrm,gltf,avatars">
+                                    VRM और glTF अवतार <em class="status wip">जारी काम</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="capture,blender">
+                                    सीन कैप्चर से Blender <em class="status wip">जारी काम</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="fingers,grasp,hinge,pickups,one handed">
+                                    उँगलियों से पकड़, पिकअप हिंज और एक-हाथ मोड <em class="status wip">जारी काम</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="locomotion,movement,walk,fly">
+                                    लोकोमोशन मोड <em class="status wip">जारी काम</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="ui,panel,system">
+                                    पैनल UI सिस्टम <em class="status wip">जारी काम</em>
+                                </li>
+                                <li class="mini-card" data-status="wip" data-tags="steam frame,android,target,platform">
+                                    Steam Frame टार्गेट प्रोफ़ाइल <em class="status wip">जारी काम</em>
+                                </li>
+                            </ul>
+                        </details>
+
+                        <!-- Planned -->
+                        <details class="accordion" open>
+                            <summary>योजना में</summary>
+                            <ul class="mt-3 grid gap-3 sm:grid-cols-2">
+                                <li class="mini-card" data-status="planned" data-tags="ik,animation,improvements">
+                                    IK में और सुधार <em class="status planned">योजना में</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="samples,templates">
+                                    विस्तारित अवतार/दुनिया सैंपल <em class="status planned">योजना में</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="demo,scene,showcase">
+                                    Showroom (उदाहरण डेमो) <em class="status planned">योजना में</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="testing,community">
+                                    Community testbed <em class="status planned">योजना में</em>
+                                </li>
+                                <li class="mini-card" data-status="planned" data-tags="docs,getting-started">
+                                    5 मिनट की शुरुआती गाइड <em class="status planned">योजना में</em>
+                                </li>
+                            </ul>
+                        </details>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-16 border-t border-black/5 dark:border-white/10 py-6 text-center text-sm text-gray-500">
+            <p>&copy; <span id="year"></span> BasisVR. MIT लाइसेंस प्राप्त।</p>
+        </footer>
+    </div>
+
+    <!-- Footer JS -->
+    <script src="/footer.js" defer></script>
+    <!-- Flowbite -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js" defer></script>
+
+    <!-- Interactions: filter + search + scrollspy + layout toggle -->
+    <script>
+        (function () {
+            const chips = Array.from(document.querySelectorAll('.chip'));
+            const search = document.getElementById('search');
+            const count = document.getElementById('count');
+            const cards = Array.from(document.querySelectorAll('.card, .mini-card'));
+            const tocLinks = Array.from(document.querySelectorAll('.toc-link'));
+            const sections = tocLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+            const contentRoot = document.getElementById('contentRoot');
+
+            const norm = s => (s || '').toLowerCase().trim();
+
+            function applyFilters() {
+                const status = document.querySelector('.chip.active')?.dataset.status || 'all';
+                const q = norm(search ? search.value : '');
+                let visible = 0;
+
+                cards.forEach(el => {
+                    const s = el.dataset.status || '';
+                    const tags = el.dataset.tags || '';
+                    const hay = norm(el.textContent + ' ' + tags);
+                    const sMatch = (status === 'all') || (s === status);
+                    const tMatch = !q || hay.includes(q);
+                    const show = sMatch && tMatch;
+                    el.style.display = show ? '' : 'none';
+                    if (show) visible++;
+                });
+
+                if (count) count.textContent = (visible === 1 ? "{n} आइटम दिखाया गया" : "{n} आइटम दिखाए गए").replace('{n}', visible);
+            }
+
+            chips.forEach(chip => chip.addEventListener('click', () => {
+                chips.forEach(c => c.classList.remove('active'));
+                chip.classList.add('active');
+                const url = new URL(window.location);
+                url.searchParams.set('status', chip.dataset.status);
+                history.replaceState({}, '', url);
+                applyFilters();
+            }));
+
+            if (search) search.addEventListener('input', applyFilters);
+
+            // Initialize from ?status=
+            const initial = new URLSearchParams(location.search).get('status');
+            if (initial) {
+                const target = chips.find(c => c.dataset.status === initial);
+                if (target) { chips.forEach(c => c.classList.remove('active')); target.classList.add('active'); }
+            }
+            applyFilters();
+
+            // Scrollspy for sidebar
+            const opts = { rootMargin: '-40% 0px -55% 0px', threshold: [0, 1] };
+            const obs = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) return;
+                    const id = entry.target.id;
+                    const link = tocLinks.find(a => a.getAttribute('href') === '#' + id);
+                    if (!link) return;
+                    tocLinks.forEach(l => l.classList.remove('active'));
+                    link.classList.add('active');
+                });
+            }, opts);
+            sections.forEach(s => obs.observe(s));
+        })();
+    </script>
+</body>
+</html>
