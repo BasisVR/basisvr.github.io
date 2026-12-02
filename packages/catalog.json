@@ -378,6 +378,40 @@
           "updated": "2026-11-26"
         }
       }
+    },
+    "com.poiyomi.pro": {
+      "versions": {
+        "11.0.51": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.51",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "icon": "🎨",
+          "category": "Shaders",
+          "source": "community",
+          "tags": [
+            "toon",
+            "shader",
+            "material",
+            "urp",
+            "patreon",
+            "pro"
+          ],
+          "stars": 1,
+          "forks": 1,
+          "updated": "2026-12-02"
+        }
+      }
     }
   }
 }
