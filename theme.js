@@ -32,6 +32,41 @@ function onReady(fn) {
 }
 
 /* -----------------------------
+   Theme: light/dark toggle
+   A choice made with the button is stored; until then the page follows the system setting.
+-------------------------------- */
+function applyTheme(dark) {
+  document.documentElement.classList.toggle('dark', dark);
+  document.dispatchEvent(new CustomEvent('basis:themechange'));
+}
+
+onReady(() => {
+  const toggle = document.getElementById('theme-toggle');
+  if (!toggle) return;
+  toggle.addEventListener('click', () => {
+    const dark = !document.documentElement.classList.contains('dark');
+    try {
+      localStorage.setItem('theme', dark ? 'dark' : 'light');
+    } catch {
+      // storage blocked: the switch still applies for this page
+    }
+    applyTheme(dark);
+  });
+});
+
+if (window.matchMedia) {
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', e => {
+    let stored = null;
+    try {
+      stored = localStorage.getItem('theme');
+    } catch {
+      // storage blocked
+    }
+    if (!stored) applyTheme(e.matches);
+  });
+}
+
+/* -----------------------------
    Reduced motion detection
 -------------------------------- */
 const prefersReducedMotion = window.matchMedia
@@ -45,9 +80,13 @@ onReady(() => {
   const host = document.getElementById('site-bg');
   if (!host || !window.WebGL2RenderingContext) return;
 
-  const style = getComputedStyle(host);
-  const colors = [];
-  for (let i = 0, c; (c = style.getPropertyValue(`--site-bg-${i}`).trim()); i++) colors.push(c);
+  const readColors = () => {
+    const style = getComputedStyle(host);
+    const colors = [];
+    for (let i = 0, c; (c = style.getPropertyValue(`--site-bg-${i}`).trim()); i++) colors.push(c);
+    return colors;
+  };
+  const colors = readColors();
   if (!colors.length) return;
   const speed = 0.5;
   const frameInterval = 1000 / 30;
@@ -85,6 +124,10 @@ onReady(() => {
       640 * 360
     );
     mount.canvasElement.addEventListener('webglcontextlost', () => host.classList.remove('is-ready'));
+    document.addEventListener('basis:themechange', () => {
+      const next = readColors();
+      if (next.length) mount.setUniforms({ u_colors: next.map(getShaderColorFromString), u_colorsCount: next.length });
+    });
 
     const start = performance.now();
     let rafId = 0;
