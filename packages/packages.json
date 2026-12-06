@@ -17,8 +17,8 @@
     "unity": "2022.3",
     "license": "MIT",
     "version": "2.3.4",
-    "stars": 1625,
-    "forks": 187,
+    "stars": 1626,
+    "forks": 188,
     "icon": "🎨",
     "updated": "2026-10-20"
   },
@@ -43,7 +43,7 @@
     "license": "MIT",
     "version": "1.2.0",
     "stars": 49,
-    "forks": 137,
+    "forks": 134,
     "icon": "🖌️",
     "updated": "2026-10-05",
     "discord": "https://discord.gg/7x3fNpfh6f"
@@ -326,10 +326,10 @@
     "unity": "2021.3",
     "license": "MIT",
     "version": "10.0.30",
-    "stars": 1686,
+    "stars": 1687,
     "forks": 207,
     "icon": "🎨",
-    "updated": "2026-11-30",
+    "updated": "2026-12-06",
     "discord": "https://discord.gg/poiyomi",
     "dependencies": {
       "com.poiyomi.thryeditor": "2.74.4"
