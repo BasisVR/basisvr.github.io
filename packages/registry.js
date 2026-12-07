@@ -45,6 +45,9 @@ const I18N = {
     "Loading dependencies…": "依存関係を読み込み中…",
     "{n} pkg": "{n} 件",
     "{n} pkgs": "{n} 件",
+    "Preset": "プリセット",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "bpm-manifest.json があるプロジェクトはこのリストをプリセットとして取り込み、リストの変更に追従し続けます",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "bpm-manifest.json があるプロジェクトはこれをプリセットとして取り込み、変更に追従し続けます。",
     "{n} package list": "{n} 件のパッケージリスト",
     "{n} package lists": "{n} 件のパッケージリスト",
     "No package lists yet": "パッケージリストはまだありません",
@@ -238,6 +241,9 @@ const I18N = {
     "{n} packages": "{n} pakkette",
     "{n} pkg": "{n} pakket",
     "{n} pkgs": "{n} pakkette",
+    "Preset": "Voorinstelling",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "'n Projek met 'n bpm-manifest.json neem hierdie lys as 'n voorinstelling en volg dit steeds soos dit verander",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "'n Projek met 'n bpm-manifest.json neem dit as 'n voorinstelling en volg dit steeds.",
     "{n} package list": "{n} pakketlys",
     "{n} package lists": "{n} pakketlyste",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "Voeg dan die {n} pakket by die Basis wat jy pas gekloon het. Kies dit in die toep.",
@@ -360,6 +366,9 @@ const I18N = {
     "{n} packages": "{n} paquets",
     "{n} pkg": "{n} paq.",
     "{n} pkgs": "{n} paq.",
+    "Preset": "Préréglage",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "Un projet doté d’un bpm-manifest.json prend cette liste comme préréglage et continue de la suivre quand elle change",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "Un projet doté d’un bpm-manifest.json la prend comme préréglage et continue de la suivre.",
     "{n} package list": "{n} liste de paquets",
     "{n} package lists": "{n} listes de paquets",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "Ajoute ensuite le paquet ({n}) au Basis que vous venez de cloner : sélectionnez-le dans l'application.",
@@ -482,6 +491,9 @@ const I18N = {
     "{n} packages": "{n} Pakete",
     "{n} pkg": "{n} Pkt.",
     "{n} pkgs": "{n} Pkt.",
+    "Preset": "Voreinstellung",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "Ein Projekt mit einer bpm-manifest.json übernimmt diese Liste als Voreinstellung und folgt ihr weiter, wenn sie sich ändert",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "Ein Projekt mit einer bpm-manifest.json übernimmt sie als Voreinstellung und folgt ihr weiter.",
     "{n} package list": "{n} Paketliste",
     "{n} package lists": "{n} Paketlisten",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "Fügt dann {n} Paket dem eben geklonten Basis hinzu — wähle es in der App aus.",
@@ -604,6 +616,9 @@ const I18N = {
     "{n} packages": "{n} paquetes",
     "{n} pkg": "{n} paq.",
     "{n} pkgs": "{n} paqs.",
+    "Preset": "Preajuste",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "Un proyecto con un bpm-manifest.json toma esta lista como preajuste y la sigue a medida que cambia",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "Un proyecto con un bpm-manifest.json la toma como preajuste y la sigue cuando cambia.",
     "{n} package list": "{n} lista de paquetes",
     "{n} package lists": "{n} listas de paquetes",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "Después añade {n} paquete al Basis que acabas de clonar. Elígelo en la aplicación.",
@@ -726,6 +741,9 @@ const I18N = {
     "{n} packages": "{n} paquetes",
     "{n} pkg": "{n} paq.",
     "{n} pkgs": "{n} paqs.",
+    "Preset": "Preajuste",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "Un proyecto con un bpm-manifest.json toma esta lista como preajuste y la sigue conforme cambia",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "Un proyecto con un bpm-manifest.json la toma como preajuste y la sigue cuando cambia.",
     "{n} package list": "{n} lista de paquetes",
     "{n} package lists": "{n} listas de paquetes",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "Luego agrega el {n} paquete al Basis que acabas de clonar. Elígelo en la app.",
@@ -848,6 +866,9 @@ const I18N = {
     "{n} packages": "{n} pacchetti",
     "{n} pkg": "{n} pacch.",
     "{n} pkgs": "{n} pacch.",
+    "Preset": "Preset",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "Un progetto con un bpm-manifest.json adotta questo elenco come preset e continua a seguirlo man mano che cambia",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "Un progetto con un bpm-manifest.json lo adotta come preset e continua a seguirlo.",
     "{n} package list": "{n} lista di pacchetti",
     "{n} package lists": "{n} liste di pacchetti",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "Poi aggiunge {n} pacchetto alla copia di Basis appena clonata: selezionala nell'app.",
@@ -970,6 +991,9 @@ const I18N = {
     "{n} packages": "{n} حزم",
     "{n} pkg": "{n} حزمة",
     "{n} pkgs": "{n} حزم",
+    "Preset": "إعداد مسبق",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "المشروع الذي يحتوي على bpm-manifest.json يعتمد هذه القائمة كإعداد مسبق ويواصل متابعتها كلما تغيّرت",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "المشروع الذي يحتوي على bpm-manifest.json يعتمدها كإعداد مسبق ويواصل متابعتها.",
     "{n} package list": "{n} قائمة حزم",
     "{n} package lists": "{n} قوائم حزم",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "ثم يضيف الحزمة ({n}) إلى نسخة Basis التي استنسختها للتو، اخترها في التطبيق.",
@@ -1092,6 +1116,9 @@ const I18N = {
     "{n} packages": "{n} pacotes",
     "{n} pkg": "{n} pct",
     "{n} pkgs": "{n} pcts",
+    "Preset": "Predefinição",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "Um projeto com um bpm-manifest.json adota esta lista como predefinição e continua a segui-la à medida que muda",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "Um projeto com um bpm-manifest.json adota-a como predefinição e continua a segui-la.",
     "{n} package list": "{n} lista de pacotes",
     "{n} package lists": "{n} listas de pacotes",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "Depois adiciona o {n} pacote ao Basis que você acabou de clonar. Escolha-o no app.",
@@ -1214,6 +1241,9 @@ const I18N = {
     "{n} packages": "{n} pakketten",
     "{n} pkg": "{n} pkt",
     "{n} pkgs": "{n} pkt",
+    "Preset": "Voorinstelling",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "Een project met een bpm-manifest.json neemt deze lijst als voorinstelling en blijft hem volgen wanneer hij verandert",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "Een project met een bpm-manifest.json neemt hem als voorinstelling en blijft hem volgen.",
     "{n} package list": "{n} pakketlijst",
     "{n} package lists": "{n} pakketlijsten",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "Voegt daarna het {n} pakket toe aan de Basis die je net hebt gecloned. Kies die in de app.",
@@ -1336,6 +1366,9 @@ const I18N = {
     "{n} packages": "{n} 个扩展包",
     "{n} pkg": "{n} 个包",
     "{n} pkgs": "{n} 个包",
+    "Preset": "预设",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "带有 bpm-manifest.json 的项目会把此列表作为预设，并随列表的变化持续跟进",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "带有 bpm-manifest.json 的项目会把它作为预设并持续跟进。",
     "{n} package list": "{n} 个扩展包列表",
     "{n} package lists": "{n} 个扩展包列表",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "随后将这 {n} 个扩展包添加到你刚克隆的 Basis 中，请在应用中选择它。",
@@ -1458,6 +1491,9 @@ const I18N = {
     "{n} packages": "Пакетов: {n}",
     "{n} pkg": "{n} пак.",
     "{n} pkgs": "{n} пак.",
+    "Preset": "Пресет",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "Проект с bpm-manifest.json берёт этот список как пресет и продолжает следовать ему при изменениях",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "Проект с bpm-manifest.json берёт его как пресет и продолжает ему следовать.",
     "{n} package list": "Наборов: {n}",
     "{n} package lists": "Наборов: {n}",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "Затем добавляет все пакеты ({n}) в только что клонированный Basis: выберите его в приложении.",
@@ -1580,6 +1616,9 @@ const I18N = {
     "{n} packages": "{n} 個套件",
     "{n} pkg": "{n} 個套件",
     "{n} pkgs": "{n} 個套件",
+    "Preset": "預設",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "含有 bpm-manifest.json 的專案會把此清單作為預設，並隨清單的變更持續跟進",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "含有 bpm-manifest.json 的專案會把它作為預設並持續跟進。",
     "{n} package list": "{n} 份套件清單",
     "{n} package lists": "{n} 份套件清單",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "接著把全部 {n} 個套件加入你剛複製的 Basis，請在應用程式中選擇它。",
@@ -1702,6 +1741,9 @@ const I18N = {
     "{n} packages": "{n} पैकेज",
     "{n} pkg": "{n} पैकेज",
     "{n} pkgs": "{n} पैकेज",
+    "Preset": "प्रीसेट",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "bpm-manifest.json वाला प्रोजेक्ट इस सूची को प्रीसेट के रूप में लेता है और इसके बदलने पर भी इसका पालन करता रहता है",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "bpm-manifest.json वाला प्रोजेक्ट इसे प्रीसेट के रूप में लेता है और इसका पालन करता रहता है।",
     "{n} package list": "{n} पैकेज सूची",
     "{n} package lists": "{n} पैकेज सूचियाँ",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "फिर सभी {n} पैकेज को अभी क्लोन किए गए Basis में जोड़ता है। ऐप में उसे चुनें।",
@@ -1824,6 +1866,9 @@ const I18N = {
     "{n} packages": "{n}টি প্যাকেজ",
     "{n} pkg": "{n}টি প্যাকেজ",
     "{n} pkgs": "{n}টি প্যাকেজ",
+    "Preset": "প্রিসেট",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "bpm-manifest.json থাকা প্রজেক্ট এই তালিকাকে প্রিসেট হিসেবে নেয় এবং তালিকা বদলালেও তা অনুসরণ করে চলে",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "bpm-manifest.json থাকা প্রজেক্ট এটিকে প্রিসেট হিসেবে নেয় এবং অনুসরণ করে চলে।",
     "{n} package list": "{n}টি প্যাকেজ তালিকা",
     "{n} package lists": "{n}টি প্যাকেজ তালিকা",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "তারপর সদ্য ক্লোন করা Basis-এ {n}টি প্যাকেজই যোগ করে। অ্যাপে সেটি বেছে নিন।",
@@ -1946,6 +1991,9 @@ const I18N = {
     "{n} packages": "{n} پیکجز",
     "{n} pkg": "{n} پیکج",
     "{n} pkgs": "{n} پیکجز",
+    "Preset": "پری سیٹ",
+    "A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes": "جس پروجیکٹ میں bpm-manifest.json ہو وہ اس فہرست کو پری سیٹ کے طور پر لیتا ہے اور اس کے بدلنے پر بھی اس کی پیروی کرتا رہتا ہے",
+    "A project with a bpm-manifest.json takes it as a preset and keeps following it.": "جس پروجیکٹ میں bpm-manifest.json ہو وہ اسے پری سیٹ کے طور پر لیتا ہے اور اس کی پیروی کرتا رہتا ہے۔",
     "{n} package list": "{n} پیکج فہرست",
     "{n} package lists": "{n} پیکج فہرستیں",
     "Then adds all {n} package to the Basis you just cloned — pick it in the app.": "پھر تمام {n} پیکج ابھی کلون کیے گئے Basis میں شامل کرتا ہے۔ ایپ میں اسے منتخب کریں۔",
@@ -2151,7 +2199,7 @@ function loadPackageLists(){
     (b.description||'').toLowerCase().includes(s) || (b.author||'').toLowerCase().includes(s) ||
     (b.tags||[]).some(t=>t.toLowerCase().includes(s)) ||
     (b.packages||[]).some(p=>(p.id||'').toLowerCase().includes(s)));
-  q.sort((a,b)=>(a.name||'').localeCompare(b.name||''));
+  q.sort((a,b)=>(b.preset?1:0)-(a.preset?1:0) || (a.name||'').localeCompare(b.name||''));
   ALL = q;
   renderGrid();
 }
@@ -2330,6 +2378,8 @@ async function renderDeps(p){
   paint(pkgDeps(pj));
 }
 
+// A preset is a list a project keeps in its bpm-manifest.json, so it follows the list as it changes.
+const presetBadge = b => b.preset ? `<span title="${esc(t('A project with a bpm-manifest.json takes this list as a preset and keeps following it as it changes'))}" class="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 ring-1 ring-emerald-500/30">${t('Preset')}</span>` : '';
 function packageListCard(b){
   const n = (b.packages||[]).length;
   const basis = b.basisBranch ? `${esc(b.basisBranch)}${b.basisCommit?'@'+esc(b.basisCommit):''}` : '';
@@ -2339,7 +2389,7 @@ function packageListCard(b){
         <div class="inline-flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-gray-100 text-xl ring-1 ring-gray-200 dark:bg-white/5 dark:ring-white/10">${imgOrIcon({image:b.image,icon:b.icon||'🧩'})}</div>
         <div class="min-w-0">
           <h3 class="flex flex-wrap items-center gap-2 font-semibold">${esc(b.name)}
-            <span class="rounded-full bg-brand/15 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-brand ring-1 ring-brand/30">${tn('{n} pkg','{n} pkgs',n,{n})}</span></h3>
+            <span class="rounded-full bg-brand/15 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-brand ring-1 ring-brand/30">${tn('{n} pkg','{n} pkgs',n,{n})}</span>${presetBadge(b)}</h3>
           <p class="text-xs text-gray-500 dark:text-gray-400">${t('by {author}',{author:esc(b.author||'—')})}${basis?' · Basis '+basis:''}</p>
         </div>
       </div>
@@ -2356,7 +2406,7 @@ function packageListRow(b){
       <div class="min-w-0 flex-1">
         <h3 class="flex flex-wrap items-center gap-2 font-semibold">
           <span class="truncate">${esc(b.name)}</span>
-          <span class="rounded-full bg-brand/15 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-brand ring-1 ring-brand/30">${tn('{n} pkg','{n} pkgs',n,{n})}</span>
+          <span class="rounded-full bg-brand/15 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-brand ring-1 ring-brand/30">${tn('{n} pkg','{n} pkgs',n,{n})}</span>${presetBadge(b)}
           <span class="text-xs font-normal text-gray-500 dark:text-gray-400">${t('by {author}',{author:esc(b.author||'—')})}${basis?' · Basis '+basis:''}</span>
         </h3>
         <p class="mt-0.5 truncate text-sm text-gray-600 dark:text-gray-300">${esc(b.description||'')}</p>
@@ -2389,7 +2439,7 @@ function openPackageList(id){
     <div class="flex items-start gap-4 border-b border-gray-200 p-6 dark:border-white/10">
       <div class="inline-flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-gray-100 text-3xl ring-1 ring-gray-200 dark:bg-white/5 dark:ring-white/10">${imgOrIcon({image:b.image,icon:b.icon||'🧩'})}</div>
       <div class="min-w-0 flex-1">
-        <h2 class="text-xl font-bold">${esc(b.name)}</h2>
+        <h2 class="flex flex-wrap items-center gap-2 text-xl font-bold">${esc(b.name)}${presetBadge(b)}</h2>
         <p class="mt-1 text-sm text-gray-500 dark:text-gray-400">${t('by {author}',{author:b.authorUrl?`<a href="${esc(safeUrl(b.authorUrl))}" target="_blank" rel="noopener noreferrer" class="underline hover:text-brand">${esc(b.author||'—')}</a>`:esc(b.author||'—')})} · Basis ${basis}${b.unity?' · Unity '+esc(b.unity):''}</p>
       </div>
       <button onclick="closeModals()" class="text-2xl leading-none text-gray-400 hover:text-gray-700 dark:hover:text-gray-200">&times;</button>
@@ -2448,9 +2498,10 @@ function openPackageList(id){
     track.className = `relative inline-flex h-5 w-9 shrink-0 rounded-full transition ${on?'bg-brand':'bg-gray-300 dark:bg-white/20'}`;
     thumb.className = `absolute left-0 top-0.5 h-4 w-4 rounded-full bg-white shadow transition ${on?'translate-x-4':'translate-x-0.5'}`;
     step.classList.toggle('hidden', !on);
+    const keeps = b.preset ? ' ' + t('A project with a bpm-manifest.json takes it as a preset and keeps following it.') : '';
     hint.innerHTML = on
-      ? `${tn('Then adds all {n} package to the Basis you just cloned — pick it in the app.','Then adds all {n} packages to the Basis you just cloned — pick it in the app.',n,{n})} ${getApp}`
-      : `${tn('Adds all {n} package to a project you already have.','Adds all {n} packages to a project you already have.',n,{n})} ${getApp}`;
+      ? `${tn('Then adds all {n} package to the Basis you just cloned — pick it in the app.','Then adds all {n} packages to the Basis you just cloned — pick it in the app.',n,{n})}${keeps} ${getApp}`
+      : `${tn('Adds all {n} package to a project you already have.','Adds all {n} packages to a project you already have.',n,{n})}${keeps} ${getApp}`;
   };
   let cloneOn = true;
   try{ cloneOn = localStorage.getItem('basis:bundleClone') !== '0'; }catch{}
