@@ -1,0 +1,79 @@
+name: Package registry
+
+# packages/ is the Basis package registry. Pull requests that change it are checked with the
+# Basis Package Manager's registry tool, and a daily run refreshes package versions, sources and
+# the catalog the app installs from, committing the result back.
+on:
+  pull_request:
+    paths:
+      - 'packages/packages.json'
+      - 'packages/packagelists.json'
+      - 'packages/advisories.json'
+  schedule:
+    - cron: '41 5 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: package-registry-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: BasisVR/BasisPackageManager
+          path: bpm
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+
+      - name: Check the registry
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: dotnet run --project bpm/src/BasisPM.Server -c Release --no-launch-profile -- check "$GITHUB_WORKSPACE/packages"
+
+  refresh:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: BasisVR/BasisPackageManager
+          path: bpm
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+
+      - name: Check and refresh the registry
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          dotnet run --project bpm/src/BasisPM.Server -c Release --no-launch-profile -- check "$GITHUB_WORKSPACE/packages"
+          dotnet run --project bpm/src/BasisPM.Server -c Release --no-launch-profile -- refresh "$GITHUB_WORKSPACE/packages"
+
+      - name: Commit if changed
+        run: |
+          if [ -n "$(git status --porcelain packages)" ]; then
+            git config user.name  'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add packages
+            git commit -m 'Refresh the package registry'
+            git pull --rebase
+            git push
+          else
+            echo "The registry is up to date."
+          fi

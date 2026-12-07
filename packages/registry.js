@@ -2636,8 +2636,8 @@ function submitPackage(e){
   if(deps && Object.keys(deps).length) pkg.dependencies = deps;
   if(!pkg.id||!pkg.name){ toast(t('Package id and name are required'),'err'); return; }
   if(!pkg.gitUrl){ toast(t('A Git URL (GitHub or GitLab) is required'),'err'); return; }
-  const body = "### Package submission\n\nAdd this entry to `src/BasisPM.Server/seed/packages.json`:\n\n```json\n" + JSON.stringify(pkg,null,2) + "\n```\n";
-  const url = `https://github.com/${REPO}/issues/new?labels=package-submission&title=` + encodeURIComponent(`Add package: ${pkg.name}`) + `&body=` + encodeURIComponent(body);
+  const body = "### Package submission\n\nAdd this entry to `packages/packages.json`:\n\n```json\n" + JSON.stringify(pkg,null,2) + "\n```\n";
+  const url = `https://github.com/BasisVR/basisvr.github.io/issues/new?labels=package-submission&title=` + encodeURIComponent(`Add package: ${pkg.name}`) + `&body=` + encodeURIComponent(body);
   window.open(url,'_blank','noopener');
   closeModals();
   toast(t('Opening a GitHub issue to submit…'),'ok');
