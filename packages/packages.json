@@ -590,12 +590,14 @@
     "stars": 0,
     "forks": 0,
     "icon": "📡",
-    "updated": "2026-10-12",
+    "updated": "2026-12-07",
     "discord": "https://discord.gg/v6ve6WT562",
     "server": true,
     "versions": [
       {
         "version": "0.1.0",
+        "ref": "v0.1.0",
+        "commit": "22a9835874cc0b45aa388f9b210f0f225268cb56",
         "displayName": "Basis Steam Transport",
         "description": "Steam network transport for Basis. Adds the 'steam' network stack: players connect to a host's or a dedicated server's Steam ID (steam:<SteamID64>) over the Steam relay, with no port forwarding and no exposed IP address. Unity on Windows, Linux and macOS, and the Basis Server through the Basis Package Manager.",
         "license": "MIT",
@@ -635,7 +637,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🎮",
-    "updated": "2026-11-08",
+    "updated": "2026-12-07",
     "dependencies": {
       "com.basis.transport.steam": "0.1.0"
     },
@@ -643,6 +645,8 @@
     "versions": [
       {
         "version": "0.1.0",
+        "ref": "v0.1.0",
+        "commit": "b187b7d7d169c4cd97d78d7deb8f40908028fdcb",
         "displayName": "Basis Steam Lobby",
         "description": "Steam lobbies for Basis, on top of the Basis Steam Transport package. Adds a Steam Lobbies menu panel: host a session and open a Steam lobby for it, browse friends' and public lobbies, invite friends, and join over the Steam relay with no port forwarding. Desktop only (Windows, Linux, macOS).",
         "license": "MIT",
@@ -688,12 +692,14 @@
     "stars": 1,
     "forks": 0,
     "icon": "🌐",
-    "updated": "2026-11-08",
+    "updated": "2026-12-07",
     "discord": "https://discord.gg/v6ve6WT562",
     "server": true,
     "versions": [
       {
         "version": "1.0.0",
+        "ref": "v1.0.0",
+        "commit": "26e961236a10fc4be1198bf258ea86723a74b20d",
         "displayName": "Basis WebSocket Transport",
         "description": "WebSocket network transport for Basis. Web builds connect through it, and native clients can use it on networks that block UDP. Adds the 'websocket' network stack to the client and, through the Basis Server package manager, to the server.",
         "license": "MIT",

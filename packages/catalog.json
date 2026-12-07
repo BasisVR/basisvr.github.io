@@ -1040,8 +1040,10 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-10-12",
-          "server": true
+          "updated": "2026-12-07",
+          "server": true,
+          "ref": "v0.1.0",
+          "commit": "22a9835874cc0b45aa388f9b210f0f225268cb56"
         }
       }
     },
@@ -1085,7 +1087,9 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-11-08"
+          "updated": "2026-12-07",
+          "ref": "v0.1.0",
+          "commit": "b187b7d7d169c4cd97d78d7deb8f40908028fdcb"
         }
       }
     },
@@ -1125,8 +1129,10 @@
           ],
           "stars": 1,
           "forks": 0,
-          "updated": "2026-11-08",
-          "server": true
+          "updated": "2026-12-07",
+          "server": true,
+          "ref": "v1.0.0",
+          "commit": "26e961236a10fc4be1198bf258ea86723a74b20d"
         }
       }
     },
