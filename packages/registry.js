@@ -2090,12 +2090,12 @@ function resolveImageUrl(val, repoUrl, gitUrl){
     : `https://gitlab.com/${rp.path}/-/raw/${ref}/${path}`;
 }
 const fmtNum = n => n>=1e9?(n/1e9).toFixed(1).replace(/\.0$/,'')+'B':n>=1e6?(n/1e6).toFixed(1).replace(/\.0$/,'')+'M':n>=1e3?(n/1e3).toFixed(1).replace(/\.0$/,'')+'K':''+n;
-const badgeCls = s => s==='built-in' ? 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 ring-1 ring-emerald-500/30'
+const badgeCls = s => s==='built-in'||s==='basis-labs' ? 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 ring-1 ring-emerald-500/30'
   : s==='official' ? 'bg-brand/15 text-brand ring-1 ring-brand/30'
   : s==='community' ? 'bg-purple-500/15 text-purple-600 dark:text-purple-400 ring-1 ring-purple-500/30'
   : 'bg-gray-500/15 text-gray-500 ring-1 ring-gray-500/20';
-const srcLabel = s => s==='built-in'?t('Built-in'):s==='official'?t('Official'):s==='community'?t('Community'):s;
-const dotCls = k => k==='built-in'?'bg-emerald-500':k==='official'?'bg-brand':k==='community'?'bg-purple-500':'bg-gray-400';
+const srcLabel = s => s==='basis-labs'?'Basis Labs':s==='built-in'?t('Built-in'):s==='official'?t('Official'):s==='community'?t('Community'):s;
+const dotCls = k => k==='built-in'||k==='basis-labs'?'bg-emerald-500':k==='official'?'bg-brand':k==='community'?'bg-purple-500':'bg-gray-400';
 // Package image is a self-hosted path (icons/<id>.png) or null → fall back to the emoji icon.
 const imgSrc = u => /^([a-z][a-z0-9+.-]*:|\/)/i.test(u) ? u : '/packages/' + u.replace(/^\.\//,'');
 const imgOrIcon = p => p.image
@@ -2209,7 +2209,7 @@ function buildFilters(){
   const bySource = s => all.filter(p=>p.source===s).length;
   const sources = [
     {key:'all',label:t('All packages'),count:all.length},
-    {key:'built-in',label:t('Built-in'),count:bySource('built-in')},
+    {key:'basis-labs',label:'Basis Labs',count:bySource('basis-labs')},
     {key:'official',label:t('Official'),count:bySource('official')},
     {key:'community',label:t('Community'),count:bySource('community')},
   ];
