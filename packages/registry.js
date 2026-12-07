@@ -2078,6 +2078,9 @@ const badgeCls = s => s==='built-in'||s==='basis-labs' ? 'bg-emerald-500/15 text
   : s==='official' ? 'bg-brand/15 text-brand ring-1 ring-brand/30'
   : s==='community' ? 'bg-purple-500/15 text-purple-600 dark:text-purple-400 ring-1 ring-purple-500/30'
   : 'bg-gray-500/15 text-gray-500 ring-1 ring-gray-500/20';
+// A package can carry several sources at once (official and Basis Labs); older registry data has only source.
+const sourcesOf = p => Array.isArray(p.sources) && p.sources.length ? p.sources : (p.source ? [p.source] : []);
+const sourceBadges = p => sourcesOf(p).map(s=>`<span class="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide ${badgeCls(s)}">${esc(srcLabel(s))}</span>`).join('');
 const srcLabel = s => s==='basis-labs'||s==='built-in'?'Basis Labs':s==='official'?t('Official'):s==='community'?t('Community'):s;
 const dotCls = k => k==='built-in'||k==='basis-labs'?'bg-emerald-500':k==='official'?'bg-brand':k==='community'?'bg-purple-500':'bg-gray-400';
 // Package image is a self-hosted path (icons/<id>.png) or null → fall back to the emoji icon.
@@ -2162,7 +2165,7 @@ function load(){
     p.name.toLowerCase().includes(s) || p.id.toLowerCase().includes(s) ||
     (p.description||'').toLowerCase().includes(s) || (p.author||'').toLowerCase().includes(s) ||
     (p.tags||[]).some(t=>t.toLowerCase().includes(s)));
-  if(state.source!=='all') q = q.filter(p=>p.source===state.source);
+  if(state.source!=='all') q = q.filter(p=>sourcesOf(p).includes(state.source));
   if(state.category!=='all') q = q.filter(p=>p.category.toLowerCase()===state.category.toLowerCase());
   const by = {
     forks:(a,b)=>b.forks-a.forks, stars:(a,b)=>b.stars-a.stars,
@@ -2190,7 +2193,7 @@ function loadPackageLists(){
 
 function buildFilters(){
   const all = RAW;
-  const bySource = s => all.filter(p=>p.source===s).length;
+  const bySource = s => all.filter(p=>sourcesOf(p).includes(s)).length;
   const sources = [
     {key:'all',label:t('All packages'),count:all.length},
     {key:'basis-labs',label:'Basis Labs',count:bySource('basis-labs')},
@@ -2224,7 +2227,7 @@ function pkgCard(p){
         <div class="inline-flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-gray-100 text-xl ring-1 ring-gray-200 dark:bg-white/5 dark:ring-white/10">${imgOrIcon(p)}</div>
         <div class="min-w-0">
           <h3 class="flex flex-wrap items-center gap-2 font-semibold">${esc(p.name)}
-            <span class="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide ${badgeCls(p.source)}">${esc(srcLabel(p.source))}</span>${p.server?`<span title="${esc(t('Also installs into the Basis Server: its server code is compiled into the server build'))}" class="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide bg-sky-500/15 text-sky-600 dark:text-sky-400 ring-1 ring-sky-500/30">${t('Server')}</span>`:''}</h3>
+            ${sourceBadges(p)}${p.server?`<span title="${esc(t('Also installs into the Basis Server: its server code is compiled into the server build'))}" class="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide bg-sky-500/15 text-sky-600 dark:text-sky-400 ring-1 ring-sky-500/30">${t('Server')}</span>`:''}</h3>
           <p class="text-xs text-gray-500 dark:text-gray-400">${t('by {author}',{author:esc(p.author)})}${hostOf(p)?' · '+hostOf(p):''}${p.basisVersion?' · Basis '+esc(p.basisVersion):''}</p>
         </div>
       </div>
@@ -2246,7 +2249,7 @@ function pkgRow(p){
       <div class="min-w-0 flex-1">
         <h3 class="flex flex-wrap items-center gap-2 font-semibold">
           <span class="truncate">${esc(p.name)}</span>
-          <span class="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide ${badgeCls(p.source)}">${esc(srcLabel(p.source))}</span>${p.server?`<span title="${esc(t('Also installs into the Basis Server: its server code is compiled into the server build'))}" class="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide bg-sky-500/15 text-sky-600 dark:text-sky-400 ring-1 ring-sky-500/30">${t('Server')}</span>`:''}
+          ${sourceBadges(p)}${p.server?`<span title="${esc(t('Also installs into the Basis Server: its server code is compiled into the server build'))}" class="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide bg-sky-500/15 text-sky-600 dark:text-sky-400 ring-1 ring-sky-500/30">${t('Server')}</span>`:''}
           <span class="text-xs font-normal text-gray-500 dark:text-gray-400">${t('by {author}',{author:esc(p.author)})}${hostOf(p)?' · '+hostOf(p):''}${p.basisVersion?' · Basis '+esc(p.basisVersion):''}</span>
         </h3>
         <p class="mt-0.5 truncate text-sm text-gray-600 dark:text-gray-300">${esc(p.description)}</p>
@@ -2298,7 +2301,7 @@ function openDetail(id){
     <div class="flex items-start gap-4 border-b border-gray-200 p-6 dark:border-white/10">
       <div class="inline-flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-gray-100 text-3xl ring-1 ring-gray-200 dark:bg-white/5 dark:ring-white/10">${imgOrIcon(p)}</div>
       <div class="min-w-0 flex-1">
-        <h2 class="flex flex-wrap items-center gap-2 text-xl font-bold">${esc(p.name)} <span class="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide ${badgeCls(p.source)}">${esc(srcLabel(p.source))}</span>${p.server?`<span title="${esc(t('Also installs into the Basis Server: its server code is compiled into the server build'))}" class="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide bg-sky-500/15 text-sky-600 dark:text-sky-400 ring-1 ring-sky-500/30">${t('Server')}</span>`:''}</h2>
+        <h2 class="flex flex-wrap items-center gap-2 text-xl font-bold">${esc(p.name)} ${sourceBadges(p)}${p.server?`<span title="${esc(t('Also installs into the Basis Server: its server code is compiled into the server build'))}" class="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide bg-sky-500/15 text-sky-600 dark:text-sky-400 ring-1 ring-sky-500/30">${t('Server')}</span>`:''}</h2>
         <p class="mt-1 text-sm text-gray-500 dark:text-gray-400">${t('by {author}',{author:p.authorUrl?`<a href="${esc(safeUrl(p.authorUrl))}" target="_blank" rel="noopener noreferrer" class="underline hover:text-brand">${esc(p.author)}</a>`:esc(p.author)})} · ${esc(p.category)}${hostOf(p)?' · '+hostOf(p):''}</p>
       </div>
       <button onclick="closeModals()" class="text-2xl leading-none text-gray-400 hover:text-gray-700 dark:hover:text-gray-200">&times;</button>

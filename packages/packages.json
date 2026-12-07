@@ -12,6 +12,9 @@
       "material"
     ],
     "source": "community",
+    "sources": [
+      "community"
+    ],
     "gitUrl": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon",
     "repoUrl": "https://github.com/lilxyzw/lilToon",
     "unity": "2022.3",
@@ -218,6 +221,9 @@
       "material"
     ],
     "source": "community",
+    "sources": [
+      "community"
+    ],
     "gitUrl": "https://gitlab.com/s-ilent/SCSS.git",
     "repoUrl": "https://gitlab.com/s-ilent/SCSS",
     "unity": "6000.4",
@@ -256,6 +262,9 @@
       "vroid"
     ],
     "source": "community",
+    "sources": [
+      "community"
+    ],
     "gitUrl": "https://github.com/yuna0x0/watari-basis.git?path=/Packages/com.yuna0x0.basis.convert",
     "repoUrl": "https://github.com/yuna0x0/watari-basis",
     "unity": "6000.5",
@@ -568,6 +577,9 @@
       "server"
     ],
     "source": "community",
+    "sources": [
+      "community"
+    ],
     "gitUrl": "https://github.com/dooly123/Basis-Steam-Transport-Package.git",
     "repoUrl": "https://github.com/dooly123/Basis-Steam-Transport-Package",
     "unity": "6000.7",
@@ -609,6 +621,9 @@
       "networking"
     ],
     "source": "community",
+    "sources": [
+      "community"
+    ],
     "gitUrl": "https://github.com/dooly123/Basis-Steam-Lobby-Package.git",
     "repoUrl": "https://github.com/dooly123/Basis-Steam-Lobby-Package",
     "unity": "6000.7",
@@ -658,6 +673,9 @@
       "server"
     ],
     "source": "community",
+    "sources": [
+      "community"
+    ],
     "gitUrl": "https://github.com/dooly123/Basis-TCP-Transport-Package.git",
     "repoUrl": "https://github.com/dooly123/Basis-TCP-Transport-Package",
     "unity": "6000.7",
@@ -698,6 +716,9 @@
       "Volumetric"
     ],
     "source": "community",
+    "sources": [
+      "community"
+    ],
     "gitUrl": "https://github.com/towneh/vrsl-urp.git",
     "repoUrl": "https://github.com/towneh/vrsl-urp",
     "unity": "6000.4",
@@ -996,6 +1017,10 @@
       "multiplayer"
     ],
     "source": "community",
+    "sources": [
+      "community",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/Toys0125/LANDiscovery.git",
     "repoUrl": "https://github.com/Toys0125/LANDiscovery",
     "unity": "6000.7",
@@ -1047,6 +1072,10 @@
       "shader"
     ],
     "source": "community",
+    "sources": [
+      "community",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/towneh/ltcgi.git",
     "repoUrl": "https://github.com/towneh/ltcgi",
     "unity": "2022.3",
@@ -1080,6 +1109,10 @@
       "media player"
     ],
     "source": "community",
+    "sources": [
+      "community",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/towneh/BasisLTCGIIntegration.git",
     "repoUrl": "https://github.com/towneh/BasisLTCGIIntegration",
     "basisVersion": "developer",
@@ -1124,6 +1157,9 @@
       "material"
     ],
     "source": "community",
+    "sources": [
+      "community"
+    ],
     "gitUrl": "https://github.com/poiyomi/ThryEditor.git",
     "repoUrl": "https://github.com/poiyomi/ThryEditor",
     "unity": "2021.3",
@@ -1331,6 +1367,9 @@
       "urp"
     ],
     "source": "community",
+    "sources": [
+      "community"
+    ],
     "gitUrl": "https://github.com/poiyomi/PoiyomiToonShader.git",
     "repoUrl": "https://github.com/poiyomi/PoiyomiToonShader",
     "unity": "2021.3",
@@ -1582,6 +1621,9 @@
       "pro"
     ],
     "source": "community",
+    "sources": [
+      "community"
+    ],
     "gitUrl": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git",
     "repoUrl": "https://github.com/poiyomi/Poiyomi-Pro-Downloader",
     "unity": "2021.3",
@@ -1865,6 +1907,10 @@
       "locomotion"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisSnapControls.git",
     "repoUrl": "https://github.com/BasisVR/BasisSnapControls",
     "unity": "6000.7",
@@ -1903,6 +1949,10 @@
       "syphon"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisCamera.git",
     "repoUrl": "https://github.com/BasisVR/BasisCamera",
     "unity": "6000.7",
@@ -1946,6 +1996,10 @@
       "animation"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisSceneCapture.git",
     "repoUrl": "https://github.com/BasisVR/BasisSceneCapture",
     "unity": "6000.7",
@@ -1990,6 +2044,10 @@
       "logs"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisDeveloperExceptions.git",
     "repoUrl": "https://github.com/BasisVR/BasisDeveloperExceptions",
     "unity": "6000.7",
@@ -2027,6 +2085,10 @@
       "replay"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisDeveloperRecorder.git",
     "repoUrl": "https://github.com/BasisVR/BasisDeveloperRecorder",
     "unity": "6000.7",
@@ -2068,6 +2130,10 @@
       "stats"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisDeveloperStreamingMeta.git",
     "repoUrl": "https://github.com/BasisVR/BasisDeveloperStreamingMeta",
     "unity": "6000.7",
@@ -2106,6 +2172,10 @@
       "scenes"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisExamples.git",
     "repoUrl": "https://github.com/BasisVR/BasisExamples",
     "unity": "6000.7",
@@ -2150,6 +2220,10 @@
       "lighting"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisGlobalIllumination.git",
     "repoUrl": "https://github.com/BasisVR/BasisGlobalIllumination",
     "unity": "6000.7",
@@ -2187,6 +2261,10 @@
       "sharing"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisImagePickup.git",
     "repoUrl": "https://github.com/BasisVR/BasisImagePickup",
     "unity": "6000.7",
@@ -2230,6 +2308,10 @@
       "prop"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisInspector.git",
     "repoUrl": "https://github.com/BasisVR/BasisInspector",
     "unity": "6000.7",
@@ -2270,6 +2352,10 @@
       "lighting"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisAudioLinkIntegration.git",
     "repoUrl": "https://github.com/BasisVR/BasisAudioLinkIntegration",
     "unity": "6000.7",
@@ -2309,6 +2395,10 @@
       "openxr"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisMetaBodyTrackingIntegration.git",
     "repoUrl": "https://github.com/BasisVR/BasisMetaBodyTrackingIntegration",
     "unity": "6000.7",
@@ -2348,6 +2438,10 @@
       "trackers"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisSlimeVRIntegration.git",
     "repoUrl": "https://github.com/BasisVR/BasisSlimeVRIntegration",
     "unity": "6000.7",
@@ -2386,6 +2480,10 @@
       "openxr"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisTrackerObjectsIntegration.git",
     "repoUrl": "https://github.com/BasisVR/BasisTrackerObjectsIntegration",
     "unity": "6000.7",
@@ -2427,6 +2525,10 @@
       "media player"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisYtDlpIntegration.git",
     "repoUrl": "https://github.com/BasisVR/BasisYtDlpIntegration",
     "unity": "6000.7",
@@ -2467,6 +2569,10 @@
       "face tracking"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisMediaPipe.git",
     "repoUrl": "https://github.com/BasisVR/BasisMediaPipe",
     "unity": "6000.7",
@@ -2516,6 +2622,10 @@
       "media player"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisMediaPlayer.git",
     "repoUrl": "https://github.com/BasisVR/BasisMediaPlayer",
     "unity": "6000.7",
@@ -2558,6 +2668,10 @@
       "prop"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisPoolTable.git",
     "repoUrl": "https://github.com/BasisVR/BasisPoolTable",
     "unity": "6000.7",
@@ -2602,6 +2716,10 @@
       "networking"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisServersPanel.git",
     "repoUrl": "https://github.com/BasisVR/BasisServersPanel",
     "unity": "6000.7",
@@ -2642,6 +2760,10 @@
       "lighting"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisRTAO.git",
     "repoUrl": "https://github.com/BasisVR/BasisRTAO",
     "unity": "6000.7",
@@ -2678,6 +2800,10 @@
       "streaming"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisScreenShare.git",
     "repoUrl": "https://github.com/BasisVR/BasisScreenShare",
     "unity": "6000.7",
@@ -2721,6 +2847,10 @@
       "networking"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisTrackerObjects.git",
     "repoUrl": "https://github.com/BasisVR/BasisTrackerObjects",
     "unity": "6000.7",
@@ -2759,6 +2889,10 @@
       "physics"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisVehicles.git",
     "repoUrl": "https://github.com/BasisVR/BasisVehicles",
     "unity": "6000.7",
@@ -2799,6 +2933,10 @@
       "debugging"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisVisualTrackers.git",
     "repoUrl": "https://github.com/BasisVR/BasisVisualTrackers",
     "unity": "6000.7",
@@ -2832,6 +2970,10 @@
       "vr"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/BasisWebXR.git",
     "repoUrl": "https://github.com/BasisVR/BasisWebXR",
     "unity": "6000.7",
@@ -2871,6 +3013,10 @@
       "urp"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/URPVolumetricFog.git",
     "repoUrl": "https://github.com/BasisVR/URPVolumetricFog",
     "unity": "6000.7",
@@ -2905,6 +3051,10 @@
       "plugin"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/MediaPipeUnityPlugin.git",
     "repoUrl": "https://github.com/BasisVR/MediaPipeUnityPlugin",
     "unity": "6000.7",
@@ -2943,6 +3093,10 @@
       "shaders"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/audiolink.git",
     "repoUrl": "https://github.com/BasisVR/audiolink",
     "unity": "6000.7",
@@ -2976,6 +3130,10 @@
       "steam audio"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/steam-audio.git",
     "repoUrl": "https://github.com/BasisVR/steam-audio",
     "unity": "6000.7",
@@ -3010,6 +3168,10 @@
       "hai"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/HVRBasisComms.git",
     "repoUrl": "https://github.com/BasisVR/HVRBasisComms",
     "unity": "6000.7",
@@ -3051,6 +3213,10 @@
       "hai"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/HVRBasisFreehandMenu.git",
     "repoUrl": "https://github.com/BasisVR/HVRBasisFreehandMenu",
     "unity": "6000.7",
@@ -3087,6 +3253,10 @@
       "hai"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/HVRBasisNDMF.git",
     "repoUrl": "https://github.com/BasisVR/HVRBasisNDMF",
     "unity": "6000.7",
@@ -3119,6 +3289,10 @@
       "hai"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/HVRLicenseReview.git",
     "repoUrl": "https://github.com/BasisVR/HVRLicenseReview",
     "unity": "6000.7",
@@ -3150,6 +3324,10 @@
       "windows"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/KlakSpout.git",
     "repoUrl": "https://github.com/BasisVR/KlakSpout",
     "unity": "6000.7",
@@ -3186,6 +3364,10 @@
       "macos"
     ],
     "source": "basis-labs",
+    "sources": [
+      "official",
+      "basis-labs"
+    ],
     "gitUrl": "https://github.com/BasisVR/KlakSyphon.git",
     "repoUrl": "https://github.com/BasisVR/KlakSyphon",
     "unity": "6000.7",
