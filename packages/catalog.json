@@ -4,10 +4,10 @@
   "packages": {
     "jp.lilxyzw.liltoon": {
       "versions": {
-        "2.3.4": {
+        "2.4.1": {
           "name": "jp.lilxyzw.liltoon",
           "displayName": "lilToon",
-          "version": "2.3.4",
+          "version": "2.4.1",
           "description": "Feature-rich toon shader.",
           "unity": "2022.3",
           "license": "MIT",
@@ -24,9 +24,353 @@
             "shader",
             "material"
           ],
-          "stars": 1478,
-          "forks": 171,
-          "updated": "2026-06-25"
+          "stars": 1628,
+          "forks": 189,
+          "updated": "2026-10-20",
+          "ref": "2.4.1",
+          "commit": "e698a2f791bd28dd1aabf227c74f14bedeca3587"
+        },
+        "2.4.0": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.4.0",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.4.0",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.4.0",
+          "commit": "582a703a79cfc28ba67f540ed4ea63cc2c4b1e7b"
+        },
+        "2.3.4": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.3.4",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.3.4",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.3.4",
+          "commit": "252fd8cfc46106d4967e95b3f2c788418502f227"
+        },
+        "2.3.3": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.3.3",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.3.3",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.3.3",
+          "commit": "6ef0cc43b7d56d27f516ea27717faf08486b2842"
+        },
+        "2.3.2": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.3.2",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.3.2",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.3.2",
+          "commit": "56d5095b02e795bc60b5f80f72558d7835c5c14e"
+        },
+        "2.3.1": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.3.1",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.3.1",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.3.1",
+          "commit": "c7544c9dbe88a9de2bc562bfde24a9159c6b9236"
+        },
+        "2.3.0": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.3.0",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.3.0",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.3.0",
+          "commit": "474de3c7e34f48cdda548db7fcf4c940c2191685"
+        },
+        "2.2.1": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.2.1",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.2.1",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.2.1",
+          "commit": "dda4493635c138c48a1e481eed9699e240db6d05"
+        },
+        "2.2.0": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.2.0",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.2.0",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.2.0",
+          "commit": "4506df4740fcc07f3120a65d788001d9e6ecdcd2"
+        },
+        "2.1.10": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.1.10",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.1.10",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.1.10",
+          "commit": "c6e376a14df53487184583022f7eed924d4f0eaa"
+        },
+        "2.1.9": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.1.9",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.1.9",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.1.9",
+          "commit": "f7bd2d8e4c43f8a4a832f85bb76f586cfafdf079"
+        },
+        "2.1.8": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.1.8",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.1.8",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.1.8",
+          "commit": "9ac1ca51a137ad129f63047c1347acd01aee126e"
+        },
+        "2.1.7": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.1.7",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.1.7",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.1.7",
+          "commit": "748cdf78a7e260c466ce1d117e73dbf5616c55aa"
+        },
+        "2.1.6": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.1.6",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.1.6",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.1.6",
+          "commit": "65409df257f7a1366b4a4cecfa9bd6e10500023d"
+        },
+        "2.1.5": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.1.5",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.1.5",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.1.5",
+          "commit": "712470e708779e524b4f701d7647ff24b7f36e4d"
+        },
+        "2.1.4": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.1.4",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.1.4",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.1.4",
+          "commit": "1c758b0036d0e7dd7dd613c081396f56cd00f99e"
+        },
+        "2.1.3": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.1.3",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.1.3",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.1.3",
+          "commit": "c4a0009bde4f946f43b4134d2dc714f891136c14"
+        },
+        "2.1.2": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.1.2",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.1.2",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.1.2",
+          "commit": "9af9e02e28570be70342862758e59149fa1c5de3"
+        },
+        "2.1.1": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.1.1",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.1.1",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.1.1",
+          "commit": "0580e955961c17c960786f14d72e22bab08daced"
+        },
+        "2.1.0": {
+          "name": "jp.lilxyzw.liltoon",
+          "displayName": "lilToon",
+          "version": "2.1.0",
+          "description": "Feature-rich toon shader.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#2.1.0",
+          "author": {
+            "name": "lilxyzw",
+            "url": "https://github.com/lilxyzw"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.1.0",
+          "commit": "73559ca4600445f747d633a6d46f76693101a223"
         }
       }
     },
@@ -54,20 +398,25 @@
             "material"
           ],
           "stars": 49,
-          "forks": 41,
+          "forks": 135,
           "updated": "2026-10-05"
         }
       }
     },
     "com.yuna0x0.basis.convert": {
       "versions": {
-        "0.12.2": {
+        "0.13.2": {
           "name": "com.yuna0x0.basis.convert",
           "displayName": "Watari (Converter for Basis)",
-          "version": "0.12.2",
+          "version": "0.13.2",
           "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
           "unity": "6000.5",
           "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
           "url": "https://github.com/yuna0x0/watari-basis.git?path=/Packages/com.yuna0x0.basis.convert",
           "author": {
             "name": "yuna0x0",
@@ -88,9 +437,448 @@
             "vrm",
             "vroid"
           ],
-          "stars": 2,
-          "forks": 1,
-          "updated": "2026-10-07"
+          "stars": 6,
+          "forks": 2,
+          "updated": "2026-11-06",
+          "ref": "v0.13.2",
+          "commit": "a3e89c10f0ab9baf6850846eae62c41ddda21e3c"
+        },
+        "0.13.1": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.13.1",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.13.1",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.13.1",
+          "commit": "15b24e4daa9ac68caa29aeec98d1bf7a0c28bd31"
+        },
+        "0.13.0": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.13.0",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.13.0",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.13.0",
+          "commit": "086c8223c1ff308f18fb9dfc0cfa5c6f3f1df406"
+        },
+        "0.12.2": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.12.2",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.12.2",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.12.2",
+          "commit": "367be61ab767ff5dc4a0a1a6b4f056e2d6e677c1"
+        },
+        "0.12.1": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.12.1",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.12.1",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.12.1",
+          "commit": "c508cab04a69cf763b9e20fcf953f1ae05a3b7c4"
+        },
+        "0.12.0": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.12.0",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.12.0",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.12.0",
+          "commit": "39c17553e750512951430867de9b34ad4d170de6"
+        },
+        "0.11.1": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.11.1",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.11.1",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.11.1",
+          "commit": "ff1bb766fb07d1254baf6daafd91d07af827e0ad"
+        },
+        "0.11.0": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.11.0",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.11.0",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.11.0",
+          "commit": "a3d87b707e64e5ecebfc7c81b1d53fbc9e7b2ce9"
+        },
+        "0.10.0": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.10.0",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.10.0",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.10.0",
+          "commit": "f5afdebb34d0128360c32564e2e32cc394080376"
+        },
+        "0.9.2": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.9.2",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.9.2",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.9.2",
+          "commit": "277d11a771b7d0bfb64f9dd4a75385084d74ff29"
+        },
+        "0.9.1": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.9.1",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.9.1",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.9.1",
+          "commit": "d7208cfb3f5600deb7949746f9f04b60bf61a971"
+        },
+        "0.9.0": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.9.0",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.9.0",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.9.0",
+          "commit": "522a98fb3c4fc690339ea564c147823dcf2821ab"
+        },
+        "0.8.5": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.8.5",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.8.5",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.8.5",
+          "commit": "eb594b29dba56b6b82357d877f975b9720c6a5aa"
+        },
+        "0.8.4": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.8.4",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.8.4",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.8.4",
+          "commit": "b84ac2c79958fe63426c08039e6a9df5efb1e216"
+        },
+        "0.8.3": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.8.3",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.0",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.8.3",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.8.3",
+          "commit": "34a422c688e3795212413f1feb86d09cbafd7a8d"
+        },
+        "0.8.2": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.8.2",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.0",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.8.2",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.8.2",
+          "commit": "b2d1e59fb2f7b491a30ff4c7b865dc6ae528b717"
+        },
+        "0.8.1": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.8.1",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.0",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.8.1",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.8.1",
+          "commit": "ee17757d43b1d70e7ad33f1cf4a5dd5d451a4007"
+        },
+        "0.8.0": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.8.0",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.0",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.8.0",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.8.0",
+          "commit": "58a65d95b981e467a0f1a5c693726833b25cc524"
+        },
+        "0.7.0": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.7.0",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.0",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.7.0",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.7.0",
+          "commit": "7aa80e3bcc30852d4c4295e4e286f8d1f5eab014"
+        },
+        "0.6.0": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.6.0",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+          "unity": "6000.5",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.0",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.6.0",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.6.0",
+          "commit": "634d20725f343cc6fc54455953bca45bcf5ff488"
         }
       }
     },
@@ -103,6 +891,10 @@
           "description": "Steam network transport for Basis. Adds the 'steam' network stack: players connect to a host's or a dedicated server's Steam ID (steam:<SteamID64>) over the Steam relay, with no port forwarding and no exposed IP address. Unity on Windows, Linux and macOS, and the Basis Server through the Basis Package Manager.",
           "unity": "6000.7",
           "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.basis.server": "1.0.0"
+          },
           "url": "https://github.com/dooly123/Basis-Steam-Transport-Package.git",
           "author": {
             "name": "dooly123",
@@ -121,7 +913,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-10-10",
+          "updated": "2026-10-12",
           "server": true
         }
       }
@@ -136,6 +928,12 @@
           "unity": "6000.7",
           "license": "MIT",
           "dependencies": {
+            "com.basis.common": "0.0.1",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.framework": "0.0.1",
+            "com.basis.server": "1.0.0",
+            "com.basis.provider.servers": "0.0.1",
+            "com.basis.transport.litenetlib": "1.0.0",
             "com.basis.transport.steam": "0.1.0"
           },
           "url": "https://github.com/dooly123/Basis-Steam-Lobby-Package.git",
@@ -156,7 +954,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-10-10"
+          "updated": "2026-11-08"
         }
       }
     },
@@ -169,6 +967,10 @@
           "description": "WebSocket network transport for Basis. Web builds connect through it, and native clients can use it on networks that block UDP. Adds the 'websocket' network stack to the client and, through the Basis Server package manager, to the server.",
           "unity": "6000.7",
           "license": "MIT",
+          "dependencies": {
+            "com.basis.server": "1.0.0",
+            "com.basis.transport.litenetlib": "1.0.0"
+          },
           "url": "https://github.com/dooly123/Basis-TCP-Transport-Package.git",
           "author": {
             "name": "dooly123",
@@ -186,19 +988,19 @@
             "browser",
             "server"
           ],
-          "stars": 0,
+          "stars": 1,
           "forks": 0,
-          "updated": "2026-10-10",
+          "updated": "2026-11-08",
           "server": true
         }
       }
     },
     "town.mr.vrsl-urp": {
       "versions": {
-        "0.3.1": {
+        "0.3.3": {
           "name": "town.mr.vrsl-urp",
           "displayName": "VR Stage Lighting URP",
-          "version": "0.3.1",
+          "version": "0.3.3",
           "description": "Realtime stage lighting and raymarched beams for Unity 6000.4+ and URP 17.4+, driven by DMX or AudioLink. Adds its render passes at runtime and leaves your URP asset and renderer alone. Installs beside com.acchosen.vr-stage-lighting: asset GUIDs, shader names and runtime globals don't collide.",
           "unity": "6000.4",
           "license": "MIT",
@@ -221,9 +1023,434 @@
             "DMX",
             "Volumetric"
           ],
+          "stars": 1,
+          "forks": 1,
+          "updated": "2026-11-21",
+          "ref": "v0.3.3",
+          "commit": "6457dea2d014603205d4700f5434276f083c984f"
+        },
+        "0.3.2": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.2",
+          "description": "Realtime stage lighting and raymarched beams for Unity 6000.4+ and URP 17.4+, driven by DMX or AudioLink. Adds its render passes at runtime and leaves your URP asset and renderer alone. Installs beside com.acchosen.vr-stage-lighting: asset GUIDs, shader names and runtime globals don't collide.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.2",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
           "stars": 0,
           "forks": 0,
-          "updated": "2026-10-12"
+          "ref": "v0.3.2",
+          "commit": "4c20e76c1055c2d44438ab18734f25ba6dcebad1"
+        },
+        "0.3.1": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.1",
+          "description": "Realtime stage lighting and raymarched beams for Unity 6000.4+ and URP 17.4+, driven by DMX or AudioLink. Adds its render passes at runtime and leaves your URP asset and renderer alone. Installs beside com.acchosen.vr-stage-lighting: asset GUIDs, shader names and runtime globals don't collide.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.1",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.1",
+          "commit": "9438d603be13d2385ae7909bbfac55a533aa3fbe"
+        },
+        "0.3.0": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.0",
+          "description": "Realtime stage lighting and raymarched beams for Unity 6000.4+ and URP 17.4+, driven by DMX or AudioLink. Adds its render passes at runtime and leaves your URP asset and renderer alone. Installs beside com.acchosen.vr-stage-lighting: asset GUIDs, shader names and runtime globals don't collide.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.0",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.0",
+          "commit": "2bcddcce2c33c52039f144157b3b0d7b709490d5"
+        },
+        "0.3.0-rc.13": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.0-rc.13",
+          "description": "Realtime stage lighting and raymarched beams for Unity 6000.4+ and URP 17.4+, driven by DMX or AudioLink. Adds its render passes at runtime and leaves your URP asset and renderer alone. Installs beside com.acchosen.vr-stage-lighting: asset GUIDs, shader names and runtime globals don't collide.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.0-rc.13",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.0-rc.13",
+          "commit": "6fe002b1ae2c9b3c5d5df427e7ef235278fbb350"
+        },
+        "0.3.0-rc.12": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.0-rc.12",
+          "description": "Realtime stage lighting and raymarched beams for Unity 6000.4+ and URP 17.4+, driven by DMX or AudioLink. Adds its render passes at runtime and leaves your URP asset and renderer alone. Installs beside com.acchosen.vr-stage-lighting: asset GUIDs, shader names and runtime globals don't collide.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.0-rc.12",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.0-rc.12",
+          "commit": "464754ae8afe636c0588e9c0b18a8a7db1cd3ea8"
+        },
+        "0.3.0-rc.11": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.0-rc.11",
+          "description": "Realtime stage lighting and raymarched beams for Unity 6000.4+ and URP 17.4+, driven by DMX or AudioLink. Adds its render passes at runtime and leaves your URP asset and renderer alone. Installs beside com.acchosen.vr-stage-lighting: asset GUIDs, shader names and runtime globals don't collide.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.0-rc.11",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.0-rc.11",
+          "commit": "938410fe21176f55840100bf2a09c419f767be7f"
+        },
+        "0.3.0-rc.10": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.0-rc.10",
+          "description": "Realtime stage lighting and raymarched beams for Unity 6000.4+ and URP 17.4+, driven by DMX or AudioLink. Adds its render passes at runtime and leaves your URP asset and renderer alone. Installs beside com.acchosen.vr-stage-lighting: asset GUIDs, shader names and runtime globals don't collide.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.0-rc.10",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.0-rc.10",
+          "commit": "a53151130e5d6d1a84ada26e68dac1312678a35f"
+        },
+        "0.3.0-rc.9": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.0-rc.9",
+          "description": "Realtime stage lighting and raymarched beams for Unity 6000.4+ and URP 17.4+, driven by DMX or AudioLink. Adds its render passes at runtime and leaves your URP asset and renderer alone. Installs beside com.acchosen.vr-stage-lighting: asset GUIDs, shader names and runtime globals don't collide.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.0-rc.9",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.0-rc.9",
+          "commit": "cf1e14a363ff62db7c14afc2e722848b1c938685"
+        },
+        "0.3.0-rc.8": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.0-rc.8",
+          "description": "Realtime stage lighting and raymarched beams for Unity 6000.4+ and URP 17.4+, driven by DMX or AudioLink. Adds its render passes at runtime and leaves your URP asset and renderer alone. Installs beside com.acchosen.vr-stage-lighting: asset GUIDs, shader names and runtime globals don't collide.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.0-rc.8",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.0-rc.8",
+          "commit": "adac00e72c86348dfc2ef81cf69a05899ffd6046"
+        },
+        "0.3.0-rc.7": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.0-rc.7",
+          "description": "Realtime stage lighting and raymarched beams for Unity 6000.4+ and URP 17.4+, driven by DMX or AudioLink. Adds its render passes at runtime and leaves your URP asset and renderer alone. Installs beside com.acchosen.vr-stage-lighting: asset GUIDs, shader names and runtime globals don't collide.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.0-rc.7",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.0-rc.7",
+          "commit": "82a6a2026a3775690510f5e428c09ed4b333cf60"
+        },
+        "0.3.0-rc.6": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.0-rc.6",
+          "description": "Realtime stage lighting and raymarched beams for Unity 6000.4+ and URP 17.4+, driven by DMX or AudioLink. Adds its render passes at runtime and leaves your URP asset and renderer alone. Installs beside com.acchosen.vr-stage-lighting: asset GUIDs, shader names and runtime globals don't collide.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.0-rc.6",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.0-rc.6",
+          "commit": "a6b738327f378f4fa0c0bf70f129000c11481a82"
+        },
+        "0.3.0-rc.5": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.0-rc.5",
+          "description": "Realtime stage lighting and raymarched beams for Unity 6000.4+ and URP 17.4+, driven by DMX or AudioLink. Adds its render passes at runtime and leaves your URP asset and renderer alone. Installs beside com.acchosen.vr-stage-lighting: asset GUIDs, shader names and runtime globals don't collide.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.0-rc.5",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.0-rc.5",
+          "commit": "c9d17439ff93cbafc1c6375c7034f216ef87c062"
+        },
+        "0.3.0-rc.4": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.0-rc.4",
+          "description": "Standalone Unity 6 / URP 17+ realtime lighting and raymarched volumetric beams driven from DMX or AudioLink data. Render-pass injection at runtime, no URP Renderer Feature changes, no project-side renderer settings touched. Co-installable with com.acchosen.vr-stage-lighting (asset GUIDs, shader names, and runtime globals are namespaced to avoid collision); existing upstream scenes continue to work alongside.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.0-rc.4",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.0-rc.4",
+          "commit": "e73f548f0f37b84eedcd1e742f0f066512ee3cf4"
+        },
+        "0.3.0-rc.3": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.0-rc.3",
+          "description": "Standalone Unity 6 / URP 17+ realtime lighting and raymarched volumetric beams driven from DMX or AudioLink data. Render-pass injection at runtime, no URP Renderer Feature changes, no project-side renderer settings touched. Co-installable with com.acchosen.vr-stage-lighting (asset GUIDs, shader names, and runtime globals are namespaced to avoid collision); existing upstream scenes continue to work alongside.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.0-rc.3",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.0-rc.3",
+          "commit": "2aed30919d4f036b0755affec8ab699784c0c197"
+        },
+        "0.3.0-rc.2": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.0-rc.2",
+          "description": "Standalone Unity 6 / URP 17+ realtime lighting and raymarched volumetric beams driven from DMX or AudioLink data. Render-pass injection at runtime, no URP Renderer Feature changes, no project-side renderer settings touched. Co-installable with com.acchosen.vr-stage-lighting (asset GUIDs, shader names, and runtime globals are namespaced to avoid collision); existing upstream scenes continue to work alongside.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0",
+            "com.llealloo.audiolink": "3.1.2"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.0-rc.2",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.0-rc.2",
+          "commit": "5429b2988ce0f7cb3e88f59d074027aca4b32029"
+        },
+        "0.3.0-rc.1": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.3.0-rc.1",
+          "description": "Standalone Unity 6 / URP 17+ realtime lighting and raymarched volumetric beams driven from DMX or AudioLink data. Render-pass injection at runtime, no URP Renderer Feature changes, no project-side renderer settings touched. Co-installable with com.acchosen.vr-stage-lighting (asset GUIDs, shader names, and runtime globals are namespaced to avoid collision); existing upstream scenes continue to work alongside.",
+          "unity": "6000.4",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0",
+            "com.llealloo.audiolink": "3.1.2"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.3.0-rc.1",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.3.0-rc.1",
+          "commit": "a2fc65ebfdee09484e1f8e33963e27d2bad4b57d"
+        },
+        "0.2.0-rc.6": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.2.0-rc.6",
+          "description": "Standalone Unity 6 / URP 17+ realtime lighting and raymarched volumetric beams driven from DMX or AudioLink data. Render-pass injection at runtime, no URP Renderer Feature changes, no project-side renderer settings touched. Co-installable with com.acchosen.vr-stage-lighting (asset GUIDs, shader names, and runtime globals are namespaced to avoid collision); existing upstream scenes continue to work alongside.",
+          "unity": "6000.0",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.0.0",
+            "com.unity.ugui": "2.0.0",
+            "com.llealloo.audiolink": "3.1.2"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.2.0-rc.6",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.2.0-rc.6",
+          "commit": "938d221d2a34aa0e15f5bf471abbab2595b191ee"
+        },
+        "0.2.0-rc.5": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.2.0-rc.5",
+          "description": "Standalone Unity 6 / URP 17+ realtime lighting and raymarched volumetric beams driven from DMX or AudioLink data. Render-pass injection at runtime, no URP Renderer Feature changes, no project-side renderer settings touched. Co-installable with com.acchosen.vr-stage-lighting (asset GUIDs, shader names, and runtime globals are namespaced to avoid collision); existing upstream scenes continue to work alongside.",
+          "unity": "6000.0",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.0.0",
+            "com.unity.ugui": "2.0.0",
+            "com.llealloo.audiolink": "3.1.2"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.2.0-rc.5",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.2.0-rc.5",
+          "commit": "af9532d2f171476cd4e9a5fa9be3e36bc6b36346"
+        },
+        "0.2.0-rc.4": {
+          "name": "town.mr.vrsl-urp",
+          "displayName": "VR Stage Lighting URP",
+          "version": "0.2.0-rc.4",
+          "description": "Standalone Unity 6 / URP 17+ realtime lighting and raymarched volumetric beams driven from DMX or AudioLink data. Render-pass injection at runtime, no URP Renderer Feature changes, no project-side renderer settings touched. Co-installable with com.acchosen.vr-stage-lighting (asset GUIDs, shader names, and runtime globals are namespaced to avoid collision); existing upstream scenes continue to work alongside.",
+          "unity": "6000.0",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.0.0",
+            "com.unity.ugui": "2.0.0",
+            "com.llealloo.audiolink": "3.1.2"
+          },
+          "url": "https://github.com/towneh/vrsl-urp.git#v0.2.0-rc.4",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.2.0-rc.4",
+          "commit": "297b84592114fc9db8044eb664391df41bd8856e"
         }
       }
     },
@@ -236,6 +1463,12 @@
           "description": "Finds Basis servers on your local network. Servers on the same LAN appear in the Servers panel by themselves, with no address to type, and a hosted session can be shown to the LAN from the host settings. Uses mDNS/DNS-SD. Install it into the Unity project to browse and announce, and into a Basis Server through the Basis Package Manager to announce dedicated servers.",
           "unity": "6000.7",
           "license": "MIT",
+          "dependencies": {
+            "com.basis.framework": "0.0.1",
+            "com.basis.server": "1.0.0",
+            "com.basis.provider.servers": "0.0.1",
+            "nuget.meamod.dns": "1.0.71"
+          },
           "url": "https://github.com/Toys0125/LANDiscovery.git",
           "author": {
             "name": "Toys0125",
@@ -255,7 +1488,16 @@
           "stars": 0,
           "forks": 0,
           "updated": "2026-10-15",
-          "server": true
+          "server": true,
+          "ref": "v0.1.0",
+          "commit": "5ff091537bad13e91c5bf9e2cde1fc9e3b018d74",
+          "unityRelease": "0b4",
+          "basis": {
+            "from": "2026-10-14",
+            "channels": [
+              "experimental"
+            ]
+          }
         }
       }
     },
@@ -283,9 +1525,9 @@
             "video",
             "shader"
           ],
-          "stars": 539,
-          "forks": 36,
-          "updated": "2026-10-17"
+          "stars": 0,
+          "forks": 0,
+          "updated": "2026-10-18"
         }
       }
     },
@@ -297,6 +1539,11 @@
           "version": "0.1.0",
           "description": "LTCGI video lighting for Basis that matches the screen. A Basis Media Player's screen lights the room with what it actually shows, following its projection and placeholder, the part of the frame it crops, each panel of a screen built from several, and UV layouts that change while the world runs. Needs LTCGI 1.7.4 or later. For one screen showing the whole frame, Basis Video Texture Output into LTCGI's Video Texture is enough.",
           "license": "MIT OR Apache-2.0",
+          "dependencies": {
+            "com.basis.mediaplayer": "0.0.1",
+            "com.basis.sdk": "0.0.1",
+            "at.pimaker.ltcgi": "1.7.4"
+          },
           "url": "https://github.com/towneh/BasisLTCGIIntegration.git",
           "author": {
             "name": "towneh",
@@ -313,8 +1560,13 @@
             "media player"
           ],
           "stars": 0,
-          "forks": 0,
-          "updated": "2026-11-02"
+          "forks": 1,
+          "updated": "2026-11-16",
+          "ref": "v0.1.0",
+          "commit": "344602887277c5fe91c871726585dcf4c51eace5",
+          "basis": {
+            "from": "2026-07-08"
+          }
         }
       }
     },
@@ -343,16 +1595,360 @@
           ],
           "stars": 5,
           "forks": 4,
-          "updated": "2026-11-26"
+          "updated": "2026-12-07",
+          "ref": "2.74.4",
+          "commit": "dc341b6cb402b0cce4e05502cc5c3b5bbc18a0b7"
+        },
+        "2.74.3": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.74.3",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.74.3",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.74.3",
+          "commit": "16aa9d30913a495984975118c769e9897a6a8ac7"
+        },
+        "2.74.2": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.74.2",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.74.2",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.74.2",
+          "commit": "107c5d7201508b1ea4b887a543a077fd8fd75721"
+        },
+        "2.74.1": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.74.1",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.74.1",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.74.1",
+          "commit": "318edd40638355c998280ff347aa4cbd6f4b3478"
+        },
+        "2.74.0": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.74.0",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.74.0",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.74.0",
+          "commit": "51e527d7ecd66f8ef752a7205f08456f19e7fef9"
+        },
+        "2.73.9": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.73.9",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.73.9",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.73.9",
+          "commit": "5ae8ce8e7e1a452739db096ab04410d7d3c0cfc6"
+        },
+        "2.73.8": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.73.8",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.73.8",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.73.8",
+          "commit": "ddaa0902ce4da4b5de561aa8de9cae9f8d68ea78"
+        },
+        "2.73.7": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.73.7",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.73.7",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.73.7",
+          "commit": "b2de0577645dd577470857658de624f1f9c9c14f"
+        },
+        "2.73.6": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.73.6",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.73.6",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.73.6",
+          "commit": "96da74b3ecfc05c17e2dd3d0b08c8c7fbc1dbcc3"
+        },
+        "2.73.5": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.73.5",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.73.5",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.73.5",
+          "commit": "722deefcd662aa2078ecca43815ed650ba9e4f02"
+        },
+        "2.73.4": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.73.4",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.73.4",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.73.4",
+          "commit": "48b8436ef4f039b0c2b2ac5a47bbd75bc1bf68a4"
+        },
+        "2.73.3": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.73.3",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.73.3",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.73.3",
+          "commit": "a2f44bcc970752fd81e3bdd982ec57f2d3898059"
+        },
+        "2.73.2": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.73.2",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.73.2",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.73.2",
+          "commit": "5be1b105f65156b21ebaf7e166dcd2dd5497bdeb"
+        },
+        "2.73.1": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.73.1",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.73.1",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.73.1",
+          "commit": "4e16c34522a1b848926bfb623ae7c5ac8763a0b6"
+        },
+        "2.73.0": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.73.0",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.73.0",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.73.0",
+          "commit": "efee9e1fdf93182c60de9e51c6fe973454505e14"
+        },
+        "2.73.0-beta.2": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.73.0-beta.2",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.73.0-beta.2",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.73.0-beta.2",
+          "commit": "fb7b63b3c1c8ec35e5165d96dd65127d0765216b"
+        },
+        "2.73.0-beta.1": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.73.0-beta.1",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.73.0-beta.1",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.73.0-beta.1",
+          "commit": "0dcfcdcce411e16c28a555667b56334da098e342"
+        },
+        "2.72.8": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.72.8",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.72.8",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.72.8",
+          "commit": "3750996beb2c3aec744b826d16ce579df22b465f"
+        },
+        "2.72.7": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.72.7",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.72.7",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.72.7",
+          "commit": "53ff838767cc71190a1a6d1da5164618733240c8"
+        },
+        "2.72.6": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.72.6",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.72.6",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "2.72.6",
+          "commit": "03fa86122b3ca1cc947078c0aec781ff8613ab8f"
         }
       }
     },
     "com.poiyomi.toon": {
       "versions": {
-        "10.0.30": {
+        "10.0.32": {
           "name": "com.poiyomi.toon",
           "displayName": "Poiyomi Toon",
-          "version": "10.0.30",
+          "version": "10.0.32",
           "description": "Feature-rich toon shaders for avatars and worlds, with URP versions of the main, World, Grab Pass and Lil Fur shaders.",
           "unity": "2021.3",
           "license": "MIT",
@@ -373,18 +1969,398 @@
             "material",
             "urp"
           ],
-          "stars": 1686,
+          "stars": 1687,
           "forks": 207,
-          "updated": "2026-11-26"
+          "updated": "2026-12-06",
+          "ref": "v10.0.32",
+          "commit": "7eb9fc5d3ecec11e49dd6a8a1249858e6c3c4b84"
+        },
+        "10.0.31": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon",
+          "version": "10.0.31",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.74.4"
+          },
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v10.0.31",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v10.0.31",
+          "commit": "0cfa2e72eecc73244e788b30e5e94761ee1bb066"
+        },
+        "10.0.30": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon",
+          "version": "10.0.30",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.74.4"
+          },
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v10.0.30",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v10.0.30",
+          "commit": "d06bec7815cb9cb58fd345ff58bb45dc7b7359b2"
+        },
+        "10.0.29": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon",
+          "version": "10.0.29",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.74.4"
+          },
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v10.0.29",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v10.0.29",
+          "commit": "53a1087f9a2cd049fda580cc5a28fcf41e322e76"
+        },
+        "10.0.28": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon",
+          "version": "10.0.28",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.74.3"
+          },
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v10.0.28",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v10.0.28",
+          "commit": "4f103a1bd54f852b4f6869f3c32de8c7db0ea76e"
+        },
+        "10.0.27": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon",
+          "version": "10.0.27",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.74.3"
+          },
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v10.0.27",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v10.0.27",
+          "commit": "1dc84f6b131fbebabd4b177b61c26104393cf86a"
+        },
+        "10.0.26": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon",
+          "version": "10.0.26",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.74.3"
+          },
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v10.0.26",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v10.0.26",
+          "commit": "83d21a2045efa5111d10c419b1d0e7184e9fde64"
+        },
+        "10.0.25": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon",
+          "version": "10.0.25",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.74.3"
+          },
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v10.0.25",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v10.0.25",
+          "commit": "f275eefcc210b45e7a597e1a976de380e6a8b27c"
+        },
+        "10.0.24": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon",
+          "version": "10.0.24",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.74.3"
+          },
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v10.0.24",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v10.0.24",
+          "commit": "432493d41c901279561c34e74ab1e9efb4f9a01a"
+        },
+        "10.0.23": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon",
+          "version": "10.0.23",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.74.3"
+          },
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v10.0.23",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v10.0.23",
+          "commit": "0be5d97a4ce3c6ad1070283bc44108825c84bc9e"
+        },
+        "10.0.22": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon",
+          "version": "10.0.22",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.74.0"
+          },
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v10.0.22",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v10.0.22",
+          "commit": "5ef04e1fc03dea566f891906ac37f1ee160bfaaf"
+        },
+        "10.0.21": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon",
+          "version": "10.0.21",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.74.0"
+          },
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v10.0.21",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v10.0.21",
+          "commit": "d782f1a37e87c9b5332ac5a6dd8a85208880779f"
+        },
+        "10.0.20": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon",
+          "version": "10.0.20",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.74.0"
+          },
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#10.0.20",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "10.0.20",
+          "commit": "6c8000924c543f5d40f04d28ba8dd6544a071198"
+        },
+        "9.3.64": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon Shader",
+          "version": "9.3.64",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2019.4",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v9.3.64",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v9.3.64",
+          "commit": "e125e1c33cbfb860f59330799dd4d10a1097242d"
+        },
+        "9.3.63": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon Shader",
+          "version": "9.3.63",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2019.4",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v9.3.63",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v9.3.63",
+          "commit": "dd4f8df6a25f2f0c8146310140515ece813c5415"
+        },
+        "9.2.79": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon Shader",
+          "version": "9.2.79",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2019.4",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v9.2.79",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v9.2.79",
+          "commit": "0f4db4dffb66dab7978729be3999c16aa348b1d1"
+        },
+        "9.2.76": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon Shader",
+          "version": "9.2.76",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2019.4",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v9.2.76",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v9.2.76",
+          "commit": "cfee1b9f22fd15a7e4e9042463a2f85c686c618e"
+        },
+        "9.2.74": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon Shader",
+          "version": "9.2.74",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2019.4",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v9.2.74",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v9.2.74",
+          "commit": "a29c1d390566cfa9363c9ff9cb6631d0ec1169a3"
+        },
+        "9.2.73": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon Shader",
+          "version": "9.2.73",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2019.4",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v9.2.73",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v9.2.73",
+          "commit": "732b5b71dfa99cecfb88dd905d6f20a7e40db17f"
+        },
+        "9.2.69": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon Shader",
+          "version": "9.2.69",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2019.4",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v9.2.69",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v9.2.69",
+          "commit": "905960175fb9e17b39c76172fdc92456eab367bf"
         }
       }
     },
     "com.poiyomi.pro": {
       "versions": {
-        "11.0.51": {
+        "11.0.54": {
           "name": "com.poiyomi.pro",
           "displayName": "Poiyomi Pro",
-          "version": "11.0.51",
+          "version": "11.0.54",
           "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
           "unity": "2021.3",
           "license": "Poiyomi Pro EULA",
@@ -396,7 +2372,9 @@
             "name": "Poiyomi",
             "url": "https://github.com/poiyomi"
           },
+          "image": "icons/com.poiyomi.pro.png",
           "icon": "🎨",
+          "link": "https://www.poiyomi.com",
           "category": "Shaders",
           "source": "community",
           "tags": [
@@ -409,7 +2387,439 @@
           ],
           "stars": 1,
           "forks": 1,
-          "updated": "2026-12-02"
+          "updated": "2026-12-07",
+          "ref": "v11.0.54",
+          "commit": "8b90ac79578b99770268f5a4a39afaa2b7ff9b8d",
+          "unityRelease": "18f1"
+        },
+        "11.0.53": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.53",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.53",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.53",
+          "commit": "ae23dd4b5e9c9b37395baccf95d0788eda077b93",
+          "unityRelease": "18f1"
+        },
+        "11.0.52": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.52",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.52",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.52",
+          "commit": "616d62801776bec326be7daa7584101c4b530e7b",
+          "unityRelease": "18f1"
+        },
+        "11.0.51": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.51",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.51",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.51",
+          "commit": "b0486e64332cfac989bcb18367a0362ee90bd37b",
+          "unityRelease": "18f1"
+        },
+        "11.0.50": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.50",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1",
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.50",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.50",
+          "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
+          "unityRelease": "18f1"
+        },
+        "11.0.49": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.49",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1",
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.49",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.49",
+          "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
+          "unityRelease": "18f1"
+        },
+        "11.0.48": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.48",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1",
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.48",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.48",
+          "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
+          "unityRelease": "18f1"
+        },
+        "11.0.47": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.47",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1",
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.47",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.47",
+          "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
+          "unityRelease": "18f1"
+        },
+        "11.0.46": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.46",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1",
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.46",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.46",
+          "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
+          "unityRelease": "18f1"
+        },
+        "11.0.45": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.45",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1",
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.45",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.45",
+          "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
+          "unityRelease": "18f1"
+        },
+        "11.0.44": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.44",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1",
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.44",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.44",
+          "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
+          "unityRelease": "18f1"
+        },
+        "11.0.43": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.43",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1",
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.43",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.43",
+          "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
+          "unityRelease": "18f1"
+        },
+        "11.0.42": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.42",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1",
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.42",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.42",
+          "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
+          "unityRelease": "18f1"
+        },
+        "11.0.41": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.41",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1",
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.41",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.41",
+          "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
+          "unityRelease": "18f1"
+        },
+        "11.0.40": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.40",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1",
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.40",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.40",
+          "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
+          "unityRelease": "18f1"
+        },
+        "11.0.39": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.39",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.39",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.39",
+          "commit": "1317c6243a319181e7c7711d88c87146ea2cac41",
+          "unityRelease": "18f1"
+        },
+        "11.0.38": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.38",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.38",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.38",
+          "commit": "e26a3ddbf64ac3170361f1210b493f4822b50c70",
+          "unityRelease": "18f1"
+        },
+        "11.0.37": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.37",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.37",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.37",
+          "commit": "e26a3ddbf64ac3170361f1210b493f4822b50c70",
+          "unityRelease": "18f1"
+        },
+        "11.0.36": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.36",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.36",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.36",
+          "commit": "e26a3ddbf64ac3170361f1210b493f4822b50c70",
+          "unityRelease": "18f1"
+        },
+        "11.0.35": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.35",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.73.5"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.35",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.35",
+          "commit": "e26a3ddbf64ac3170361f1210b493f4822b50c70",
+          "unityRelease": "18f1"
         }
       }
     },
