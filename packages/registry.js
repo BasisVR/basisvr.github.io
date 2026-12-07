@@ -8,7 +8,6 @@ const I18N = {
     "Search package lists, authors, packages…": "パッケージリスト、作者、パッケージを検索…",
     "Search packages, authors, tags…": "パッケージ、作者、タグを検索…",
     "All packages": "すべてのパッケージ",
-    "Built-in": "内蔵",
     "Official": "公式",
     "Community": "コミュニティ",
     "All categories": "すべてのカテゴリ",
@@ -127,7 +126,6 @@ const I18N = {
     "Already installed it? Try opening again": "インストール済みですか？もう一度開いてみる"
   },
   "af": {
-    "Built-in": "Ingebou",
     "Official": "Amptelik",
     "Community": "Gemeenskap",
     "Copied!": "Gekopieer!",
@@ -252,7 +250,6 @@ const I18N = {
     "Adds all {n} packages to a project you already have.": "Voeg al {n} pakkette by 'n projek wat jy reeds het."
   },
   "fr": {
-    "Built-in": "Intégré",
     "Official": "Officiel",
     "Community": "Communauté",
     "Copied!": "Copié !",
@@ -377,7 +374,6 @@ const I18N = {
     "Adds all {n} packages to a project you already have.": "Ajoute les {n} paquets à un projet existant."
   },
   "de": {
-    "Built-in": "Eingebaut",
     "Official": "Offiziell",
     "Community": "Community",
     "Copied!": "Kopiert!",
@@ -502,7 +498,6 @@ const I18N = {
     "Adds all {n} packages to a project you already have.": "Fügt alle {n} Pakete einem bestehenden Projekt hinzu."
   },
   "es": {
-    "Built-in": "Integrado",
     "Official": "Oficial",
     "Community": "Comunidad",
     "Copied!": "¡Copiado!",
@@ -627,7 +622,6 @@ const I18N = {
     "Adds all {n} packages to a project you already have.": "Añade los {n} paquetes a un proyecto que ya tengas."
   },
   "es-mx": {
-    "Built-in": "Integrado",
     "Official": "Oficial",
     "Community": "Comunidad",
     "Copied!": "¡Copiado!",
@@ -752,7 +746,6 @@ const I18N = {
     "Adds all {n} packages to a project you already have.": "Agrega los {n} paquetes a un proyecto que ya tengas."
   },
   "it": {
-    "Built-in": "Integrato",
     "Official": "Ufficiale",
     "Community": "Community",
     "Copied!": "Copiato!",
@@ -877,7 +870,6 @@ const I18N = {
     "Adds all {n} packages to a project you already have.": "Aggiunge tutti i {n} pacchetti a un progetto che hai già."
   },
   "ar": {
-    "Built-in": "مدمجة",
     "Official": "رسمية",
     "Community": "مجتمعية",
     "Copied!": "تم النسخ!",
@@ -1002,7 +994,6 @@ const I18N = {
     "Adds all {n} packages to a project you already have.": "يضيف كل الحزم ({n}) إلى مشروع لديك بالفعل."
   },
   "pt": {
-    "Built-in": "Integrado",
     "Official": "Oficial",
     "Community": "Comunidade",
     "Copied!": "Copiado!",
@@ -1127,7 +1118,6 @@ const I18N = {
     "Adds all {n} packages to a project you already have.": "Adiciona todos os {n} pacotes a um projeto que você já tem."
   },
   "nl": {
-    "Built-in": "Ingebouwd",
     "Official": "Officieel",
     "Community": "Community",
     "Copied!": "Gekopieerd!",
@@ -1252,7 +1242,6 @@ const I18N = {
     "Adds all {n} packages to a project you already have.": "Voegt alle {n} pakketten toe aan een bestaand project."
   },
   "zh-hans": {
-    "Built-in": "内置",
     "Official": "官方",
     "Community": "社区",
     "Copied!": "已复制！",
@@ -1377,7 +1366,6 @@ const I18N = {
     "Adds all {n} packages to a project you already have.": "将全部 {n} 个扩展包添加到你已有的项目中。"
   },
   "ru": {
-    "Built-in": "Встроенный",
     "Official": "Официальный",
     "Community": "Сообщество",
     "Copied!": "Скопировано!",
@@ -1502,7 +1490,6 @@ const I18N = {
     "Adds all {n} packages to a project you already have.": "Добавляет все пакеты ({n}) в уже существующий проект."
   },
   "zh-hant": {
-    "Built-in": "內建",
     "Official": "官方",
     "Community": "社群",
     "Copied!": "已複製！",
@@ -1627,7 +1614,6 @@ const I18N = {
     "Adds all {n} packages to a project you already have.": "把全部 {n} 個套件加入你現有的專案。"
   },
   "hi": {
-    "Built-in": "बिल्ट-इन",
     "Official": "आधिकारिक",
     "Community": "कम्युनिटी",
     "Copied!": "कॉपी हो गया!",
@@ -1752,7 +1738,6 @@ const I18N = {
     "Adds all {n} packages to a project you already have.": "सभी {n} पैकेजों को आपके मौजूदा प्रोजेक्ट में जोड़ता है।"
   },
   "bn": {
-    "Built-in": "বিল্ট-ইন",
     "Official": "অফিসিয়াল",
     "Community": "কমিউনিটি",
     "Copied!": "কপি হয়েছে!",
@@ -1877,7 +1862,6 @@ const I18N = {
     "Adds all {n} packages to a project you already have.": "আপনার বিদ্যমান প্রজেক্টে সব {n}টি প্যাকেজ যোগ করে।"
   },
   "ur": {
-    "Built-in": "بلٹ اِن",
     "Official": "آفیشل",
     "Community": "کمیونٹی",
     "Copied!": "کاپی ہو گیا!",
@@ -2094,7 +2078,7 @@ const badgeCls = s => s==='built-in'||s==='basis-labs' ? 'bg-emerald-500/15 text
   : s==='official' ? 'bg-brand/15 text-brand ring-1 ring-brand/30'
   : s==='community' ? 'bg-purple-500/15 text-purple-600 dark:text-purple-400 ring-1 ring-purple-500/30'
   : 'bg-gray-500/15 text-gray-500 ring-1 ring-gray-500/20';
-const srcLabel = s => s==='basis-labs'?'Basis Labs':s==='built-in'?t('Built-in'):s==='official'?t('Official'):s==='community'?t('Community'):s;
+const srcLabel = s => s==='basis-labs'||s==='built-in'?'Basis Labs':s==='official'?t('Official'):s==='community'?t('Community'):s;
 const dotCls = k => k==='built-in'||k==='basis-labs'?'bg-emerald-500':k==='official'?'bg-brand':k==='community'?'bg-purple-500':'bg-gray-400';
 // Package image is a self-hosted path (icons/<id>.png) or null → fall back to the emoji icon.
 const imgSrc = u => /^([a-z][a-z0-9+.-]*:|\/)/i.test(u) ? u : '/packages/' + u.replace(/^\.\//,'');
