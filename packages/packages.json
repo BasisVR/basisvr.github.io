@@ -20,7 +20,7 @@
     "unity": "2022.3",
     "license": "MIT",
     "version": "2.4.1",
-    "stars": 1628,
+    "stars": 1629,
     "forks": 189,
     "icon": "🎨",
     "updated": "2026-10-20",
@@ -231,7 +231,7 @@
     "license": "MIT",
     "version": "1.2.0",
     "stars": 49,
-    "forks": 136,
+    "forks": 137,
     "icon": "🖌️",
     "updated": "2026-10-05",
     "discord": "https://discord.gg/7x3fNpfh6f",
@@ -2725,7 +2725,7 @@
     "forks": 0,
     "icon": "🎱",
     "image": "icons/com.basis.pooltable.png",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "versions": [
       {
         "version": "0.0.1",
