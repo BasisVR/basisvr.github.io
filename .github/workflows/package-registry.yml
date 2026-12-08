@@ -2,16 +2,28 @@ name: Package registry
 
 # packages/ is the Basis package registry. Pull requests that change it are checked with the
 # Basis Package Manager's registry tool, and a daily run refreshes package versions, sources and
-# the catalog the app installs from, committing the result back.
+# the catalog the app installs from, committing the result back. Running it by hand with an LTS branch name
+# records that Basis long-term-support branch's known-good package versions in packages/lts.json.
 on:
   pull_request:
     paths:
       - 'packages/packages.json'
       - 'packages/packagelists.json'
       - 'packages/advisories.json'
+      - 'packages/lts.json'
   schedule:
     - cron: '41 5 * * *'
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      lts_branch:
+        description: 'Cut a Basis LTS: the new branch name, such as long-term-support-20261208. Leave empty for a normal refresh.'
+        required: false
+        default: ''
+      lts_replace:
+        description: 'Record the LTS again if it was already cut'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -65,13 +77,26 @@ jobs:
           dotnet run --project bpm/src/BasisPM.Server -c Release --no-launch-profile -- check "$GITHUB_WORKSPACE/packages"
           dotnet run --project bpm/src/BasisPM.Server -c Release --no-launch-profile -- refresh "$GITHUB_WORKSPACE/packages"
 
+      - name: Cut the LTS
+        if: github.event_name == 'workflow_dispatch' && inputs.lts_branch != ''
+        env:
+          LTS_BRANCH: ${{ inputs.lts_branch }}
+          LTS_REPLACE: ${{ inputs.lts_replace && '--replace' || '' }}
+        run: |
+          dotnet run --project bpm/src/BasisPM.Server -c Release --no-launch-profile -- lts-cut "$GITHUB_WORKSPACE/packages" "$LTS_BRANCH" $LTS_REPLACE
+          dotnet run --project bpm/src/BasisPM.Server -c Release --no-launch-profile -- check "$GITHUB_WORKSPACE/packages"
+
       - name: Commit if changed
         run: |
           if [ -n "$(git status --porcelain packages)" ]; then
             git config user.name  'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git add packages
-            git commit -m 'Refresh the package registry'
+            if [ -n "${{ inputs.lts_branch }}" ]; then
+              git commit -m "Record the known-good packages for ${{ inputs.lts_branch }}"
+            else
+              git commit -m 'Refresh the package registry'
+            fi
             git pull --rebase
             git push
           else
