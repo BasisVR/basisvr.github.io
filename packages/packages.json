@@ -2711,13 +2711,12 @@
       "game",
       "prop"
     ],
-    "source": "basis-labs",
+    "source": "community",
     "sources": [
-      "official",
-      "basis-labs"
+      "community"
     ],
-    "gitUrl": "https://github.com/BasisVR/BasisPoolTable.git",
-    "repoUrl": "https://github.com/BasisVR/BasisPoolTable",
+    "gitUrl": "https://github.com/dooly123/BasisPoolTable.git",
+    "repoUrl": "https://github.com/dooly123/BasisPoolTable",
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT AND Unlicense",

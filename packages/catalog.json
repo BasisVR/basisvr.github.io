@@ -3968,7 +3968,7 @@
             "com.basis.shim": "0.0.1",
             "com.cnlohr.cilbox": "0.1.0"
           },
-          "url": "https://github.com/BasisVR/BasisPoolTable.git",
+          "url": "https://github.com/dooly123/BasisPoolTable.git",
           "author": {
             "name": "BasisVR",
             "url": "https://github.com/BasisVR"
@@ -3976,10 +3976,9 @@
           "image": "icons/com.basis.pooltable.png",
           "icon": "🎱",
           "category": "Gameplay",
-          "source": "basis-labs",
+          "source": "community",
           "sources": [
-            "official",
-            "basis-labs"
+            "community"
           ],
           "tags": [
             "pool",
