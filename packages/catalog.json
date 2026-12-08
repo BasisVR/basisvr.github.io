@@ -27,7 +27,7 @@
             "shader",
             "material"
           ],
-          "stars": 1628,
+          "stars": 1629,
           "forks": 189,
           "updated": "2026-10-20",
           "ref": "2.4.1",
@@ -461,7 +461,7 @@
             "material"
           ],
           "stars": 49,
-          "forks": 136,
+          "forks": 135,
           "updated": "2026-10-05"
         }
       }
@@ -2265,7 +2265,7 @@
             "material",
             "urp"
           ],
-          "stars": 1687,
+          "stars": 1688,
           "forks": 207,
           "updated": "2026-12-06",
           "ref": "v10.0.32",
@@ -3564,7 +3564,7 @@
             "ray tracing",
             "lighting"
           ],
-          "stars": 0,
+          "stars": 1,
           "forks": 0,
           "updated": "2026-12-07",
           "ref": "v1.0.0",
@@ -3976,9 +3976,10 @@
           "image": "icons/com.basis.pooltable.png",
           "icon": "🎱",
           "category": "Gameplay",
-          "source": "community",
+          "source": "built-in",
           "sources": [
-            "community"
+            "community",
+            "built-in"
           ],
           "tags": [
             "pool",
@@ -3988,7 +3989,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-08",
           "ref": "v0.0.1",
           "commit": "209b7fada0e3e5754273d1a3275f0015dd40b3b2"
         }

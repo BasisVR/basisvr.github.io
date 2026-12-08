@@ -2711,9 +2711,10 @@
       "game",
       "prop"
     ],
-    "source": "community",
+    "source": "built-in",
     "sources": [
-      "community"
+      "community",
+      "built-in"
     ],
     "gitUrl": "https://github.com/dooly123/BasisPoolTable.git",
     "repoUrl": "https://github.com/dooly123/BasisPoolTable",
