@@ -20,7 +20,7 @@
     "unity": "2022.3",
     "license": "MIT",
     "version": "2.4.1",
-    "stars": 1631,
+    "stars": 1632,
     "forks": 189,
     "icon": "🎨",
     "updated": "2026-10-20",
@@ -231,7 +231,7 @@
     "license": "MIT",
     "version": "1.2.0",
     "stars": 49,
-    "forks": 137,
+    "forks": 135,
     "icon": "🖌️",
     "updated": "2026-10-05",
     "discord": "https://discord.gg/7x3fNpfh6f",
@@ -1638,7 +1638,7 @@
     "repoUrl": "https://github.com/poiyomi/Poiyomi-Pro-Downloader",
     "unity": "2021.3",
     "license": "Poiyomi Pro EULA",
-    "version": "11.0.54",
+    "version": "11.0.57",
     "stars": 1,
     "forks": 1,
     "icon": "🎨",
@@ -1651,6 +1651,42 @@
     "donate": "https://patreon.com/poiyomi",
     "link": "https://www.poiyomi.com",
     "versions": [
+      {
+        "version": "11.0.57",
+        "ref": "v11.0.57",
+        "commit": "45eff4836c810d1aa029b96708a1f04ee4f0a124",
+        "displayName": "Poiyomi Pro",
+        "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+        "unity": "2021.3",
+        "unityRelease": "18f1",
+        "dependencies": {
+          "com.unity.nuget.newtonsoft-json": "3.2.1"
+        }
+      },
+      {
+        "version": "11.0.56",
+        "ref": "v11.0.56",
+        "commit": "88fe6fe805b8525105a198b39658645c368dba00",
+        "displayName": "Poiyomi Pro",
+        "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+        "unity": "2021.3",
+        "unityRelease": "18f1",
+        "dependencies": {
+          "com.unity.nuget.newtonsoft-json": "3.2.1"
+        }
+      },
+      {
+        "version": "11.0.55",
+        "ref": "v11.0.55",
+        "commit": "188897bdb98ad8946457dd8183c52dae937adcad",
+        "displayName": "Poiyomi Pro",
+        "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+        "unity": "2021.3",
+        "unityRelease": "18f1",
+        "dependencies": {
+          "com.unity.nuget.newtonsoft-json": "3.2.1"
+        }
+      },
       {
         "version": "11.0.54",
         "ref": "v11.0.54",
@@ -1857,42 +1893,6 @@
       {
         "version": "11.0.38",
         "ref": "v11.0.38",
-        "commit": "e26a3ddbf64ac3170361f1210b493f4822b50c70",
-        "displayName": "Poiyomi Pro",
-        "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
-        "unity": "2021.3",
-        "unityRelease": "18f1",
-        "dependencies": {
-          "com.poiyomi.thryeditor": ">=2.73.5"
-        }
-      },
-      {
-        "version": "11.0.37",
-        "ref": "v11.0.37",
-        "commit": "e26a3ddbf64ac3170361f1210b493f4822b50c70",
-        "displayName": "Poiyomi Pro",
-        "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
-        "unity": "2021.3",
-        "unityRelease": "18f1",
-        "dependencies": {
-          "com.poiyomi.thryeditor": ">=2.73.5"
-        }
-      },
-      {
-        "version": "11.0.36",
-        "ref": "v11.0.36",
-        "commit": "e26a3ddbf64ac3170361f1210b493f4822b50c70",
-        "displayName": "Poiyomi Pro",
-        "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
-        "unity": "2021.3",
-        "unityRelease": "18f1",
-        "dependencies": {
-          "com.poiyomi.thryeditor": ">=2.73.5"
-        }
-      },
-      {
-        "version": "11.0.35",
-        "ref": "v11.0.35",
         "commit": "e26a3ddbf64ac3170361f1210b493f4822b50c70",
         "displayName": "Poiyomi Pro",
         "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
@@ -2622,7 +2622,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🖐️",
-    "updated": "2026-12-07",
+    "updated": "2026-12-10",
     "dependencies": {
       "com.github.homuler.mediapipe": "0.16.3",
       "dev.hai-vr.basis.comms": "0.0.1"
@@ -2677,7 +2677,7 @@
     "stars": 3,
     "forks": 1,
     "icon": "🎞️",
-    "updated": "2026-12-07",
+    "updated": "2026-12-10",
     "versions": [
       {
         "version": "0.0.1",
@@ -2711,10 +2711,9 @@
       "game",
       "prop"
     ],
-    "source": "built-in",
+    "source": "community",
     "sources": [
-      "community",
-      "built-in"
+      "community"
     ],
     "gitUrl": "https://github.com/dooly123/BasisPoolTable.git",
     "repoUrl": "https://github.com/dooly123/BasisPoolTable",
@@ -2775,7 +2774,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🌐",
-    "updated": "2026-12-07",
+    "updated": "2026-12-10",
     "versions": [
       {
         "version": "0.0.1",
@@ -2863,7 +2862,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🖥️",
-    "updated": "2026-12-07",
+    "updated": "2026-12-10",
     "dependencies": {
       "com.basis.mediaplayer": "0.0.1"
     },

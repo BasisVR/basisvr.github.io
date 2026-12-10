@@ -27,7 +27,7 @@
             "shader",
             "material"
           ],
-          "stars": 1631,
+          "stars": 1632,
           "forks": 189,
           "updated": "2026-10-20",
           "ref": "2.4.1",
@@ -461,7 +461,7 @@
             "material"
           ],
           "stars": 49,
-          "forks": 136,
+          "forks": 135,
           "updated": "2026-10-05"
         }
       }
@@ -1831,7 +1831,7 @@
           ],
           "stars": 5,
           "forks": 4,
-          "updated": "2026-12-09",
+          "updated": "2026-12-10",
           "ref": "2.74.4",
           "commit": "dc341b6cb402b0cce4e05502cc5c3b5bbc18a0b7"
         },
@@ -2710,10 +2710,10 @@
     },
     "com.poiyomi.pro": {
       "versions": {
-        "11.0.54": {
+        "11.0.57": {
           "name": "com.poiyomi.pro",
           "displayName": "Poiyomi Pro",
-          "version": "11.0.54",
+          "version": "11.0.57",
           "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
           "unity": "2021.3",
           "license": "Poiyomi Pro EULA",
@@ -2743,7 +2743,82 @@
           ],
           "stars": 1,
           "forks": 1,
-          "updated": "2026-12-07",
+          "updated": "2026-12-10",
+          "ref": "v11.0.57",
+          "commit": "45eff4836c810d1aa029b96708a1f04ee4f0a124",
+          "unityRelease": "18f1"
+        },
+        "11.0.56": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.56",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.56",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "sources": [
+            "community"
+          ],
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.56",
+          "commit": "88fe6fe805b8525105a198b39658645c368dba00",
+          "unityRelease": "18f1"
+        },
+        "11.0.55": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.55",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.55",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "sources": [
+            "community"
+          ],
+          "stars": 0,
+          "forks": 0,
+          "ref": "v11.0.55",
+          "commit": "188897bdb98ad8946457dd8183c52dae937adcad",
+          "unityRelease": "18f1"
+        },
+        "11.0.54": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.54",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.54",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "sources": [
+            "community"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v11.0.54",
           "commit": "8b90ac79578b99770268f5a4a39afaa2b7ff9b8d",
           "unityRelease": "18f1"
@@ -3156,81 +3231,6 @@
           "stars": 0,
           "forks": 0,
           "ref": "v11.0.38",
-          "commit": "e26a3ddbf64ac3170361f1210b493f4822b50c70",
-          "unityRelease": "18f1"
-        },
-        "11.0.37": {
-          "name": "com.poiyomi.pro",
-          "displayName": "Poiyomi Pro",
-          "version": "11.0.37",
-          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
-          "unity": "2021.3",
-          "license": "Poiyomi Pro EULA",
-          "dependencies": {
-            "com.poiyomi.thryeditor": ">=2.73.5"
-          },
-          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.37",
-          "author": {
-            "name": "Poiyomi",
-            "url": "https://github.com/poiyomi"
-          },
-          "source": "community",
-          "sources": [
-            "community"
-          ],
-          "stars": 0,
-          "forks": 0,
-          "ref": "v11.0.37",
-          "commit": "e26a3ddbf64ac3170361f1210b493f4822b50c70",
-          "unityRelease": "18f1"
-        },
-        "11.0.36": {
-          "name": "com.poiyomi.pro",
-          "displayName": "Poiyomi Pro",
-          "version": "11.0.36",
-          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
-          "unity": "2021.3",
-          "license": "Poiyomi Pro EULA",
-          "dependencies": {
-            "com.poiyomi.thryeditor": ">=2.73.5"
-          },
-          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.36",
-          "author": {
-            "name": "Poiyomi",
-            "url": "https://github.com/poiyomi"
-          },
-          "source": "community",
-          "sources": [
-            "community"
-          ],
-          "stars": 0,
-          "forks": 0,
-          "ref": "v11.0.36",
-          "commit": "e26a3ddbf64ac3170361f1210b493f4822b50c70",
-          "unityRelease": "18f1"
-        },
-        "11.0.35": {
-          "name": "com.poiyomi.pro",
-          "displayName": "Poiyomi Pro",
-          "version": "11.0.35",
-          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
-          "unity": "2021.3",
-          "license": "Poiyomi Pro EULA",
-          "dependencies": {
-            "com.poiyomi.thryeditor": ">=2.73.5"
-          },
-          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.35",
-          "author": {
-            "name": "Poiyomi",
-            "url": "https://github.com/poiyomi"
-          },
-          "source": "community",
-          "sources": [
-            "community"
-          ],
-          "stars": 0,
-          "forks": 0,
-          "ref": "v11.0.35",
           "commit": "e26a3ddbf64ac3170361f1210b493f4822b50c70",
           "unityRelease": "18f1"
         }
@@ -3899,7 +3899,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-10",
           "ref": "v0.0.1",
           "commit": "968c1074a5d63873a56be3cb9e7e42e89d99cd1e"
         }
@@ -3943,7 +3943,7 @@
           ],
           "stars": 3,
           "forks": 1,
-          "updated": "2026-12-07",
+          "updated": "2026-12-10",
           "ref": "v0.0.1",
           "commit": "fb8053613fa5bcc6b18ecd4f06331191e438d7ab"
         }
@@ -3976,10 +3976,9 @@
           "image": "icons/com.basis.pooltable.png",
           "icon": "🎱",
           "category": "Gameplay",
-          "source": "built-in",
+          "source": "community",
           "sources": [
-            "community",
-            "built-in"
+            "community"
           ],
           "tags": [
             "pool",
@@ -4032,7 +4031,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-10",
           "ref": "v0.0.1",
           "commit": "87aa4c170981a2a5629ca0b28319a4c6a8abea31"
         }
@@ -4112,7 +4111,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-10",
           "ref": "v0.0.1",
           "commit": "631f62e1c1c0aa578064f204475f8c53c1026928"
         }
