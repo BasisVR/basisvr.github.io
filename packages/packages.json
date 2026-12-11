@@ -20,7 +20,7 @@
     "unity": "2022.3",
     "license": "MIT",
     "version": "2.4.1",
-    "stars": 1632,
+    "stars": 1631,
     "forks": 189,
     "icon": "🎨",
     "updated": "2026-10-20",
@@ -231,7 +231,7 @@
     "license": "MIT",
     "version": "1.2.0",
     "stars": 49,
-    "forks": 135,
+    "forks": 134,
     "icon": "🖌️",
     "updated": "2026-10-05",
     "discord": "https://discord.gg/7x3fNpfh6f",
@@ -1178,7 +1178,7 @@
     "stars": 5,
     "forks": 4,
     "icon": "🧰",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "discord": "https://discord.gg/poiyomi",
     "versions": [
       {
@@ -1643,7 +1643,7 @@
     "forks": 1,
     "icon": "🎨",
     "image": "icons/com.poiyomi.pro.png",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "dependencies": {
       "com.unity.nuget.newtonsoft-json": "3.2.1"
     },
