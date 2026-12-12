@@ -1038,7 +1038,7 @@
     "license": "MIT",
     "version": "0.1.0",
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "icon": "🛰️",
     "updated": "2026-10-15",
     "server": true,
@@ -1974,7 +1974,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "📷",
-    "updated": "2026-12-07",
+    "updated": "2026-12-12",
     "dependencies": {
       "com.basis.imagepickup": "0.0.1"
     },
@@ -2677,7 +2677,7 @@
     "stars": 3,
     "forks": 1,
     "icon": "🎞️",
-    "updated": "2026-12-10",
+    "updated": "2026-12-12",
     "versions": [
       {
         "version": "0.0.1",
@@ -2862,7 +2862,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🖥️",
-    "updated": "2026-12-10",
+    "updated": "2026-12-12",
     "dependencies": {
       "com.basis.mediaplayer": "0.0.1"
     },
@@ -2952,7 +2952,7 @@
     "basisVersion": "developer",
     "license": "MIT",
     "version": "0.0.1",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "icon": "🚗",
     "updated": "2026-12-07",
