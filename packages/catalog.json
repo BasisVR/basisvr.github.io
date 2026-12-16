@@ -461,7 +461,7 @@
             "material"
           ],
           "stars": 49,
-          "forks": 118,
+          "forks": 114,
           "updated": "2026-10-05"
         }
       }
@@ -1831,7 +1831,7 @@
           ],
           "stars": 5,
           "forks": 4,
-          "updated": "2026-12-15",
+          "updated": "2026-12-16",
           "ref": "2.74.4",
           "commit": "dc341b6cb402b0cce4e05502cc5c3b5bbc18a0b7"
         },
@@ -2265,7 +2265,7 @@
             "material",
             "urp"
           ],
-          "stars": 1693,
+          "stars": 1694,
           "forks": 207,
           "updated": "2026-12-06",
           "ref": "v10.0.32",
