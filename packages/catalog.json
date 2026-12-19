@@ -27,7 +27,7 @@
             "shader",
             "material"
           ],
-          "stars": 1635,
+          "stars": 1637,
           "forks": 189,
           "updated": "2026-10-20",
           "ref": "2.4.1",
@@ -461,7 +461,7 @@
             "material"
           ],
           "stars": 49,
-          "forks": 108,
+          "forks": 104,
           "updated": "2026-10-05"
         }
       }
@@ -1831,7 +1831,7 @@
           ],
           "stars": 5,
           "forks": 4,
-          "updated": "2026-12-16",
+          "updated": "2026-12-19",
           "ref": "2.74.4",
           "commit": "dc341b6cb402b0cce4e05502cc5c3b5bbc18a0b7"
         },
