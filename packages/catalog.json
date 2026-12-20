@@ -27,8 +27,8 @@
             "shader",
             "material"
           ],
-          "stars": 1637,
-          "forks": 189,
+          "stars": 1639,
+          "forks": 190,
           "updated": "2026-10-20",
           "ref": "2.4.1",
           "commit": "e698a2f791bd28dd1aabf227c74f14bedeca3587"
@@ -461,8 +461,8 @@
             "material"
           ],
           "stars": 49,
-          "forks": 104,
-          "updated": "2026-10-05"
+          "forks": 100,
+          "updated": "2026-12-20"
         }
       }
     },
@@ -1831,7 +1831,7 @@
           ],
           "stars": 5,
           "forks": 4,
-          "updated": "2026-12-19",
+          "updated": "2026-12-20",
           "ref": "2.74.4",
           "commit": "dc341b6cb402b0cce4e05502cc5c3b5bbc18a0b7"
         },
@@ -2265,7 +2265,7 @@
             "material",
             "urp"
           ],
-          "stars": 1694,
+          "stars": 1695,
           "forks": 207,
           "updated": "2026-12-06",
           "ref": "v10.0.32",
