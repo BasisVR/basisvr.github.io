@@ -461,7 +461,7 @@
             "material"
           ],
           "stars": 49,
-          "forks": 100,
+          "forks": 93,
           "updated": "2026-12-20"
         }
       }
@@ -504,7 +504,7 @@
             "vroid"
           ],
           "stars": 6,
-          "forks": 2,
+          "forks": 3,
           "updated": "2026-12-12",
           "ref": "v0.13.2",
           "commit": "a3e89c10f0ab9baf6850846eae62c41ddda21e3c"
@@ -2265,7 +2265,7 @@
             "material",
             "urp"
           ],
-          "stars": 1695,
+          "stars": 1694,
           "forks": 207,
           "updated": "2026-12-06",
           "ref": "v10.0.32",
