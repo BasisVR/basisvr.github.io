@@ -231,7 +231,7 @@
     "license": "MIT",
     "version": "1.2.0",
     "stars": 49,
-    "forks": 85,
+    "forks": 83,
     "icon": "🖌️",
     "updated": "2026-12-22",
     "discord": "https://discord.gg/7x3fNpfh6f",
@@ -270,7 +270,7 @@
     "unity": "6000.5",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.13.2",
+    "version": "0.14.0",
     "stars": 6,
     "forks": 3,
     "icon": "🌉",
@@ -279,6 +279,19 @@
     "donate": "https://yuna.tw/donate",
     "link": "https://yuna0x0.github.io/watari-basis/",
     "versions": [
+      {
+        "version": "0.14.0",
+        "ref": "v0.14.0",
+        "commit": "aa7e5f11b1d88f553486fc9428838e6307521101",
+        "displayName": "Watari (Converter for Basis)",
+        "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, contacts, constraints, avatar settings, authored motion and optional HVR Vixxy controls.",
+        "unity": "6000.7",
+        "license": "MIT",
+        "dependencies": {
+          "com.basis.sdk": "0.0.1",
+          "com.gator-dragon-games.jigglephysics": "16.0.1"
+        }
+      },
       {
         "version": "0.13.2",
         "ref": "v0.13.2",
@@ -535,20 +548,6 @@
         "version": "0.7.0",
         "ref": "v0.7.0",
         "commit": "7aa80e3bcc30852d4c4295e4e286f8d1f5eab014",
-        "displayName": "Watari (Converter for Basis)",
-        "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
-        "unity": "6000.5",
-        "license": "MIT",
-        "dependencies": {
-          "com.basis.sdk": "0.0.1",
-          "com.gator-dragon-games.jigglephysics": "16.0.0",
-          "dev.hai-vr.basis.comms": "0.0.1"
-        }
-      },
-      {
-        "version": "0.6.0",
-        "ref": "v0.6.0",
-        "commit": "634d20725f343cc6fc54455953bca45bcf5ff488",
         "displayName": "Watari (Converter for Basis)",
         "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
         "unity": "6000.5",
