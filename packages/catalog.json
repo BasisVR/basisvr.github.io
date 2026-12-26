@@ -461,7 +461,7 @@
             "material"
           ],
           "stars": 49,
-          "forks": 78,
+          "forks": 75,
           "updated": "2026-12-22"
         }
       }
@@ -1086,7 +1086,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-26",
           "ref": "v0.1.0",
           "commit": "b187b7d7d169c4cd97d78d7deb8f40908028fdcb"
         }
@@ -1804,10 +1804,10 @@
     },
     "com.poiyomi.thryeditor": {
       "versions": {
-        "2.74.4": {
+        "2.74.5": {
           "name": "com.poiyomi.thryeditor",
           "displayName": "ThryEditor",
-          "version": "2.74.4",
+          "version": "2.74.5",
           "description": "Shader inspector used by Poiyomi Toon, with locking, presets and texture tools.",
           "unity": "2021.3",
           "license": "MIT",
@@ -1830,7 +1830,28 @@
           ],
           "stars": 5,
           "forks": 4,
-          "updated": "2026-12-24",
+          "updated": "2026-12-26",
+          "ref": "2.74.5",
+          "commit": "57ec5a99cc1eb825c41b19a3b2848d0247eaf693"
+        },
+        "2.74.4": {
+          "name": "com.poiyomi.thryeditor",
+          "displayName": "ThryEditor",
+          "version": "2.74.4",
+          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "url": "https://github.com/poiyomi/ThryEditor.git#2.74.4",
+          "author": {
+            "name": "Thryrallo",
+            "url": "https://github.com/Thryrallo"
+          },
+          "source": "community",
+          "sources": [
+            "community"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "2.74.4",
           "commit": "dc341b6cb402b0cce4e05502cc5c3b5bbc18a0b7"
         },
@@ -2211,36 +2232,15 @@
           "forks": 0,
           "ref": "2.72.7",
           "commit": "53ff838767cc71190a1a6d1da5164618733240c8"
-        },
-        "2.72.6": {
-          "name": "com.poiyomi.thryeditor",
-          "displayName": "ThryEditor",
-          "version": "2.72.6",
-          "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
-          "unity": "2021.3",
-          "license": "MIT",
-          "url": "https://github.com/poiyomi/ThryEditor.git#2.72.6",
-          "author": {
-            "name": "Thryrallo",
-            "url": "https://github.com/Thryrallo"
-          },
-          "source": "community",
-          "sources": [
-            "community"
-          ],
-          "stars": 0,
-          "forks": 0,
-          "ref": "2.72.6",
-          "commit": "03fa86122b3ca1cc947078c0aec781ff8613ab8f"
         }
       }
     },
     "com.poiyomi.toon": {
       "versions": {
-        "10.0.32": {
+        "10.0.33": {
           "name": "com.poiyomi.toon",
           "displayName": "Poiyomi Toon",
-          "version": "10.0.32",
+          "version": "10.0.33",
           "description": "Feature-rich toon shaders for avatars and worlds, with URP versions of the main, World, Grab Pass and Lil Fur shaders.",
           "unity": "2021.3",
           "license": "MIT",
@@ -2266,7 +2266,31 @@
           ],
           "stars": 1698,
           "forks": 207,
-          "updated": "2026-12-06",
+          "updated": "2026-12-26",
+          "ref": "v10.0.33",
+          "commit": "8fbca591c93c439295d6751508a5c9156f1b6fc7"
+        },
+        "10.0.32": {
+          "name": "com.poiyomi.toon",
+          "displayName": "Poiyomi Toon",
+          "version": "10.0.32",
+          "description": "Feature-rich shaders for Unity and VRChat.",
+          "unity": "2021.3",
+          "license": "MIT",
+          "dependencies": {
+            "com.poiyomi.thryeditor": ">=2.74.4"
+          },
+          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v10.0.32",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "sources": [
+            "community"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v10.0.32",
           "commit": "7eb9fc5d3ecec11e49dd6a8a1249858e6c3c4b84"
         },
@@ -2683,27 +2707,6 @@
           "forks": 0,
           "ref": "v9.2.73",
           "commit": "732b5b71dfa99cecfb88dd905d6f20a7e40db17f"
-        },
-        "9.2.69": {
-          "name": "com.poiyomi.toon",
-          "displayName": "Poiyomi Toon Shader",
-          "version": "9.2.69",
-          "description": "Feature-rich shaders for Unity and VRChat.",
-          "unity": "2019.4",
-          "license": "MIT",
-          "url": "https://github.com/poiyomi/PoiyomiToonShader.git#v9.2.69",
-          "author": {
-            "name": "Poiyomi",
-            "url": "https://github.com/poiyomi"
-          },
-          "source": "community",
-          "sources": [
-            "community"
-          ],
-          "stars": 0,
-          "forks": 0,
-          "ref": "v9.2.69",
-          "commit": "905960175fb9e17b39c76172fdc92456eab367bf"
         }
       }
     },
@@ -3311,7 +3314,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-12",
+          "updated": "2026-12-26",
           "ref": "v0.0.1",
           "commit": "c54f615085245fc5681ba36ca3ef96cc87752b17"
         }
@@ -3358,7 +3361,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-26",
           "ref": "v0.1.0",
           "commit": "7a0413bd13477ad9b029b049efa7895396016f12"
         }
@@ -3398,7 +3401,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-26",
           "ref": "v0.0.1",
           "commit": "fbf02864741296df61d5cf2913534c136cee1d53"
         }
@@ -3565,7 +3568,7 @@
           ],
           "stars": 1,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-26",
           "ref": "v1.0.0",
           "commit": "d8ba5c0ac75abc27d7a919316403a6734a99db31"
         }
@@ -3610,7 +3613,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-26",
           "ref": "v0.0.1",
           "commit": "fc8d5946ed048d9cbdfde7b0454cc572754cf8f7"
         }
@@ -3733,7 +3736,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-26",
           "ref": "v0.0.1",
           "commit": "dc618283fd92470b6f65be718280ac1717a3fffc"
         }
@@ -3772,7 +3775,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-26",
           "ref": "v0.0.1",
           "commit": "ac50d8b164ea722e5913ac4c8c10e980446e7896"
         }
@@ -3898,7 +3901,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-10",
+          "updated": "2026-12-26",
           "ref": "v0.0.1",
           "commit": "968c1074a5d63873a56be3cb9e7e42e89d99cd1e"
         }
@@ -3942,7 +3945,7 @@
           ],
           "stars": 3,
           "forks": 1,
-          "updated": "2026-12-12",
+          "updated": "2026-12-26",
           "ref": "v0.0.1",
           "commit": "fb8053613fa5bcc6b18ecd4f06331191e438d7ab"
         }
@@ -3987,7 +3990,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-08",
+          "updated": "2026-12-26",
           "ref": "v0.0.1",
           "commit": "209b7fada0e3e5754273d1a3275f0015dd40b3b2"
         }
@@ -4067,7 +4070,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-26",
           "ref": "v0.0.1",
           "commit": "e06671775638587f6cd62addaca57f6e7ca16855"
         }
@@ -4110,7 +4113,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-12",
+          "updated": "2026-12-26",
           "ref": "v0.0.1",
           "commit": "631f62e1c1c0aa578064f204475f8c53c1026928"
         }
@@ -4138,9 +4141,10 @@
           },
           "icon": "💬",
           "category": "Audio",
-          "source": "official",
+          "source": "basis-labs",
           "sources": [
-            "official"
+            "official",
+            "basis-labs"
           ],
           "tags": [
             "speech to text",
@@ -4229,7 +4233,7 @@
           ],
           "stars": 1,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-26",
           "ref": "v0.0.1",
           "commit": "e46c88487924ec54c5df2874670f5626ec5a7333"
         }
@@ -4339,7 +4343,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-17",
+          "updated": "2026-12-26",
           "ref": "v0.5.6",
           "commit": "afd040c204f4044c6ae1ff195f425728ca6bbab3",
           "unityRelease": "18f1"
@@ -4447,7 +4451,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-26",
           "ref": "v0.0.1",
           "commit": "4743e317cfa88b9f824281b22b43f1015165f5fb"
         }
@@ -4491,7 +4495,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-26",
           "ref": "v0.0.1",
           "commit": "091f043722dc2124b4d9f8bd49ca3bbaa030a5f5"
         }
@@ -4529,7 +4533,7 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-07",
+          "updated": "2026-12-26",
           "ref": "v1.0.0",
           "commit": "2b0d8f097198b612e4ad5320b0dfe60764910217"
         }

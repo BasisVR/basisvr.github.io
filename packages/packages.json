@@ -231,7 +231,7 @@
     "license": "MIT",
     "version": "1.2.0",
     "stars": 49,
-    "forks": 77,
+    "forks": 75,
     "icon": "🖌️",
     "updated": "2026-12-22",
     "discord": "https://discord.gg/7x3fNpfh6f",
@@ -636,7 +636,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🎮",
-    "updated": "2026-12-07",
+    "updated": "2026-12-26",
     "dependencies": {
       "com.basis.transport.steam": "0.1.0"
     },
@@ -1173,13 +1173,22 @@
     "repoUrl": "https://github.com/poiyomi/ThryEditor",
     "unity": "2021.3",
     "license": "MIT",
-    "version": "2.74.4",
+    "version": "2.74.5",
     "stars": 5,
     "forks": 4,
     "icon": "🧰",
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "discord": "https://discord.gg/poiyomi",
     "versions": [
+      {
+        "version": "2.74.5",
+        "ref": "2.74.5",
+        "commit": "57ec5a99cc1eb825c41b19a3b2848d0247eaf693",
+        "displayName": "ThryEditor",
+        "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
+        "unity": "2021.3",
+        "license": "MIT"
+      },
       {
         "version": "2.74.4",
         "ref": "2.74.4",
@@ -1350,15 +1359,6 @@
         "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
         "unity": "2021.3",
         "license": "MIT"
-      },
-      {
-        "version": "2.72.6",
-        "ref": "2.72.6",
-        "commit": "03fa86122b3ca1cc947078c0aec781ff8613ab8f",
-        "displayName": "ThryEditor",
-        "description": "General Unity Shader Inspector/Editor for Poiyomi Shaders.",
-        "unity": "2021.3",
-        "license": "MIT"
       }
     ]
   },
@@ -1383,16 +1383,28 @@
     "repoUrl": "https://github.com/poiyomi/PoiyomiToonShader",
     "unity": "2021.3",
     "license": "MIT",
-    "version": "10.0.32",
+    "version": "10.0.33",
     "stars": 1698,
     "forks": 207,
     "icon": "🎨",
-    "updated": "2026-12-06",
+    "updated": "2026-12-26",
     "dependencies": {
       "com.poiyomi.thryeditor": "2.74.4"
     },
     "discord": "https://discord.gg/poiyomi",
     "versions": [
+      {
+        "version": "10.0.33",
+        "ref": "v10.0.33",
+        "commit": "8fbca591c93c439295d6751508a5c9156f1b6fc7",
+        "displayName": "Poiyomi Toon",
+        "description": "Feature-rich shaders for Unity and VRChat.",
+        "unity": "2021.3",
+        "license": "MIT",
+        "dependencies": {
+          "com.poiyomi.thryeditor": ">=2.74.5"
+        }
+      },
       {
         "version": "10.0.32",
         "ref": "v10.0.32",
@@ -1598,15 +1610,6 @@
         "version": "9.2.73",
         "ref": "v9.2.73",
         "commit": "732b5b71dfa99cecfb88dd905d6f20a7e40db17f",
-        "displayName": "Poiyomi Toon Shader",
-        "description": "Feature-rich shaders for Unity and VRChat.",
-        "unity": "2019.4",
-        "license": "MIT"
-      },
-      {
-        "version": "9.2.69",
-        "ref": "v9.2.69",
-        "commit": "905960175fb9e17b39c76172fdc92456eab367bf",
         "displayName": "Poiyomi Toon Shader",
         "description": "Feature-rich shaders for Unity and VRChat.",
         "unity": "2019.4",
@@ -1973,7 +1976,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "📷",
-    "updated": "2026-12-12",
+    "updated": "2026-12-26",
     "dependencies": {
       "com.basis.imagepickup": "0.0.1"
     },
@@ -2022,7 +2025,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🎬",
-    "updated": "2026-12-07",
+    "updated": "2026-12-26",
     "versions": [
       {
         "version": "0.1.0",
@@ -2072,7 +2075,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🐞",
-    "updated": "2026-12-07",
+    "updated": "2026-12-26",
     "versions": [
       {
         "version": "0.0.1",
@@ -2256,7 +2259,7 @@
     "stars": 1,
     "forks": 0,
     "icon": "💡",
-    "updated": "2026-12-07",
+    "updated": "2026-12-26",
     "versions": [
       {
         "version": "1.0.0",
@@ -2299,7 +2302,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🖼️",
-    "updated": "2026-12-07",
+    "updated": "2026-12-26",
     "versions": [
       {
         "version": "0.0.1",
@@ -2439,7 +2442,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🧍",
-    "updated": "2026-12-07",
+    "updated": "2026-12-26",
     "versions": [
       {
         "version": "0.0.1",
@@ -2484,7 +2487,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🦴",
-    "updated": "2026-12-07",
+    "updated": "2026-12-26",
     "versions": [
       {
         "version": "0.0.1",
@@ -2621,7 +2624,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🖐️",
-    "updated": "2026-12-10",
+    "updated": "2026-12-26",
     "dependencies": {
       "com.github.homuler.mediapipe": "0.16.3",
       "dev.hai-vr.basis.comms": "0.0.1"
@@ -2676,7 +2679,7 @@
     "stars": 3,
     "forks": 1,
     "icon": "🎞️",
-    "updated": "2026-12-12",
+    "updated": "2026-12-26",
     "versions": [
       {
         "version": "0.0.1",
@@ -2724,7 +2727,7 @@
     "forks": 0,
     "icon": "🎱",
     "image": "icons/com.basis.pooltable.png",
-    "updated": "2026-12-08",
+    "updated": "2026-12-26",
     "versions": [
       {
         "version": "0.0.1",
@@ -2819,7 +2822,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🌑",
-    "updated": "2026-12-07",
+    "updated": "2026-12-26",
     "versions": [
       {
         "version": "0.0.1",
@@ -2861,7 +2864,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🖥️",
-    "updated": "2026-12-12",
+    "updated": "2026-12-26",
     "dependencies": {
       "com.basis.mediaplayer": "0.0.1"
     },
@@ -2897,9 +2900,10 @@
       "chat",
       "translation"
     ],
-    "source": "official",
+    "source": "basis-labs",
     "sources": [
-      "official"
+      "official",
+      "basis-labs"
     ],
     "gitUrl": "https://github.com/BasisVR/BasisSpeechToText.git",
     "repoUrl": "https://github.com/BasisVR/BasisSpeechToText",
@@ -2996,7 +3000,7 @@
     "stars": 1,
     "forks": 0,
     "icon": "🚗",
-    "updated": "2026-12-07",
+    "updated": "2026-12-26",
     "versions": [
       {
         "version": "0.0.1",
@@ -3126,7 +3130,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🌫️",
-    "updated": "2026-12-17",
+    "updated": "2026-12-26",
     "versions": [
       {
         "version": "0.5.6",
@@ -3249,7 +3253,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🎧",
-    "updated": "2026-12-07",
+    "updated": "2026-12-26",
     "versions": [
       {
         "version": "0.0.1",
@@ -3289,7 +3293,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "📨",
-    "updated": "2026-12-07",
+    "updated": "2026-12-26",
     "versions": [
       {
         "version": "0.0.1",
@@ -3336,7 +3340,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "✋",
-    "updated": "2026-12-07",
+    "updated": "2026-12-26",
     "versions": [
       {
         "version": "1.0.0",
