@@ -2885,6 +2885,48 @@
     ]
   },
   {
+    "id": "com.basis.speechtotext",
+    "name": "Basis Speech to Text",
+    "description": "Writes what the player says into the chat, in the language spoken or translated to English, with a speech model that runs on the device.",
+    "author": "BasisVR",
+    "authorUrl": "https://github.com/BasisVR",
+    "category": "Audio",
+    "tags": [
+      "speech to text",
+      "captions",
+      "chat",
+      "translation"
+    ],
+    "source": "official",
+    "sources": [
+      "official"
+    ],
+    "gitUrl": "https://github.com/BasisVR/BasisSpeechToText.git",
+    "repoUrl": "https://github.com/BasisVR/BasisSpeechToText",
+    "unity": "6000.7",
+    "basisVersion": "developer",
+    "license": "MIT",
+    "version": "0.1.0",
+    "stars": 0,
+    "forks": 0,
+    "icon": "💬",
+    "updated": "2026-12-26",
+    "versions": [
+      {
+        "version": "0.1.0",
+        "displayName": "Basis Speech to Text",
+        "description": "Writes what the player says into the chat, in the language spoken or translated to English, with a speech model that runs on the device.",
+        "license": "MIT",
+        "dependencies": {
+          "com.basis.framework": "0.0.1",
+          "com.basis.settings": "0.0.1",
+          "com.basis.common": "0.0.1",
+          "com.basis.openlipsync": "0.2.0"
+        }
+      }
+    ]
+  },
+  {
     "id": "com.basis.trackerobjects",
     "name": "Basis Tracker Objects",
     "description": "Bind a SteamVR/OpenXR tracker to a spawned prop so its pose drives the transform every frame. Takes network ownership of the prop's BasisPickupSyncNetworking so the motion streams to remote players.",

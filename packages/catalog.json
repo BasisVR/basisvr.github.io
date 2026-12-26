@@ -4116,6 +4116,44 @@
         }
       }
     },
+    "com.basis.speechtotext": {
+      "versions": {
+        "0.1.0": {
+          "name": "com.basis.speechtotext",
+          "displayName": "Basis Speech to Text",
+          "version": "0.1.0",
+          "description": "Writes what the player says into the chat, in the language spoken or translated to English, with a speech model that runs on the device.",
+          "unity": "6000.7",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.framework": "0.0.1",
+            "com.basis.settings": "0.0.1",
+            "com.basis.common": "0.0.1",
+            "com.basis.openlipsync": "0.2.0"
+          },
+          "url": "https://github.com/BasisVR/BasisSpeechToText.git",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "icon": "💬",
+          "category": "Audio",
+          "source": "official",
+          "sources": [
+            "official"
+          ],
+          "tags": [
+            "speech to text",
+            "captions",
+            "chat",
+            "translation"
+          ],
+          "stars": 0,
+          "forks": 0,
+          "updated": "2026-12-26"
+        }
+      }
+    },
     "com.basis.trackerobjects": {
       "versions": {
         "0.0.1": {
