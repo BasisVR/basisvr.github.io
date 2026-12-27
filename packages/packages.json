@@ -20,7 +20,7 @@
     "unity": "2022.3",
     "license": "MIT",
     "version": "2.4.1",
-    "stars": 1645,
+    "stars": 1646,
     "forks": 190,
     "icon": "🎨",
     "updated": "2026-10-20",
@@ -1401,7 +1401,7 @@
     "unity": "2021.3",
     "license": "MIT",
     "version": "10.0.33",
-    "stars": 1698,
+    "stars": 1699,
     "forks": 207,
     "icon": "🎨",
     "updated": "2026-12-26",
@@ -2100,7 +2100,7 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.3",
+    "version": "0.0.4",
     "stars": 0,
     "forks": 0,
     "icon": "📷",
@@ -2109,6 +2109,21 @@
       "com.basis.imagepickup": "0.0.1"
     },
     "versions": [
+      {
+        "version": "0.0.4",
+        "ref": "v0.0.4",
+        "commit": "9874a5cdb34b7881786254a28b101ad9f37ce082",
+        "displayName": "Basis Handheld Camera",
+        "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.addressables": "5.0.0",
+          "com.unity.ugui": "2.7.0",
+          "com.basis.sdk": "0.0.1",
+          "com.basis.framework": "0.0.1",
+          "com.basis.imagepickup": "0.0.1"
+        }
+      },
       {
         "version": "0.0.3",
         "ref": "v0.0.3",
@@ -2446,12 +2461,24 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "stars": 1,
     "forks": 0,
     "icon": "💡",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "versions": [
+      {
+        "version": "1.0.2",
+        "ref": "v1.0.2",
+        "commit": "947e0cbf9a919f9f57e6b0925b367275845613e9",
+        "displayName": "Basis Global Illumination",
+        "description": "Real-time global illumination for the Universal Render Pipeline, in two modes that share one denoise and composite chain. Screen Space marches rays through the depth buffer and gathers the camera colour at the hit, so no GBuffer, albedo or lightmap bake is required and any shader receives bounce light. Ray Traced traces a scene acceleration structure instead, shading each hit with the real lights, shadow rays and emissive materials, so light also arrives from behind the camera and from surfaces the frame never rasterised - skinned meshes included, re-baked on a per-frame budget so avatars bounce light in the pose they are standing in. Results are reconstructed by a denoiser that accumulates each pixel's own mean and variance over time and then filters spatially with an a-trous cascade gated on surface plane, luminance and how far the pixel is from having settled, and the whole effect is driven through the Volume system.",
+        "unity": "6000.0",
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.render-pipelines.universal": "17.7.0"
+        }
+      },
       {
         "version": "1.0.1",
         "ref": "v1.0.1",
@@ -3007,13 +3034,31 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT AND Unlicense",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "stars": 0,
     "forks": 0,
     "icon": "🎱",
     "image": "icons/com.basis.pooltable.png",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "versions": [
+      {
+        "version": "0.0.2",
+        "ref": "v0.0.2",
+        "commit": "cff8eccee1779050f9849c5f33f20b5460e7c6bd",
+        "displayName": "Basis Ported Pooltable",
+        "description": "Allows you to play pool, ported from",
+        "license": "MIT AND Unlicense",
+        "dependencies": {
+          "com.unity.inputsystem": "6.7.0",
+          "com.unity.ugui": "2.7.0",
+          "com.basis.common": "0.0.1",
+          "com.basis.framework": "0.0.1",
+          "com.basis.sdk": "0.0.1",
+          "com.basis.server": "1.0.0",
+          "com.basis.shim": "0.0.1",
+          "com.cnlohr.cilbox": "0.1.0"
+        }
+      },
       {
         "version": "0.0.1",
         "ref": "v0.0.1",
