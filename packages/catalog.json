@@ -27,7 +27,7 @@
             "shader",
             "material"
           ],
-          "stars": 1644,
+          "stars": 1645,
           "forks": 190,
           "updated": "2026-10-20",
           "ref": "2.4.1",
@@ -461,7 +461,7 @@
             "material"
           ],
           "stars": 49,
-          "forks": 73,
+          "forks": 72,
           "updated": "2026-12-22"
         }
       }
@@ -2298,7 +2298,10 @@
           "forks": 207,
           "updated": "2026-12-26",
           "ref": "v10.0.33",
-          "commit": "8fbca591c93c439295d6751508a5c9156f1b6fc7"
+          "commit": "8fbca591c93c439295d6751508a5c9156f1b6fc7",
+          "legacyPackages": [
+            "com.poiyomi.pro"
+          ]
         },
         "10.0.32": {
           "name": "com.poiyomi.toon",
@@ -2322,7 +2325,10 @@
           "stars": 0,
           "forks": 0,
           "ref": "v10.0.32",
-          "commit": "7eb9fc5d3ecec11e49dd6a8a1249858e6c3c4b84"
+          "commit": "7eb9fc5d3ecec11e49dd6a8a1249858e6c3c4b84",
+          "legacyPackages": [
+            "com.poiyomi.pro"
+          ]
         },
         "10.0.31": {
           "name": "com.poiyomi.toon",
@@ -2346,7 +2352,10 @@
           "stars": 0,
           "forks": 0,
           "ref": "v10.0.31",
-          "commit": "0cfa2e72eecc73244e788b30e5e94761ee1bb066"
+          "commit": "0cfa2e72eecc73244e788b30e5e94761ee1bb066",
+          "legacyPackages": [
+            "com.poiyomi.pro"
+          ]
         },
         "10.0.30": {
           "name": "com.poiyomi.toon",
@@ -2370,7 +2379,10 @@
           "stars": 0,
           "forks": 0,
           "ref": "v10.0.30",
-          "commit": "d06bec7815cb9cb58fd345ff58bb45dc7b7359b2"
+          "commit": "d06bec7815cb9cb58fd345ff58bb45dc7b7359b2",
+          "legacyPackages": [
+            "com.poiyomi.pro"
+          ]
         },
         "10.0.29": {
           "name": "com.poiyomi.toon",
@@ -2394,7 +2406,10 @@
           "stars": 0,
           "forks": 0,
           "ref": "v10.0.29",
-          "commit": "53a1087f9a2cd049fda580cc5a28fcf41e322e76"
+          "commit": "53a1087f9a2cd049fda580cc5a28fcf41e322e76",
+          "legacyPackages": [
+            "com.poiyomi.pro"
+          ]
         },
         "10.0.28": {
           "name": "com.poiyomi.toon",
@@ -2418,7 +2433,10 @@
           "stars": 0,
           "forks": 0,
           "ref": "v10.0.28",
-          "commit": "4f103a1bd54f852b4f6869f3c32de8c7db0ea76e"
+          "commit": "4f103a1bd54f852b4f6869f3c32de8c7db0ea76e",
+          "legacyPackages": [
+            "com.poiyomi.pro"
+          ]
         },
         "10.0.27": {
           "name": "com.poiyomi.toon",
@@ -2442,7 +2460,10 @@
           "stars": 0,
           "forks": 0,
           "ref": "v10.0.27",
-          "commit": "1dc84f6b131fbebabd4b177b61c26104393cf86a"
+          "commit": "1dc84f6b131fbebabd4b177b61c26104393cf86a",
+          "legacyPackages": [
+            "com.poiyomi.pro"
+          ]
         },
         "10.0.26": {
           "name": "com.poiyomi.toon",
@@ -2466,7 +2487,10 @@
           "stars": 0,
           "forks": 0,
           "ref": "v10.0.26",
-          "commit": "83d21a2045efa5111d10c419b1d0e7184e9fde64"
+          "commit": "83d21a2045efa5111d10c419b1d0e7184e9fde64",
+          "legacyPackages": [
+            "com.poiyomi.pro"
+          ]
         },
         "10.0.25": {
           "name": "com.poiyomi.toon",
@@ -2490,7 +2514,10 @@
           "stars": 0,
           "forks": 0,
           "ref": "v10.0.25",
-          "commit": "f275eefcc210b45e7a597e1a976de380e6a8b27c"
+          "commit": "f275eefcc210b45e7a597e1a976de380e6a8b27c",
+          "legacyPackages": [
+            "com.poiyomi.pro"
+          ]
         },
         "10.0.24": {
           "name": "com.poiyomi.toon",
@@ -2514,7 +2541,10 @@
           "stars": 0,
           "forks": 0,
           "ref": "v10.0.24",
-          "commit": "432493d41c901279561c34e74ab1e9efb4f9a01a"
+          "commit": "432493d41c901279561c34e74ab1e9efb4f9a01a",
+          "legacyPackages": [
+            "com.poiyomi.pro"
+          ]
         },
         "10.0.23": {
           "name": "com.poiyomi.toon",
@@ -2538,7 +2568,10 @@
           "stars": 0,
           "forks": 0,
           "ref": "v10.0.23",
-          "commit": "0be5d97a4ce3c6ad1070283bc44108825c84bc9e"
+          "commit": "0be5d97a4ce3c6ad1070283bc44108825c84bc9e",
+          "legacyPackages": [
+            "com.poiyomi.pro"
+          ]
         },
         "10.0.22": {
           "name": "com.poiyomi.toon",
@@ -2562,7 +2595,10 @@
           "stars": 0,
           "forks": 0,
           "ref": "v10.0.22",
-          "commit": "5ef04e1fc03dea566f891906ac37f1ee160bfaaf"
+          "commit": "5ef04e1fc03dea566f891906ac37f1ee160bfaaf",
+          "legacyPackages": [
+            "com.poiyomi.pro"
+          ]
         },
         "10.0.21": {
           "name": "com.poiyomi.toon",
@@ -2586,7 +2622,10 @@
           "stars": 0,
           "forks": 0,
           "ref": "v10.0.21",
-          "commit": "d782f1a37e87c9b5332ac5a6dd8a85208880779f"
+          "commit": "d782f1a37e87c9b5332ac5a6dd8a85208880779f",
+          "legacyPackages": [
+            "com.poiyomi.pro"
+          ]
         },
         "10.0.20": {
           "name": "com.poiyomi.toon",
@@ -2610,7 +2649,10 @@
           "stars": 0,
           "forks": 0,
           "ref": "10.0.20",
-          "commit": "6c8000924c543f5d40f04d28ba8dd6544a071198"
+          "commit": "6c8000924c543f5d40f04d28ba8dd6544a071198",
+          "legacyPackages": [
+            "com.poiyomi.pro"
+          ]
         },
         "9.3.64": {
           "name": "com.poiyomi.toon",
@@ -2778,7 +2820,11 @@
           "updated": "2026-12-11",
           "ref": "v11.0.59",
           "commit": "3e4054d7dc35aa89cce874547754401ced665856",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon",
+            "com.poiyomi.thryeditor"
+          ]
         },
         "11.0.58": {
           "name": "com.poiyomi.pro",
@@ -2803,7 +2849,11 @@
           "forks": 0,
           "ref": "v11.0.58",
           "commit": "c46a2549f1e051cd9d8dc24fdc1244decf920d65",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon",
+            "com.poiyomi.thryeditor"
+          ]
         },
         "11.0.57": {
           "name": "com.poiyomi.pro",
@@ -2828,7 +2878,11 @@
           "forks": 0,
           "ref": "v11.0.57",
           "commit": "45eff4836c810d1aa029b96708a1f04ee4f0a124",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon",
+            "com.poiyomi.thryeditor"
+          ]
         },
         "11.0.56": {
           "name": "com.poiyomi.pro",
@@ -2853,7 +2907,11 @@
           "forks": 0,
           "ref": "v11.0.56",
           "commit": "88fe6fe805b8525105a198b39658645c368dba00",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon",
+            "com.poiyomi.thryeditor"
+          ]
         },
         "11.0.55": {
           "name": "com.poiyomi.pro",
@@ -2878,7 +2936,11 @@
           "forks": 0,
           "ref": "v11.0.55",
           "commit": "188897bdb98ad8946457dd8183c52dae937adcad",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon",
+            "com.poiyomi.thryeditor"
+          ]
         },
         "11.0.54": {
           "name": "com.poiyomi.pro",
@@ -2903,7 +2965,11 @@
           "forks": 0,
           "ref": "v11.0.54",
           "commit": "8b90ac79578b99770268f5a4a39afaa2b7ff9b8d",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon",
+            "com.poiyomi.thryeditor"
+          ]
         },
         "11.0.53": {
           "name": "com.poiyomi.pro",
@@ -2928,7 +2994,11 @@
           "forks": 0,
           "ref": "v11.0.53",
           "commit": "ae23dd4b5e9c9b37395baccf95d0788eda077b93",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon",
+            "com.poiyomi.thryeditor"
+          ]
         },
         "11.0.52": {
           "name": "com.poiyomi.pro",
@@ -2953,7 +3023,11 @@
           "forks": 0,
           "ref": "v11.0.52",
           "commit": "616d62801776bec326be7daa7584101c4b530e7b",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon",
+            "com.poiyomi.thryeditor"
+          ]
         },
         "11.0.51": {
           "name": "com.poiyomi.pro",
@@ -2978,7 +3052,11 @@
           "forks": 0,
           "ref": "v11.0.51",
           "commit": "b0486e64332cfac989bcb18367a0362ee90bd37b",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon",
+            "com.poiyomi.thryeditor"
+          ]
         },
         "11.0.50": {
           "name": "com.poiyomi.pro",
@@ -3004,7 +3082,10 @@
           "forks": 0,
           "ref": "v11.0.50",
           "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon"
+          ]
         },
         "11.0.49": {
           "name": "com.poiyomi.pro",
@@ -3030,7 +3111,10 @@
           "forks": 0,
           "ref": "v11.0.49",
           "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon"
+          ]
         },
         "11.0.48": {
           "name": "com.poiyomi.pro",
@@ -3056,7 +3140,10 @@
           "forks": 0,
           "ref": "v11.0.48",
           "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon"
+          ]
         },
         "11.0.47": {
           "name": "com.poiyomi.pro",
@@ -3082,7 +3169,10 @@
           "forks": 0,
           "ref": "v11.0.47",
           "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon"
+          ]
         },
         "11.0.46": {
           "name": "com.poiyomi.pro",
@@ -3108,7 +3198,10 @@
           "forks": 0,
           "ref": "v11.0.46",
           "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon"
+          ]
         },
         "11.0.45": {
           "name": "com.poiyomi.pro",
@@ -3134,7 +3227,10 @@
           "forks": 0,
           "ref": "v11.0.45",
           "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon"
+          ]
         },
         "11.0.44": {
           "name": "com.poiyomi.pro",
@@ -3160,7 +3256,10 @@
           "forks": 0,
           "ref": "v11.0.44",
           "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon"
+          ]
         },
         "11.0.43": {
           "name": "com.poiyomi.pro",
@@ -3186,7 +3285,10 @@
           "forks": 0,
           "ref": "v11.0.43",
           "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon"
+          ]
         },
         "11.0.42": {
           "name": "com.poiyomi.pro",
@@ -3212,7 +3314,10 @@
           "forks": 0,
           "ref": "v11.0.42",
           "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon"
+          ]
         },
         "11.0.41": {
           "name": "com.poiyomi.pro",
@@ -3238,7 +3343,10 @@
           "forks": 0,
           "ref": "v11.0.41",
           "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon"
+          ]
         },
         "11.0.40": {
           "name": "com.poiyomi.pro",
@@ -3264,7 +3372,10 @@
           "forks": 0,
           "ref": "v11.0.40",
           "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-          "unityRelease": "18f1"
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon"
+          ]
         }
       }
     },
@@ -3309,10 +3420,10 @@
     },
     "com.basis.camera": {
       "versions": {
-        "0.0.2": {
+        "0.0.3": {
           "name": "com.basis.camera",
           "displayName": "Basis Handheld Camera",
-          "version": "0.0.2",
+          "version": "0.0.3",
           "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
           "unity": "6000.7",
           "license": "MIT",
@@ -3344,7 +3455,35 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-26",
+          "updated": "2026-12-27",
+          "ref": "v0.0.3",
+          "commit": "6f5d3c6c4830a0ced7c3fa401566ad4726f54983"
+        },
+        "0.0.2": {
+          "name": "com.basis.camera",
+          "displayName": "Basis Handheld Camera",
+          "version": "0.0.2",
+          "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "5.0.0",
+            "com.unity.ugui": "2.7.0",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.framework": "0.0.1",
+            "com.basis.imagepickup": "0.0.1"
+          },
+          "url": "https://github.com/BasisVR/BasisCamera.git#v0.0.2",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.0.2",
           "commit": "d8cfa0643aeec4e40479b957027f6da30cb89675"
         },

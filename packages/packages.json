@@ -1420,7 +1420,10 @@
         "license": "MIT",
         "dependencies": {
           "com.poiyomi.thryeditor": ">=2.74.5"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.pro"
+        ]
       },
       {
         "version": "10.0.32",
@@ -1432,7 +1435,10 @@
         "license": "MIT",
         "dependencies": {
           "com.poiyomi.thryeditor": ">=2.74.4"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.pro"
+        ]
       },
       {
         "version": "10.0.31",
@@ -1444,7 +1450,10 @@
         "license": "MIT",
         "dependencies": {
           "com.poiyomi.thryeditor": ">=2.74.4"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.pro"
+        ]
       },
       {
         "version": "10.0.30",
@@ -1456,7 +1465,10 @@
         "license": "MIT",
         "dependencies": {
           "com.poiyomi.thryeditor": ">=2.74.4"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.pro"
+        ]
       },
       {
         "version": "10.0.29",
@@ -1468,7 +1480,10 @@
         "license": "MIT",
         "dependencies": {
           "com.poiyomi.thryeditor": ">=2.74.4"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.pro"
+        ]
       },
       {
         "version": "10.0.28",
@@ -1480,7 +1495,10 @@
         "license": "MIT",
         "dependencies": {
           "com.poiyomi.thryeditor": ">=2.74.3"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.pro"
+        ]
       },
       {
         "version": "10.0.27",
@@ -1492,7 +1510,10 @@
         "license": "MIT",
         "dependencies": {
           "com.poiyomi.thryeditor": ">=2.74.3"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.pro"
+        ]
       },
       {
         "version": "10.0.26",
@@ -1504,7 +1525,10 @@
         "license": "MIT",
         "dependencies": {
           "com.poiyomi.thryeditor": ">=2.74.3"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.pro"
+        ]
       },
       {
         "version": "10.0.25",
@@ -1516,7 +1540,10 @@
         "license": "MIT",
         "dependencies": {
           "com.poiyomi.thryeditor": ">=2.74.3"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.pro"
+        ]
       },
       {
         "version": "10.0.24",
@@ -1528,7 +1555,10 @@
         "license": "MIT",
         "dependencies": {
           "com.poiyomi.thryeditor": ">=2.74.3"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.pro"
+        ]
       },
       {
         "version": "10.0.23",
@@ -1540,7 +1570,10 @@
         "license": "MIT",
         "dependencies": {
           "com.poiyomi.thryeditor": ">=2.74.3"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.pro"
+        ]
       },
       {
         "version": "10.0.22",
@@ -1552,7 +1585,10 @@
         "license": "MIT",
         "dependencies": {
           "com.poiyomi.thryeditor": ">=2.74.0"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.pro"
+        ]
       },
       {
         "version": "10.0.21",
@@ -1564,7 +1600,10 @@
         "license": "MIT",
         "dependencies": {
           "com.poiyomi.thryeditor": ">=2.74.0"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.pro"
+        ]
       },
       {
         "version": "10.0.20",
@@ -1576,7 +1615,10 @@
         "license": "MIT",
         "dependencies": {
           "com.poiyomi.thryeditor": ">=2.74.0"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.pro"
+        ]
       },
       {
         "version": "9.3.64",
@@ -1680,7 +1722,11 @@
         "unityRelease": "18f1",
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon",
+          "com.poiyomi.thryeditor"
+        ]
       },
       {
         "version": "11.0.58",
@@ -1692,7 +1738,11 @@
         "unityRelease": "18f1",
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon",
+          "com.poiyomi.thryeditor"
+        ]
       },
       {
         "version": "11.0.57",
@@ -1704,7 +1754,11 @@
         "unityRelease": "18f1",
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon",
+          "com.poiyomi.thryeditor"
+        ]
       },
       {
         "version": "11.0.56",
@@ -1716,7 +1770,11 @@
         "unityRelease": "18f1",
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon",
+          "com.poiyomi.thryeditor"
+        ]
       },
       {
         "version": "11.0.55",
@@ -1728,7 +1786,11 @@
         "unityRelease": "18f1",
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon",
+          "com.poiyomi.thryeditor"
+        ]
       },
       {
         "version": "11.0.54",
@@ -1740,7 +1802,11 @@
         "unityRelease": "18f1",
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon",
+          "com.poiyomi.thryeditor"
+        ]
       },
       {
         "version": "11.0.53",
@@ -1752,7 +1818,11 @@
         "unityRelease": "18f1",
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon",
+          "com.poiyomi.thryeditor"
+        ]
       },
       {
         "version": "11.0.52",
@@ -1764,7 +1834,11 @@
         "unityRelease": "18f1",
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon",
+          "com.poiyomi.thryeditor"
+        ]
       },
       {
         "version": "11.0.51",
@@ -1776,7 +1850,11 @@
         "unityRelease": "18f1",
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon",
+          "com.poiyomi.thryeditor"
+        ]
       },
       {
         "version": "11.0.50",
@@ -1789,7 +1867,10 @@
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1",
           "com.poiyomi.thryeditor": ">=2.73.5"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon"
+        ]
       },
       {
         "version": "11.0.49",
@@ -1802,7 +1883,10 @@
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1",
           "com.poiyomi.thryeditor": ">=2.73.5"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon"
+        ]
       },
       {
         "version": "11.0.48",
@@ -1815,7 +1899,10 @@
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1",
           "com.poiyomi.thryeditor": ">=2.73.5"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon"
+        ]
       },
       {
         "version": "11.0.47",
@@ -1828,7 +1915,10 @@
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1",
           "com.poiyomi.thryeditor": ">=2.73.5"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon"
+        ]
       },
       {
         "version": "11.0.46",
@@ -1841,7 +1931,10 @@
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1",
           "com.poiyomi.thryeditor": ">=2.73.5"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon"
+        ]
       },
       {
         "version": "11.0.45",
@@ -1854,7 +1947,10 @@
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1",
           "com.poiyomi.thryeditor": ">=2.73.5"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon"
+        ]
       },
       {
         "version": "11.0.44",
@@ -1867,7 +1963,10 @@
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1",
           "com.poiyomi.thryeditor": ">=2.73.5"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon"
+        ]
       },
       {
         "version": "11.0.43",
@@ -1880,7 +1979,10 @@
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1",
           "com.poiyomi.thryeditor": ">=2.73.5"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon"
+        ]
       },
       {
         "version": "11.0.42",
@@ -1893,7 +1995,10 @@
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1",
           "com.poiyomi.thryeditor": ">=2.73.5"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon"
+        ]
       },
       {
         "version": "11.0.41",
@@ -1906,7 +2011,10 @@
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1",
           "com.poiyomi.thryeditor": ">=2.73.5"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon"
+        ]
       },
       {
         "version": "11.0.40",
@@ -1919,7 +2027,10 @@
         "dependencies": {
           "com.unity.nuget.newtonsoft-json": "3.2.1",
           "com.poiyomi.thryeditor": ">=2.73.5"
-        }
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon"
+        ]
       }
     ]
   },
@@ -1989,7 +2100,7 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.2",
+    "version": "0.0.3",
     "stars": 0,
     "forks": 0,
     "icon": "📷",
@@ -1998,6 +2109,21 @@
       "com.basis.imagepickup": "0.0.1"
     },
     "versions": [
+      {
+        "version": "0.0.3",
+        "ref": "v0.0.3",
+        "commit": "6f5d3c6c4830a0ced7c3fa401566ad4726f54983",
+        "displayName": "Basis Handheld Camera",
+        "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.addressables": "5.0.0",
+          "com.unity.ugui": "2.7.0",
+          "com.basis.sdk": "0.0.1",
+          "com.basis.framework": "0.0.1",
+          "com.basis.imagepickup": "0.0.1"
+        }
+      },
       {
         "version": "0.0.2",
         "ref": "v0.0.2",
