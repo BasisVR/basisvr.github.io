@@ -27,7 +27,7 @@
             "shader",
             "material"
           ],
-          "stars": 1653,
+          "stars": 1655,
           "forks": 192,
           "updated": "2026-10-20",
           "ref": "2.4.1",
@@ -1048,10 +1048,10 @@
     },
     "com.basis.steamlobby": {
       "versions": {
-        "0.1.1": {
+        "0.1.2": {
           "name": "com.basis.steamlobby",
           "displayName": "Basis Steam Lobby",
-          "version": "0.1.1",
+          "version": "0.1.2",
           "description": "Steam lobbies for Basis, on top of the Basis Steam Transport package. Adds a Steam Lobbies menu panel: host a session and open a Steam lobby for it, browse friends' and public lobbies, invite friends, and join over the Steam relay with no port forwarding. Desktop only (Windows, Linux, macOS).",
           "unity": "6000.7",
           "license": "MIT",
@@ -1086,7 +1086,37 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-26",
+          "updated": "2026-12-29",
+          "ref": "v0.1.2",
+          "commit": "e26aec2a21c24d551ae7a5cede24c95550285278"
+        },
+        "0.1.1": {
+          "name": "com.basis.steamlobby",
+          "displayName": "Basis Steam Lobby",
+          "version": "0.1.1",
+          "description": "Steam lobbies for Basis, on top of the Basis Steam Transport package. Adds a Steam Lobbies menu panel: host a session and open a Steam lobby for it, browse friends' and public lobbies, invite friends, and join over the Steam relay with no port forwarding. Desktop only (Windows, Linux, macOS).",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.common": "0.0.1",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.framework": "0.0.1",
+            "com.basis.server": "1.0.0",
+            "com.basis.provider.servers": "0.0.1",
+            "com.basis.transport.litenetlib": "1.0.0",
+            "com.basis.transport.steam": "0.1.0"
+          },
+          "url": "https://github.com/dooly123/Basis-Steam-Lobby-Package.git#v0.1.1",
+          "author": {
+            "name": "dooly123",
+            "url": "https://github.com/dooly123"
+          },
+          "source": "community",
+          "sources": [
+            "community",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.1.1",
           "commit": "8fe1e46d019d65596631d37e838303d8e105ec53"
         },
@@ -3420,10 +3450,10 @@
     },
     "com.basis.camera": {
       "versions": {
-        "0.0.5": {
+        "0.0.7": {
           "name": "com.basis.camera",
           "displayName": "Basis Handheld Camera",
-          "version": "0.0.5",
+          "version": "0.0.7",
           "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
           "unity": "6000.7",
           "license": "MIT",
@@ -3454,8 +3484,64 @@
             "syphon"
           ],
           "stars": 0,
+          "forks": 1,
+          "updated": "2026-12-29",
+          "ref": "v0.0.7",
+          "commit": "8665a9216b34bbee03a1b72d5abc68cc75cb6ddb"
+        },
+        "0.0.6": {
+          "name": "com.basis.camera",
+          "displayName": "Basis Handheld Camera",
+          "version": "0.0.6",
+          "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "5.0.0",
+            "com.unity.ugui": "2.7.0",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.framework": "0.0.1",
+            "com.basis.imagepickup": "0.0.1"
+          },
+          "url": "https://github.com/BasisVR/BasisCamera.git#v0.0.6",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
           "forks": 0,
-          "updated": "2026-12-27",
+          "ref": "v0.0.6",
+          "commit": "9772dd6334c9c563b96e0f4fb6b797ca6a41df8e"
+        },
+        "0.0.5": {
+          "name": "com.basis.camera",
+          "displayName": "Basis Handheld Camera",
+          "version": "0.0.5",
+          "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "5.0.0",
+            "com.unity.ugui": "2.7.0",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.framework": "0.0.1",
+            "com.basis.imagepickup": "0.0.1"
+          },
+          "url": "https://github.com/BasisVR/BasisCamera.git#v0.0.5",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.0.5",
           "commit": "c9a81073a4a0752253a87e528c5d205497af04ff"
         },
@@ -3575,10 +3661,10 @@
     },
     "com.basis.capture": {
       "versions": {
-        "0.1.1": {
+        "0.1.2": {
           "name": "com.basis.capture",
           "displayName": "Basis Scene Capture",
-          "version": "0.1.1",
+          "version": "0.1.2",
           "description": "Records everything needed to rebuild a Basis scene in Blender: every avatar's bones, blend shapes, eyes and jiggle each frame, the world and props with geometry, materials and textures, lights, cameras and microphone audio. Server admins can collect each player's own full-fidelity local capture of the same take and splice it in. Includes a Blender 4.2+ importer in Blender~/basis_capture.",
           "unity": "6000.7",
           "license": "MIT",
@@ -3614,7 +3700,40 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-26",
+          "updated": "2026-12-29",
+          "ref": "v0.1.2",
+          "commit": "11891a4a60708f0138c08ccf7414c9004be45b02"
+        },
+        "0.1.1": {
+          "name": "com.basis.capture",
+          "displayName": "Basis Scene Capture",
+          "version": "0.1.1",
+          "description": "Records everything needed to rebuild a Basis scene in Blender: every avatar's bones, blend shapes, eyes and jiggle each frame, the world and props with geometry, materials and textures, lights, cameras and microphone audio. Server admins can collect each player's own full-fidelity local capture of the same take and splice it in. Includes a Blender 4.2+ importer in Blender~/basis_capture.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.burst": "2.0.0",
+            "com.unity.collections": "6.7.0",
+            "com.unity.mathematics": "1.4.0",
+            "com.basis.framework": "0.0.1",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.settings": "0.0.1",
+            "com.basis.common": "0.0.1",
+            "com.basis.eventdriver": "0.0.1",
+            "com.basis.server": "1.0.0",
+            "com.gator-dragon-games.jigglephysics": "16.0.1"
+          },
+          "url": "https://github.com/BasisVR/BasisSceneCapture.git#v0.1.1",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.1.1",
           "commit": "97398cc98a856d7f81e4191f9ed8c08cdcb0808a"
         },
@@ -3655,10 +3774,10 @@
     },
     "com.basis.developer.exceptions": {
       "versions": {
-        "0.0.2": {
+        "0.0.3": {
           "name": "com.basis.developer.exceptions",
           "displayName": "Basis Developer - Exception Reporting",
-          "version": "0.0.2",
+          "version": "0.0.3",
           "description": "Captures exceptions/errors, stores crash reports across sessions and replays them on reconnect, and uploads them to the server. Split out of the framework.",
           "unity": "6000.7",
           "license": "MIT",
@@ -3687,7 +3806,34 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-26",
+          "updated": "2026-12-29",
+          "ref": "v0.0.3",
+          "commit": "eee0588f04d593863d478c1bfe160a78a834b487"
+        },
+        "0.0.2": {
+          "name": "com.basis.developer.exceptions",
+          "displayName": "Basis Developer - Exception Reporting",
+          "version": "0.0.2",
+          "description": "Captures exceptions/errors, stores crash reports across sessions and replays them on reconnect, and uploads them to the server. Split out of the framework.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.ugui": "2.7.0",
+            "com.basis.framework": "0.0.1",
+            "com.basis.server": "1.0.0",
+            "com.basis.sdk": "0.0.1"
+          },
+          "url": "https://github.com/BasisVR/BasisDeveloperExceptions.git#v0.0.2",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.0.2",
           "commit": "52ea3f82e95f4848257228f15095129b884953be"
         },
@@ -3852,10 +3998,10 @@
     },
     "com.basis.globalillumination": {
       "versions": {
-        "1.0.2": {
+        "1.0.3": {
           "name": "com.basis.globalillumination",
           "displayName": "Basis Global Illumination",
-          "version": "1.0.2",
+          "version": "1.0.3",
           "description": "Real-time global illumination for the Universal Render Pipeline, in two modes that share one denoise and composite chain. Screen Space marches rays through the depth buffer and gathers the camera colour at the hit, so no GBuffer, albedo or lightmap bake is required and any shader receives bounce light. Ray Traced traces a scene acceleration structure instead, shading each hit with the real lights, shadow rays and emissive materials, so light also arrives from behind the camera and from surfaces the frame never rasterised - skinned meshes included, re-baked on a per-frame budget so avatars bounce light in the pose they are standing in. Results are reconstructed by a denoiser that accumulates each pixel's own mean and variance over time and then filters spatially with an a-trous cascade gated on surface plane, luminance and how far the pixel is from having settled, and the whole effect is driven through the Volume system.",
           "unity": "6000.0",
           "license": "MIT",
@@ -3881,7 +4027,32 @@
           ],
           "stars": 1,
           "forks": 0,
-          "updated": "2026-12-27",
+          "updated": "2026-12-29",
+          "ref": "v1.0.3",
+          "commit": "910f3b51a88595d3710c75ef771c20b1e29bc6cc"
+        },
+        "1.0.2": {
+          "name": "com.basis.globalillumination",
+          "displayName": "Basis Global Illumination",
+          "version": "1.0.2",
+          "description": "Real-time global illumination for the Universal Render Pipeline, in two modes that share one denoise and composite chain. Screen Space marches rays through the depth buffer and gathers the camera colour at the hit, so no GBuffer, albedo or lightmap bake is required and any shader receives bounce light. Ray Traced traces a scene acceleration structure instead, shading each hit with the real lights, shadow rays and emissive materials, so light also arrives from behind the camera and from surfaces the frame never rasterised - skinned meshes included, re-baked on a per-frame budget so avatars bounce light in the pose they are standing in. Results are reconstructed by a denoiser that accumulates each pixel's own mean and variance over time and then filters spatially with an a-trous cascade gated on surface plane, luminance and how far the pixel is from having settled, and the whole effect is driven through the Volume system.",
+          "unity": "6000.0",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.7.0"
+          },
+          "url": "https://github.com/BasisVR/BasisGlobalIllumination.git#v1.0.2",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v1.0.2",
           "commit": "947e0cbf9a919f9f57e6b0925b367275845613e9"
         },
@@ -3939,10 +4110,10 @@
     },
     "com.basis.imagepickup": {
       "versions": {
-        "0.0.2": {
+        "0.0.4": {
           "name": "com.basis.imagepickup",
           "displayName": "Basis Image Pickup",
-          "version": "0.0.2",
+          "version": "0.0.4",
           "description": "Drag and drop a PNG, JPEG, or GIF onto the window to spawn a networked, grabbable image pickup. Animated GIFs replicate validated animation data and a synchronized playback epoch while retaining a sanitized poster fallback; image bytes are never stored server side.",
           "unity": "6000.7",
           "license": "MIT",
@@ -3976,7 +4147,69 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-26",
+          "updated": "2026-12-29",
+          "ref": "v0.0.4",
+          "commit": "53d71845780307046e5b191d2b729a82b79ce27b"
+        },
+        "0.0.3": {
+          "name": "com.basis.imagepickup",
+          "displayName": "Basis Image Pickup",
+          "version": "0.0.3",
+          "description": "Drag and drop a PNG, JPEG, or GIF onto the window to spawn a networked, grabbable image pickup. Animated GIFs replicate validated animation data and a synchronized playback epoch while retaining a sanitized poster fallback; image bytes are never stored server side.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.ugui": "2.7.0",
+            "com.unity.render-pipelines.universal": "17.7.0",
+            "com.basis.framework": "0.0.1",
+            "com.basis.eventdriver": "0.0.1",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.common": "0.0.1",
+            "com.basis.server": "1.0.0",
+            "com.basis.textmeshpro": "0.0.1"
+          },
+          "url": "https://github.com/BasisVR/BasisImagePickup.git#v0.0.3",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.0.3",
+          "commit": "c180e61ba49a05551686f3e1cef3520612481394"
+        },
+        "0.0.2": {
+          "name": "com.basis.imagepickup",
+          "displayName": "Basis Image Pickup",
+          "version": "0.0.2",
+          "description": "Drag and drop a PNG, JPEG, or GIF onto the window to spawn a networked, grabbable image pickup. Animated GIFs replicate validated animation data and a synchronized playback epoch while retaining a sanitized poster fallback; image bytes are never stored server side.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.ugui": "2.7.0",
+            "com.unity.render-pipelines.universal": "17.7.0",
+            "com.basis.framework": "0.0.1",
+            "com.basis.eventdriver": "0.0.1",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.common": "0.0.1",
+            "com.basis.server": "1.0.0",
+            "com.basis.textmeshpro": "0.0.1"
+          },
+          "url": "https://github.com/BasisVR/BasisImagePickup.git#v0.0.2",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.0.2",
           "commit": "9f97fdc3ed4abaa44faece6938bd575c1f64d59b"
         },
@@ -4389,10 +4622,10 @@
     },
     "com.basis.mediaplayer": {
       "versions": {
-        "0.0.2": {
+        "0.0.4": {
           "name": "com.basis.mediaplayer",
           "displayName": "Basis Media Player",
-          "version": "0.0.2",
+          "version": "0.0.4",
           "description": "Live and on-demand video and audio for Basis. A Rust engine decodes with the platform's hardware decoders where it can and writes each frame into a Unity texture on the GPU; the managed components handle output surfaces, per-speaker audio, captions and subtitles.",
           "unity": "6000.0",
           "license": "MIT OR Apache-2.0",
@@ -4425,7 +4658,67 @@
           ],
           "stars": 3,
           "forks": 1,
-          "updated": "2026-12-26",
+          "updated": "2026-12-29",
+          "ref": "v0.0.4",
+          "commit": "9735deb068a3f152bc03dd54f996c862aa9b0a43"
+        },
+        "0.0.3": {
+          "name": "com.basis.mediaplayer",
+          "displayName": "Basis Media Player",
+          "version": "0.0.3",
+          "description": "Live and on-demand video and audio for Basis. A Rust engine decodes with the platform's hardware decoders where it can and writes each frame into a Unity texture on the GPU; the managed components handle output surfaces, per-speaker audio, captions and subtitles.",
+          "unity": "6000.0",
+          "license": "MIT OR Apache-2.0",
+          "dependencies": {
+            "com.unity.ugui": "2.7.0",
+            "com.basis.common": "0.0.1",
+            "com.basis.eventdriver": "0.0.1",
+            "com.basis.framework": "0.0.1",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.settings": "1.0.0"
+          },
+          "url": "https://github.com/BasisVR/BasisMediaPlayer.git#v0.0.3",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.0.3",
+          "commit": "d20bd8584e01a75179aeca2776e044bccc8b44ac"
+        },
+        "0.0.2": {
+          "name": "com.basis.mediaplayer",
+          "displayName": "Basis Media Player",
+          "version": "0.0.2",
+          "description": "Live and on-demand video and audio for Basis. A Rust engine decodes with the platform's hardware decoders where it can and writes each frame into a Unity texture on the GPU; the managed components handle output surfaces, per-speaker audio, captions and subtitles.",
+          "unity": "6000.0",
+          "license": "MIT OR Apache-2.0",
+          "dependencies": {
+            "com.unity.ugui": "2.7.0",
+            "com.basis.common": "0.0.1",
+            "com.basis.eventdriver": "0.0.1",
+            "com.basis.framework": "0.0.1",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.settings": "1.0.0"
+          },
+          "url": "https://github.com/BasisVR/BasisMediaPlayer.git#v0.0.2",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.0.2",
           "commit": "effafc8e6b94dd0841c582d7ab72ae0d501c1185"
         },
@@ -4538,10 +4831,10 @@
     },
     "com.basis.provider.servers": {
       "versions": {
-        "0.0.2": {
+        "0.0.4": {
           "name": "com.basis.provider.servers",
           "displayName": "Basis Servers Panel",
-          "version": "0.0.2",
+          "version": "0.0.4",
           "description": "Optional Servers menu panel for Basis: the server directory, connect, and host UI built on top of the framework's BasisConnectionService. Remove this package to ship a Basis application with no Servers panel; headless --connection= launching keeps working without it.",
           "unity": "6000.7",
           "license": "MIT",
@@ -4573,7 +4866,65 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-26",
+          "updated": "2026-12-29",
+          "ref": "v0.0.4",
+          "commit": "adf990995b8bc1ac1558cc31475006806f3f1d96"
+        },
+        "0.0.3": {
+          "name": "com.basis.provider.servers",
+          "displayName": "Basis Servers Panel",
+          "version": "0.0.3",
+          "description": "Optional Servers menu panel for Basis: the server directory, connect, and host UI built on top of the framework's BasisConnectionService. Remove this package to ship a Basis application with no Servers panel; headless --connection= launching keeps working without it.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "5.0.0",
+            "com.unity.ugui": "2.7.0",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.common": "0.0.1",
+            "com.basis.framework": "0.0.1",
+            "com.basis.server": "1.0.0"
+          },
+          "url": "https://github.com/BasisVR/BasisServersPanel.git#v0.0.3",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
+          "ref": "v0.0.3",
+          "commit": "8462d8c1c02efef7972864652441b1fe704df067"
+        },
+        "0.0.2": {
+          "name": "com.basis.provider.servers",
+          "displayName": "Basis Servers Panel",
+          "version": "0.0.2",
+          "description": "Optional Servers menu panel for Basis: the server directory, connect, and host UI built on top of the framework's BasisConnectionService. Remove this package to ship a Basis application with no Servers panel; headless --connection= launching keeps working without it.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "5.0.0",
+            "com.unity.ugui": "2.7.0",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.common": "0.0.1",
+            "com.basis.framework": "0.0.1",
+            "com.basis.server": "1.0.0"
+          },
+          "url": "https://github.com/BasisVR/BasisServersPanel.git#v0.0.2",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.0.2",
           "commit": "7bbca326655b6ef0251c131738e7538077ba7b70"
         },
@@ -4610,10 +4961,10 @@
     },
     "com.basis.rtao": {
       "versions": {
-        "0.0.2": {
+        "0.0.3": {
           "name": "com.basis.rtao",
           "displayName": "Basis Ray Traced Ambient Occlusion",
-          "version": "0.0.2",
+          "version": "0.0.3",
           "description": "Ray traced ambient occlusion for URP, built on Unity's Unified Ray Tracing backend. Traces cosine-distributed occlusion rays against a scene acceleration structure, denoises with reverse-reprojection temporal accumulation plus a separable bilateral filter, and publishes the result as _ScreenSpaceOcclusionTexture so every URP lit shader picks it up. Stereo aware end to end: one dispatch covers both eyes of a single-pass-instanced VR frame.",
           "unity": "6000.7",
           "license": "MIT",
@@ -4639,7 +4990,31 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-26",
+          "updated": "2026-12-29",
+          "ref": "v0.0.3",
+          "commit": "c621861681cf3c1b766b00688cc325715f229021"
+        },
+        "0.0.2": {
+          "name": "com.basis.rtao",
+          "displayName": "Basis Ray Traced Ambient Occlusion",
+          "version": "0.0.2",
+          "description": "Ray traced ambient occlusion for URP, built on Unity's Unified Ray Tracing backend. Traces cosine-distributed occlusion rays against a scene acceleration structure, denoises with reverse-reprojection temporal accumulation plus a separable bilateral filter, and publishes the result as _ScreenSpaceOcclusionTexture so every URP lit shader picks it up. Stereo aware end to end: one dispatch covers both eyes of a single-pass-instanced VR frame.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.render-pipelines.universal": "17.7.0"
+          },
+          "url": "https://github.com/BasisVR/BasisRTAO.git#v0.0.2",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.0.2",
           "commit": "744fdaea5b18a63f11fce97b66fe21dc3a501ab5"
         },
@@ -4671,10 +5046,10 @@
     },
     "com.basis.screenshare": {
       "versions": {
-        "0.0.2": {
+        "0.0.3": {
           "name": "com.basis.screenshare",
           "displayName": "Basis Screen Share",
-          "version": "0.0.2",
+          "version": "0.0.3",
           "description": "Share a display or window, with its sound, onto a screen in the world. Frames are captured and hardware H.264 encoded by the Basis media engine, relayed through the game server only to players looking at the screen, and decoded by the same engine on every viewer.",
           "unity": "6000.7",
           "license": "MIT",
@@ -4706,7 +5081,36 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-26",
+          "updated": "2026-12-29",
+          "ref": "v0.0.3",
+          "commit": "375a74074555dcfb1218c2aef7e64d76491283c9"
+        },
+        "0.0.2": {
+          "name": "com.basis.screenshare",
+          "displayName": "Basis Screen Share",
+          "version": "0.0.2",
+          "description": "Share a display or window, with its sound, or a webcam onto a screen in the world. Frames are captured and hardware H.264 encoded by the Basis media engine, relayed through the game server only to players looking at the screen, and decoded by the same engine on every viewer.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "5.0.0",
+            "com.unity.ugui": "2.7.0",
+            "com.basis.framework": "0.0.1",
+            "com.basis.mediaplayer": "0.0.1",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.server": "1.0.0"
+          },
+          "url": "https://github.com/BasisVR/BasisScreenShare.git#v0.0.2",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.0.2",
           "commit": "9b5bc5232c365e0390dfd95d95d09644acb79a34"
         },
@@ -5229,10 +5633,10 @@
     },
     "dev.hai-vr.basis.freehand-menu": {
       "versions": {
-        "1.0.1": {
+        "1.0.2": {
           "name": "dev.hai-vr.basis.freehand-menu",
           "displayName": "Basis HVR Freehand Menu",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "description": "A menu for Basis to control options in user-generated content and Basis itself.",
           "unity": "6000.7",
           "license": "MIT",
@@ -5260,7 +5664,32 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-26",
+          "updated": "2026-12-29",
+          "ref": "v1.0.2",
+          "commit": "fadcd6a4c5b0a7dda4bef7a5a3c87bc6203f6e7c"
+        },
+        "1.0.1": {
+          "name": "dev.hai-vr.basis.freehand-menu",
+          "displayName": "Basis HVR Freehand Menu",
+          "version": "1.0.1",
+          "description": "A menu for Basis to control options in user-generated content and Basis itself.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "4.2.0",
+            "dev.hai-vr.basis.comms": "0.0.1"
+          },
+          "url": "https://github.com/BasisVR/HVRBasisFreehandMenu.git#v1.0.1",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v1.0.1",
           "commit": "48b114f31f028008a3988690bb305d306354a2a0"
         },
