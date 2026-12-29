@@ -5755,10 +5755,10 @@
     },
     "com.cqf.urpvolumetricfog": {
       "versions": {
-        "0.5.9": {
+        "0.5.10": {
           "name": "com.cqf.urpvolumetricfog",
           "displayName": "URP Volumetric Fog",
-          "version": "0.5.9",
+          "version": "0.5.10",
           "description": "Volumetric fog integrated into URP's volume system. Supports additional lights, shadows and cookies. Render graph support is available for Unity 6 and above.",
           "unity": "2022.3",
           "license": "MIT",
@@ -5782,6 +5782,29 @@
           "stars": 0,
           "forks": 0,
           "updated": "2026-12-29",
+          "ref": "v0.5.10",
+          "commit": "ceb772e279479e44f8ba9630670303081e3ea455",
+          "unityRelease": "18f1"
+        },
+        "0.5.9": {
+          "name": "com.cqf.urpvolumetricfog",
+          "displayName": "URP Volumetric Fog",
+          "version": "0.5.9",
+          "description": "Volumetric fog integrated into URP's volume system. Supports additional lights, shadows and cookies. Render graph support is available for Unity 6 and above.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/BasisVR/URPVolumetricFog.git#v0.5.9",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.5.9",
           "commit": "b7c1aaa29876d02d6238d33fc8e74d314b8a6c45",
           "unityRelease": "18f1"

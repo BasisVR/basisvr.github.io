@@ -3964,12 +3964,22 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.5.9",
+    "version": "0.5.10",
     "stars": 0,
     "forks": 0,
     "icon": "🌫️",
     "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "0.5.10",
+        "ref": "v0.5.10",
+        "commit": "ceb772e279479e44f8ba9630670303081e3ea455",
+        "displayName": "URP Volumetric Fog",
+        "description": "Volumetric fog integrated into URP's volume system. Supports additional lights, shadows and cookies. Render graph support is available for Unity 6 and above.",
+        "unity": "2022.3",
+        "unityRelease": "18f1",
+        "license": "MIT"
+      },
       {
         "version": "0.5.9",
         "ref": "v0.5.9",
