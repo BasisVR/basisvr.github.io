@@ -20,7 +20,7 @@
     "unity": "2022.3",
     "license": "MIT",
     "version": "2.4.1",
-    "stars": 1653,
+    "stars": 1655,
     "forks": 192,
     "icon": "🎨",
     "updated": "2026-10-20",
@@ -636,7 +636,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🎮",
-    "updated": "2026-12-26",
+    "updated": "2026-12-29",
     "dependencies": {
       "com.basis.transport.steam": "0.1.0"
     },
@@ -2104,7 +2104,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "📷",
-    "updated": "2026-12-27",
+    "updated": "2026-12-29",
     "dependencies": {
       "com.basis.imagepickup": "0.0.1"
     },
@@ -2213,7 +2213,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🎬",
-    "updated": "2026-12-26",
+    "updated": "2026-12-29",
     "versions": [
       {
         "version": "0.1.1",
@@ -2547,7 +2547,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🖼️",
-    "updated": "2026-12-26",
+    "updated": "2026-12-29",
     "versions": [
       {
         "version": "0.0.2",
@@ -2989,7 +2989,7 @@
     "stars": 3,
     "forks": 1,
     "icon": "🎞️",
-    "updated": "2026-12-26",
+    "updated": "2026-12-29",
     "versions": [
       {
         "version": "0.0.2",
@@ -3121,7 +3121,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "🌐",
-    "updated": "2026-12-26",
+    "updated": "2026-12-29",
     "versions": [
       {
         "version": "0.0.2",
@@ -3780,7 +3780,7 @@
     "stars": 0,
     "forks": 0,
     "icon": "✋",
-    "updated": "2026-12-26",
+    "updated": "2026-12-29",
     "versions": [
       {
         "version": "1.0.1",
