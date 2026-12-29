@@ -405,6 +405,20 @@
         }
       },
       {
+        "version": "0.10.0",
+        "ref": "v0.10.0",
+        "commit": "f5afdebb34d0128360c32564e2e32cc394080376",
+        "displayName": "Watari (Converter for Basis)",
+        "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
+        "unity": "6000.5",
+        "license": "MIT",
+        "dependencies": {
+          "com.basis.sdk": "0.0.1",
+          "com.gator-dragon-games.jigglephysics": "16.0.1",
+          "dev.hai-vr.basis.comms": "0.0.1"
+        }
+      },
+      {
         "version": "0.9.2",
         "ref": "v0.9.2",
         "commit": "277d11a771b7d0bfb64f9dd4a75385084d74ff29",
@@ -2595,12 +2609,27 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "1.0.4",
+    "version": "1.0.5",
     "stars": 1,
     "forks": 0,
     "icon": "💡",
     "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "1.0.5",
+        "ref": "v1.0.5",
+        "commit": "8d6194a66ad713a48985c26b2d1eea2925dd4e85",
+        "displayName": "Basis Global Illumination",
+        "description": "Real-time global illumination for the Universal Render Pipeline, in two modes that share one denoise and composite chain. Screen Space marches rays through the depth buffer and gathers the camera colour at the hit, so no GBuffer, albedo or lightmap bake is required and any shader receives bounce light. Ray Traced traces a scene acceleration structure instead, shading each hit with the real lights, shadow rays and emissive materials, so light also arrives from behind the camera and from surfaces the frame never rasterised - skinned meshes included, re-baked on a per-frame budget so avatars bounce light in the pose they are standing in. Results are reconstructed by a denoiser that accumulates each pixel's own mean and variance over time and then filters spatially with an a-trous cascade gated on surface plane, luminance and how far the pixel is from having settled, and the whole effect is driven through the Volume system.",
+        "unity": "6000.0",
+        "basis": {
+          "from": "2026-12-29"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.render-pipelines.universal": "17.7.0"
+        }
+      },
       {
         "version": "1.0.4",
         "ref": "v1.0.4",
@@ -2976,12 +3005,28 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.3",
+    "version": "0.0.4",
     "stars": 0,
     "forks": 0,
     "icon": "🦴",
     "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "0.0.4",
+        "ref": "v0.0.4",
+        "commit": "fd722a1b2d769325d1bc884e4a96c32e696b9a15",
+        "displayName": "Basis SlimeVR Integration",
+        "description": "Talks to a running SlimeVR server over its SolarXR protocol (named pipe / unix socket) and can apply the user's real body measurements to Basis (off by default): the eye height then comes from SlimeVR, with no manual height calibration. Also exposes live tracker status, battery levels and reset actions for other systems.",
+        "basis": {
+          "from": "2026-12-29"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.basis.framework": "0.0.1",
+          "com.basis.settings": "1.0.0",
+          "com.basis.sdk": "0.0.1"
+        }
+      },
       {
         "version": "0.0.3",
         "ref": "v0.0.3",
@@ -3495,12 +3540,26 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.4",
+    "version": "0.0.5",
     "stars": 0,
     "forks": 0,
     "icon": "🌑",
     "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "0.0.5",
+        "ref": "v0.0.5",
+        "commit": "d8fff3183df8c6dbe42af44f9b5212736e9451df",
+        "displayName": "Basis Ray Traced Ambient Occlusion",
+        "description": "Ray traced ambient occlusion for URP, built on Unity's Unified Ray Tracing backend. Traces cosine-distributed occlusion rays against a scene acceleration structure, denoises with reverse-reprojection temporal accumulation plus a separable bilateral filter, and publishes the result as _ScreenSpaceOcclusionTexture so every URP lit shader picks it up. Stereo aware end to end: one dispatch covers both eyes of a single-pass-instanced VR frame.",
+        "basis": {
+          "from": "2026-12-29"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.render-pipelines.universal": "17.7.0"
+        }
+      },
       {
         "version": "0.0.4",
         "ref": "v0.0.4",
@@ -4115,12 +4174,31 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "stars": 0,
     "forks": 1,
     "icon": "📨",
     "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "1.0.3",
+        "ref": "v1.0.3",
+        "commit": "36273d4e43c7fac5fb127fc0f8912d89733d6575",
+        "displayName": "HVR Basis Comms",
+        "description": "HVR Basis Comms",
+        "basis": {
+          "from": "2026-12-29"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.addressables": "2.9.1",
+          "com.unity.mathematics": "1.3.3",
+          "com.basis.framework": "0.0.1",
+          "com.basis.sdk": "0.0.1",
+          "com.basis.server": "1.0.0",
+          "nuget.meamod.dns": "1.0.71"
+        }
+      },
       {
         "version": "1.0.2",
         "ref": "v1.0.2",
