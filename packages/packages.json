@@ -632,7 +632,7 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "stars": 0,
     "forks": 0,
     "icon": "🎮",
@@ -642,6 +642,26 @@
     },
     "discord": "https://discord.gg/v6ve6WT562",
     "versions": [
+      {
+        "version": "0.1.3",
+        "ref": "v0.1.3",
+        "commit": "9731532d989d902c1fee516246104800a1dfd0e0",
+        "displayName": "Basis Steam Lobby",
+        "description": "Steam lobbies for Basis, on top of the Basis Steam Transport package. Adds Steam lobbies to the Servers panel: host a session and open a Steam lobby for it, browse friends' and public lobbies, invite friends, and join over the Steam relay with no port forwarding. Desktop only (Windows, Linux, macOS).",
+        "basis": {
+          "from": "2026-12-29"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.basis.common": "0.0.1",
+          "com.basis.sdk": "0.0.1",
+          "com.basis.framework": "0.0.1",
+          "com.basis.server": "1.0.0",
+          "com.basis.provider.servers": "0.0.5",
+          "com.basis.transport.litenetlib": "1.0.0",
+          "com.basis.transport.steam": "0.1.0"
+        }
+      },
       {
         "version": "0.1.2",
         "ref": "v0.1.2",
@@ -2073,12 +2093,27 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "stars": 0,
     "forks": 0,
     "icon": "🧲",
-    "updated": "2026-12-07",
+    "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "0.0.2",
+        "ref": "v0.0.2",
+        "commit": "fd4ccc8f0b4ad2fb16b9f7dd61488a3b47d249bf",
+        "displayName": "Basis Snap Controls",
+        "description": "Add-on snap-detent controls for Basis worlds: rotary knobs, levers, switches, and per-detent activation targets driven by snap-point markers.",
+        "basis": {
+          "from": "2026-12-29"
+        },
+        "dependencies": {
+          "com.basis.common": "0.0.1",
+          "com.basis.framework": "0.0.1",
+          "com.basis.sdk": "0.0.1"
+        }
+      },
       {
         "version": "0.0.1",
         "ref": "v0.0.1",
@@ -2117,7 +2152,7 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.7",
+    "version": "0.0.8",
     "stars": 0,
     "forks": 1,
     "icon": "📷",
@@ -2126,6 +2161,24 @@
       "com.basis.imagepickup": "0.0.1"
     },
     "versions": [
+      {
+        "version": "0.0.8",
+        "ref": "v0.0.8",
+        "commit": "54ca21fef888ace8171c733535fbb8431e5023bd",
+        "displayName": "Basis Handheld Camera",
+        "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
+        "basis": {
+          "from": "2026-12-29"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.addressables": "5.0.0",
+          "com.unity.ugui": "2.7.0",
+          "com.basis.sdk": "0.0.1",
+          "com.basis.framework": "0.0.1",
+          "com.basis.imagepickup": "0.0.1"
+        }
+      },
       {
         "version": "0.0.7",
         "ref": "v0.0.7",
@@ -2556,12 +2609,24 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "stars": 1,
     "forks": 0,
     "icon": "💡",
     "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "1.0.4",
+        "ref": "v1.0.4",
+        "commit": "1f89a984f5c422c1893046d292d39c3ed0a2bd3a",
+        "displayName": "Basis Global Illumination",
+        "description": "Real-time global illumination for the Universal Render Pipeline, in two modes that share one denoise and composite chain. Screen Space marches rays through the depth buffer and gathers the camera colour at the hit, so no GBuffer, albedo or lightmap bake is required and any shader receives bounce light. Ray Traced traces a scene acceleration structure instead, shading each hit with the real lights, shadow rays and emissive materials, so light also arrives from behind the camera and from surfaces the frame never rasterised - skinned meshes included, re-baked on a per-frame budget so avatars bounce light in the pose they are standing in. Results are reconstructed by a denoiser that accumulates each pixel's own mean and variance over time and then filters spatially with an a-trous cascade gated on surface plane, luminance and how far the pixel is from having settled, and the whole effect is driven through the Volume system.",
+        "unity": "6000.0",
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.render-pipelines.universal": "17.7.0"
+        }
+      },
       {
         "version": "1.0.3",
         "ref": "v1.0.3",
@@ -2635,12 +2700,33 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.4",
+    "version": "0.0.5",
     "stars": 0,
     "forks": 0,
     "icon": "🖼️",
     "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "0.0.5",
+        "ref": "v0.0.5",
+        "commit": "b68183a4378ea212860b273a6fbe77edebda291f",
+        "displayName": "Basis Image Pickup",
+        "description": "Drag and drop a PNG, JPEG, or GIF onto the window to spawn a networked, grabbable image pickup. Animated GIFs replicate validated animation data and a synchronized playback epoch while retaining a sanitized poster fallback; image bytes are never stored server side.",
+        "basis": {
+          "from": "2026-12-29"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.ugui": "2.7.0",
+          "com.unity.render-pipelines.universal": "17.7.0",
+          "com.basis.framework": "0.0.1",
+          "com.basis.eventdriver": "0.0.1",
+          "com.basis.sdk": "0.0.1",
+          "com.basis.common": "0.0.1",
+          "com.basis.server": "1.0.0",
+          "com.basis.textmeshpro": "0.0.1"
+        }
+      },
       {
         "version": "0.0.4",
         "ref": "v0.0.4",
@@ -2829,12 +2915,27 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.2",
+    "version": "0.0.3",
     "stars": 0,
     "forks": 0,
     "icon": "🧍",
-    "updated": "2026-12-26",
+    "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "0.0.3",
+        "ref": "v0.0.3",
+        "commit": "59cb3542e9c38b5aea9e7a86efa67f1c4fffba25",
+        "displayName": "Basis Meta Body Tracking",
+        "description": "Full-body tracking straight from Meta's OpenXR body tracking extensions (XR_FB_body_tracking plus the META full-body, fidelity and calibration extensions). The headset's own estimate of hips, chest, elbows, knees and feet is surfaced as ordinary Basis trackers, so a Quest drives full body with no physical trackers at all. Works on standalone and over Link, and stays inert on runtimes that do not expose the extensions.",
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.xr.openxr": "1.19.1",
+          "com.basis.common": "0.0.1",
+          "com.basis.framework": "0.0.1",
+          "com.basis.settings": "1.0.0",
+          "com.basis.sdk": "0.0.1"
+        }
+      },
       {
         "version": "0.0.2",
         "ref": "v0.0.2",
@@ -2889,12 +2990,28 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.2",
+    "version": "0.0.3",
     "stars": 0,
     "forks": 0,
     "icon": "🦴",
-    "updated": "2026-12-26",
+    "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "0.0.3",
+        "ref": "v0.0.3",
+        "commit": "4f9a657451782596fd0f03d8c9690cb08fbf75ac",
+        "displayName": "Basis SlimeVR Integration",
+        "description": "Talks to a running SlimeVR server over its SolarXR protocol (named pipe / unix socket) and can apply the user's real body measurements to Basis (off by default): the eye height then comes from SlimeVR, with no manual height calibration. Also exposes live tracker status, battery levels and reset actions for other systems.",
+        "basis": {
+          "from": "2026-12-29"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.basis.framework": "0.0.1",
+          "com.basis.settings": "1.0.0",
+          "com.basis.sdk": "0.0.1"
+        }
+      },
       {
         "version": "0.0.2",
         "ref": "v0.0.2",
@@ -3279,12 +3396,31 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.4",
+    "version": "0.0.5",
     "stars": 0,
     "forks": 0,
     "icon": "🌐",
     "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "0.0.5",
+        "ref": "v0.0.5",
+        "commit": "3f2345e4dfd1b92316bb4adcf224bdfb04fed928",
+        "displayName": "Basis Servers Panel",
+        "description": "Optional Servers menu panel for Basis: the server directory, connect, and host UI built on top of the framework's BasisConnectionService. Remove this package to ship a Basis application with no Servers panel; headless --connection= launching keeps working without it.",
+        "basis": {
+          "from": "2026-12-29"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.addressables": "5.0.0",
+          "com.unity.ugui": "2.7.0",
+          "com.basis.sdk": "0.0.1",
+          "com.basis.common": "0.0.1",
+          "com.basis.framework": "0.0.1",
+          "com.basis.server": "1.0.0"
+        }
+      },
       {
         "version": "0.0.4",
         "ref": "v0.0.4",
@@ -3373,12 +3509,23 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.3",
+    "version": "0.0.4",
     "stars": 0,
     "forks": 0,
     "icon": "🌑",
     "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "0.0.4",
+        "ref": "v0.0.4",
+        "commit": "f42cca2f88e3caa80a320d442cf662249e848c8c",
+        "displayName": "Basis Ray Traced Ambient Occlusion",
+        "description": "Ray traced ambient occlusion for URP, built on Unity's Unified Ray Tracing backend. Traces cosine-distributed occlusion rays against a scene acceleration structure, denoises with reverse-reprojection temporal accumulation plus a separable bilateral filter, and publishes the result as _ScreenSpaceOcclusionTexture so every URP lit shader picks it up. Stereo aware end to end: one dispatch covers both eyes of a single-pass-instanced VR frame.",
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.render-pipelines.universal": "17.7.0"
+        }
+      },
       {
         "version": "0.0.3",
         "ref": "v0.0.3",
@@ -3437,7 +3584,7 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.3",
+    "version": "0.0.4",
     "stars": 0,
     "forks": 0,
     "icon": "🖥️",
@@ -3446,6 +3593,25 @@
       "com.basis.mediaplayer": "0.0.1"
     },
     "versions": [
+      {
+        "version": "0.0.4",
+        "ref": "v0.0.4",
+        "commit": "a6236ba88b783c2b096346520c10ff0328b5c6ab",
+        "displayName": "Basis Screen Share",
+        "description": "Share a display or window, with its sound, or a webcam onto a screen in the world. Frames are captured and hardware H.264 encoded by the Basis media engine, relayed through the game server only to players looking at the screen, and decoded by the same engine on every viewer.",
+        "basis": {
+          "from": "2026-12-29"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.addressables": "5.0.0",
+          "com.unity.ugui": "2.7.0",
+          "com.basis.framework": "0.0.1",
+          "com.basis.mediaplayer": "0.0.1",
+          "com.basis.sdk": "0.0.1",
+          "com.basis.server": "1.0.0"
+        }
+      },
       {
         "version": "0.0.3",
         "ref": "v0.0.3",
@@ -3753,12 +3919,22 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.5.7",
+    "version": "0.5.8",
     "stars": 0,
     "forks": 0,
     "icon": "🌫️",
-    "updated": "2026-12-26",
+    "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "0.5.8",
+        "ref": "v0.5.8",
+        "commit": "32778ef8d1aaf3697f751fa044dcd55149592cdd",
+        "displayName": "URP Volumetric Fog",
+        "description": "Volumetric fog integrated into URP's volume system. Supports additional lights, shadows and cookies. Render graph support is available for Unity 6 and above.",
+        "unity": "2022.3",
+        "unityRelease": "18f1",
+        "license": "MIT"
+      },
       {
         "version": "0.5.7",
         "ref": "v0.5.7",
@@ -3934,12 +4110,31 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "stars": 0,
     "forks": 1,
     "icon": "📨",
     "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "1.0.2",
+        "ref": "v1.0.2",
+        "commit": "32bd6217fc38246c30de3f4b00c3e50e901cf27f",
+        "displayName": "HVR Basis Comms",
+        "description": "HVR Basis Comms",
+        "basis": {
+          "from": "2026-12-29"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.addressables": "2.9.1",
+          "com.unity.mathematics": "1.3.3",
+          "com.basis.framework": "0.0.1",
+          "com.basis.sdk": "0.0.1",
+          "com.basis.server": "1.0.0",
+          "nuget.meamod.dns": "1.0.71"
+        }
+      },
       {
         "version": "1.0.1",
         "ref": "v1.0.1",
@@ -4035,12 +4230,27 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "stars": 0,
     "forks": 0,
     "icon": "✋",
     "updated": "2026-12-29",
     "versions": [
+      {
+        "version": "1.0.3",
+        "ref": "v1.0.3",
+        "commit": "816257b9019faaee954a9b38ec365d47ca62ec2e",
+        "displayName": "Basis HVR Freehand Menu",
+        "description": "A menu for Basis to control options in user-generated content and Basis itself.",
+        "basis": {
+          "from": "2026-12-29"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.addressables": "4.2.0",
+          "dev.hai-vr.basis.comms": "0.0.1"
+        }
+      },
       {
         "version": "1.0.2",
         "ref": "v1.0.2",
