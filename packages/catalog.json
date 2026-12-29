@@ -27,7 +27,7 @@
             "shader",
             "material"
           ],
-          "stars": 1655,
+          "stars": 1656,
           "forks": 192,
           "updated": "2026-10-20",
           "ref": "2.4.1",
@@ -5560,10 +5560,10 @@
     },
     "dev.hai-vr.basis.comms": {
       "versions": {
-        "0.0.2": {
+        "1.0.0": {
           "name": "dev.hai-vr.basis.comms",
           "displayName": "HVR Basis Comms",
-          "version": "0.0.2",
+          "version": "1.0.0",
           "description": "Avatar systems for Basis by Hai: OSC and face tracking input, Vixxy menu toggles and effects, and networked avatar parameters.",
           "unity": "6000.7",
           "license": "MIT",
@@ -5596,7 +5596,39 @@
           ],
           "stars": 0,
           "forks": 1,
-          "updated": "2026-12-26",
+          "updated": "2026-12-29",
+          "ref": "v1.0.0",
+          "commit": "e362d060b06210211b4fec3a58dbc346e5d28446",
+          "basis": {
+            "from": "2026-12-29"
+          }
+        },
+        "0.0.2": {
+          "name": "dev.hai-vr.basis.comms",
+          "displayName": "HVR Basis Comms",
+          "version": "0.0.2",
+          "description": "HVR Basis Comms",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.mathematics": "1.3.3",
+            "com.basis.framework": "0.0.1",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.server": "1.0.0",
+            "nuget.meamod.dns": "1.0.71"
+          },
+          "url": "https://github.com/BasisVR/HVRBasisComms.git#v0.0.2",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.0.2",
           "commit": "783c3b682c1013d03e4f3f6d9588e1e601d85da1"
         },
@@ -5747,7 +5779,7 @@
             "hai"
           ],
           "stars": 0,
-          "forks": 0,
+          "forks": 1,
           "updated": "2026-12-07",
           "ref": "v0.0.1",
           "commit": "9d0d776e0a7f784ced47aa3ca14f64fec73c27f0"
