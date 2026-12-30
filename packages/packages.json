@@ -20,7 +20,7 @@
     "unity": "2022.3",
     "license": "MIT",
     "version": "2.4.1",
-    "stars": 1657,
+    "stars": 1659,
     "forks": 193,
     "icon": "🎨",
     "updated": "2026-10-20",
@@ -2152,15 +2152,33 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.9",
+    "version": "0.0.10",
     "stars": 0,
     "forks": 1,
     "icon": "📷",
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "dependencies": {
       "com.basis.imagepickup": "0.0.1"
     },
     "versions": [
+      {
+        "version": "0.0.10",
+        "ref": "v0.0.10",
+        "commit": "c33cc4a296ac64ddffba2d37433712f324cbf26f",
+        "displayName": "Basis Handheld Camera",
+        "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
+        "basis": {
+          "from": "2026-12-30"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.addressables": "5.0.0",
+          "com.unity.ugui": "2.7.0",
+          "com.basis.sdk": "0.0.1",
+          "com.basis.framework": "0.0.1",
+          "com.basis.imagepickup": "0.0.1"
+        }
+      },
       {
         "version": "0.0.9",
         "ref": "v0.0.9",
@@ -3445,12 +3463,31 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.5",
+    "version": "0.0.6",
     "stars": 0,
     "forks": 0,
     "icon": "🌐",
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "versions": [
+      {
+        "version": "0.0.6",
+        "ref": "v0.0.6",
+        "commit": "c36d46f3386b427ff76d436decbe458bdde470e4",
+        "displayName": "Basis Servers Panel",
+        "description": "Optional Servers menu panel for Basis: the server directory, connect, and host UI built on top of the framework's BasisConnectionService. Remove this package to ship a Basis application with no Servers panel; headless --connection= launching keeps working without it.",
+        "basis": {
+          "from": "2026-12-30"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.addressables": "5.0.0",
+          "com.unity.ugui": "2.7.0",
+          "com.basis.sdk": "0.0.1",
+          "com.basis.common": "0.0.1",
+          "com.basis.framework": "0.0.1",
+          "com.basis.server": "1.0.0"
+        }
+      },
       {
         "version": "0.0.5",
         "ref": "v0.0.5",
