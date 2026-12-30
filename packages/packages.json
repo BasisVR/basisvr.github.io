@@ -20,7 +20,7 @@
     "unity": "2022.3",
     "license": "MIT",
     "version": "2.4.1",
-    "stars": 1659,
+    "stars": 1660,
     "forks": 193,
     "icon": "🎨",
     "updated": "2026-10-20",
@@ -1231,7 +1231,7 @@
     "stars": 5,
     "forks": 4,
     "icon": "🧰",
-    "updated": "2026-12-26",
+    "updated": "2026-12-30",
     "discord": "https://discord.gg/poiyomi",
     "versions": [
       {
@@ -4380,7 +4380,7 @@
     "license": "MIT",
     "version": "1.0.3",
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "icon": "✋",
     "updated": "2026-12-29",
     "versions": [
