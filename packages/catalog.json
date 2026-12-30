@@ -27,7 +27,7 @@
             "shader",
             "material"
           ],
-          "stars": 1663,
+          "stars": 1666,
           "forks": 195,
           "updated": "2026-10-20",
           "ref": "2.4.1",
@@ -461,7 +461,7 @@
             "material"
           ],
           "stars": 49,
-          "forks": 59,
+          "forks": 57,
           "updated": "2026-12-29"
         }
       }
@@ -3514,10 +3514,10 @@
     },
     "com.basis.camera": {
       "versions": {
-        "0.0.10": {
+        "0.0.11": {
           "name": "com.basis.camera",
           "displayName": "Basis Handheld Camera",
-          "version": "0.0.10",
+          "version": "0.0.11",
           "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
           "unity": "6000.7",
           "license": "MIT",
@@ -3550,6 +3550,37 @@
           "stars": 0,
           "forks": 1,
           "updated": "2026-12-30",
+          "ref": "v0.0.11",
+          "commit": "c3fff342a09b0f2d281d744a200aced6af33b0e9",
+          "basis": {
+            "from": "2026-12-30"
+          }
+        },
+        "0.0.10": {
+          "name": "com.basis.camera",
+          "displayName": "Basis Handheld Camera",
+          "version": "0.0.10",
+          "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "5.0.0",
+            "com.unity.ugui": "2.7.0",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.framework": "0.0.1",
+            "com.basis.imagepickup": "0.0.1"
+          },
+          "url": "https://github.com/BasisVR/BasisCamera.git#v0.0.10",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.0.10",
           "commit": "c33cc4a296ac64ddffba2d37433712f324cbf26f",
           "basis": {
@@ -4320,10 +4351,10 @@
     },
     "com.basis.imagepickup": {
       "versions": {
-        "0.0.5": {
+        "0.0.6": {
           "name": "com.basis.imagepickup",
           "displayName": "Basis Image Pickup",
-          "version": "0.0.5",
+          "version": "0.0.6",
           "description": "Drag and drop a PNG, JPEG, or GIF onto the window to spawn a networked, grabbable image pickup. Animated GIFs replicate validated animation data and a synchronized playback epoch while retaining a sanitized poster fallback; image bytes are never stored server side.",
           "unity": "6000.7",
           "license": "MIT",
@@ -4357,7 +4388,41 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-29",
+          "updated": "2026-12-30",
+          "ref": "v0.0.6",
+          "commit": "3c84801fc5cfbb306cd4e370d3aa5fe3bb98cb9d",
+          "basis": {
+            "from": "2026-12-29"
+          }
+        },
+        "0.0.5": {
+          "name": "com.basis.imagepickup",
+          "displayName": "Basis Image Pickup",
+          "version": "0.0.5",
+          "description": "Drag and drop a PNG, JPEG, or GIF onto the window to spawn a networked, grabbable image pickup. Animated GIFs replicate validated animation data and a synchronized playback epoch while retaining a sanitized poster fallback; image bytes are never stored server side.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.ugui": "2.7.0",
+            "com.unity.render-pipelines.universal": "17.7.0",
+            "com.basis.framework": "0.0.1",
+            "com.basis.eventdriver": "0.0.1",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.common": "0.0.1",
+            "com.basis.server": "1.0.0",
+            "com.basis.textmeshpro": "0.0.1"
+          },
+          "url": "https://github.com/BasisVR/BasisImagePickup.git#v0.0.5",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.0.5",
           "commit": "b68183a4378ea212860b273a6fbe77edebda291f",
           "basis": {
@@ -4952,10 +5017,10 @@
     },
     "com.basis.mediaplayer": {
       "versions": {
-        "0.0.4": {
+        "0.0.5": {
           "name": "com.basis.mediaplayer",
           "displayName": "Basis Media Player",
-          "version": "0.0.4",
+          "version": "0.0.5",
           "description": "Live and on-demand video and audio for Basis. A Rust engine decodes with the platform's hardware decoders where it can and writes each frame into a Unity texture on the GPU; the managed components handle output surfaces, per-speaker audio, captions and subtitles.",
           "unity": "6000.0",
           "license": "MIT OR Apache-2.0",
@@ -4988,7 +5053,37 @@
           ],
           "stars": 3,
           "forks": 1,
-          "updated": "2026-12-29",
+          "updated": "2026-12-30",
+          "ref": "v0.0.5",
+          "commit": "7b1d2c7b0dc11b24555adf6760bdb43362506dea"
+        },
+        "0.0.4": {
+          "name": "com.basis.mediaplayer",
+          "displayName": "Basis Media Player",
+          "version": "0.0.4",
+          "description": "Live and on-demand video and audio for Basis. A Rust engine decodes with the platform's hardware decoders where it can and writes each frame into a Unity texture on the GPU; the managed components handle output surfaces, per-speaker audio, captions and subtitles.",
+          "unity": "6000.0",
+          "license": "MIT OR Apache-2.0",
+          "dependencies": {
+            "com.unity.ugui": "2.7.0",
+            "com.basis.common": "0.0.1",
+            "com.basis.eventdriver": "0.0.1",
+            "com.basis.framework": "0.0.1",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.settings": "1.0.0"
+          },
+          "url": "https://github.com/BasisVR/BasisMediaPlayer.git#v0.0.4",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.0.4",
           "commit": "9735deb068a3f152bc03dd54f996c862aa9b0a43"
         },
@@ -5704,10 +5799,10 @@
     },
     "com.basis.vehicles": {
       "versions": {
-        "0.0.2": {
+        "0.0.3": {
           "name": "com.basis.vehicles",
           "displayName": "Basis Vehicles",
-          "version": "0.0.2",
+          "version": "0.0.3",
           "description": "General-purpose vehicle system for Basis.",
           "unity": "6000.7",
           "license": "MIT",
@@ -5738,7 +5833,36 @@
           ],
           "stars": 1,
           "forks": 0,
-          "updated": "2026-12-26",
+          "updated": "2026-12-30",
+          "ref": "v0.0.3",
+          "commit": "4219cf965e460953298dd5a1f3aef0760ae9f887"
+        },
+        "0.0.2": {
+          "name": "com.basis.vehicles",
+          "displayName": "Basis Vehicles",
+          "version": "0.0.2",
+          "description": "General-purpose vehicle system for Basis.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.inputsystem": "6.7.0",
+            "com.basis.common": "0.0.1",
+            "com.basis.framework": "0.0.1",
+            "com.basis.framework.editor": "0.0.1",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.server": "1.0.0"
+          },
+          "url": "https://github.com/BasisVR/BasisVehicles.git#v0.0.2",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.0.2",
           "commit": "6fc59861f6d15d9af793eecf877ddee028e7106f"
         },
@@ -6016,10 +6140,10 @@
     },
     "com.llealloo.audiolink": {
       "versions": {
-        "3.1.3": {
+        "3.1.4": {
           "name": "com.llealloo.audiolink",
           "displayName": "AudioLink",
-          "version": "3.1.3",
+          "version": "3.1.4",
           "description": "Audio reactive prefabs and shaders, by llealloo. This is the copy Basis AudioLink Integration is built against.",
           "unity": "2022.3",
           "license": "MIT",
@@ -6043,7 +6167,29 @@
           ],
           "stars": 0,
           "forks": 0,
-          "updated": "2026-12-29",
+          "updated": "2026-12-30",
+          "ref": "v3.1.4",
+          "commit": "49e302878519720cb78a1d59b83b08812a12a64d"
+        },
+        "3.1.3": {
+          "name": "com.llealloo.audiolink",
+          "displayName": "AudioLink",
+          "version": "3.1.3",
+          "description": "Audio reactive prefabs for VRChat",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/BasisVR/audiolink.git#v3.1.3",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v3.1.3",
           "commit": "538a01d46d70c29521c388571b8decdc0eb1e3ac"
         },
@@ -6128,10 +6274,10 @@
     },
     "dev.hai-vr.basis.comms": {
       "versions": {
-        "1.0.3": {
+        "1.0.4": {
           "name": "dev.hai-vr.basis.comms",
           "displayName": "HVR Basis Comms",
-          "version": "1.0.3",
+          "version": "1.0.4",
           "description": "Avatar systems for Basis by Hai: OSC and face tracking input, Vixxy menu toggles and effects, and networked avatar parameters.",
           "unity": "6000.7",
           "license": "MIT",
@@ -6164,7 +6310,39 @@
           ],
           "stars": 0,
           "forks": 1,
-          "updated": "2026-12-29",
+          "updated": "2026-12-30",
+          "ref": "v1.0.4",
+          "commit": "06df6a2a938798095a006f02ccd1c8c82df42ba5",
+          "basis": {
+            "from": "2026-12-29"
+          }
+        },
+        "1.0.3": {
+          "name": "dev.hai-vr.basis.comms",
+          "displayName": "HVR Basis Comms",
+          "version": "1.0.3",
+          "description": "HVR Basis Comms",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.mathematics": "1.3.3",
+            "com.basis.framework": "0.0.1",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.server": "1.0.0",
+            "nuget.meamod.dns": "1.0.71"
+          },
+          "url": "https://github.com/BasisVR/HVRBasisComms.git#v1.0.3",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v1.0.3",
           "commit": "36273d4e43c7fac5fb127fc0f8912d89733d6575",
           "basis": {
