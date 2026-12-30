@@ -27,8 +27,8 @@
             "shader",
             "material"
           ],
-          "stars": 1659,
-          "forks": 193,
+          "stars": 1663,
+          "forks": 195,
           "updated": "2026-10-20",
           "ref": "2.4.1",
           "commit": "e698a2f791bd28dd1aabf227c74f14bedeca3587"
@@ -461,17 +461,17 @@
             "material"
           ],
           "stars": 49,
-          "forks": 62,
+          "forks": 59,
           "updated": "2026-12-29"
         }
       }
     },
     "com.yuna0x0.basis.convert": {
       "versions": {
-        "0.14.0": {
+        "0.15.0": {
           "name": "com.yuna0x0.basis.convert",
           "displayName": "Watari (Converter for Basis)",
-          "version": "0.14.0",
+          "version": "0.15.0",
           "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
           "unity": "6000.7",
           "license": "MIT",
@@ -504,7 +504,35 @@
           ],
           "stars": 6,
           "forks": 3,
-          "updated": "2026-12-24",
+          "updated": "2026-12-30",
+          "ref": "v0.15.0",
+          "commit": "2de2292de8d79a371a06e7a37ef003112d6d1407",
+          "basis": {
+            "from": "2026-11-16"
+          }
+        },
+        "0.14.0": {
+          "name": "com.yuna0x0.basis.convert",
+          "displayName": "Watari (Converter for Basis)",
+          "version": "0.14.0",
+          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, contacts, constraints, avatar settings, authored motion and optional HVR Vixxy controls.",
+          "unity": "6000.7",
+          "license": "MIT",
+          "dependencies": {
+            "com.basis.sdk": "0.0.1",
+            "com.gator-dragon-games.jigglephysics": "16.0.1"
+          },
+          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.14.0",
+          "author": {
+            "name": "yuna0x0",
+            "url": "https://github.com/yuna0x0"
+          },
+          "source": "community",
+          "sources": [
+            "community"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.14.0",
           "commit": "aa7e5f11b1d88f553486fc9428838e6307521101"
         },
@@ -975,32 +1003,6 @@
           "forks": 0,
           "ref": "v0.8.0",
           "commit": "58a65d95b981e467a0f1a5c693726833b25cc524"
-        },
-        "0.7.0": {
-          "name": "com.yuna0x0.basis.convert",
-          "displayName": "Watari (Converter for Basis)",
-          "version": "0.7.0",
-          "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
-          "unity": "6000.5",
-          "license": "MIT",
-          "dependencies": {
-            "com.basis.sdk": "0.0.1",
-            "com.gator-dragon-games.jigglephysics": "16.0.0",
-            "dev.hai-vr.basis.comms": "0.0.1"
-          },
-          "url": "https://github.com/yuna0x0/watari-basis.git?path=Packages/com.yuna0x0.basis.convert#v0.7.0",
-          "author": {
-            "name": "yuna0x0",
-            "url": "https://github.com/yuna0x0"
-          },
-          "source": "community",
-          "sources": [
-            "community"
-          ],
-          "stars": 0,
-          "forks": 0,
-          "ref": "v0.7.0",
-          "commit": "7aa80e3bcc30852d4c4295e4e286f8d1f5eab014"
         }
       }
     },
@@ -1923,7 +1925,7 @@
           ],
           "stars": 5,
           "forks": 4,
-          "updated": "2026-12-26",
+          "updated": "2026-12-30",
           "ref": "2.74.5",
           "commit": "57ec5a99cc1eb825c41b19a3b2848d0247eaf693"
         },
@@ -2357,7 +2359,7 @@
             "material",
             "urp"
           ],
-          "stars": 1701,
+          "stars": 1700,
           "forks": 207,
           "updated": "2026-12-26",
           "ref": "v10.0.33",
@@ -6357,7 +6359,7 @@
             "hai"
           ],
           "stars": 0,
-          "forks": 0,
+          "forks": 1,
           "updated": "2026-12-29",
           "ref": "v1.0.3",
           "commit": "816257b9019faaee954a9b38ec365d47ca62ec2e",

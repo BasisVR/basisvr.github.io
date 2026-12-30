@@ -20,8 +20,8 @@
     "unity": "2022.3",
     "license": "MIT",
     "version": "2.4.1",
-    "stars": 1660,
-    "forks": 193,
+    "stars": 1663,
+    "forks": 195,
     "icon": "🎨",
     "updated": "2026-10-20",
     "versions": [
@@ -231,7 +231,7 @@
     "license": "MIT",
     "version": "1.2.0",
     "stars": 49,
-    "forks": 62,
+    "forks": 59,
     "icon": "🖌️",
     "updated": "2026-12-29",
     "discord": "https://discord.gg/7x3fNpfh6f",
@@ -270,15 +270,31 @@
     "unity": "6000.5",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.14.0",
+    "version": "0.15.0",
     "stars": 6,
     "forks": 3,
     "icon": "🌉",
-    "updated": "2026-12-24",
+    "updated": "2026-12-30",
     "discord": "https://discord.gg/nYXzaUS",
     "donate": "https://yuna.tw/donate",
     "link": "https://yuna0x0.github.io/watari-basis/",
     "versions": [
+      {
+        "version": "0.15.0",
+        "ref": "v0.15.0",
+        "commit": "2de2292de8d79a371a06e7a37ef003112d6d1407",
+        "displayName": "Watari (Converter for Basis)",
+        "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, contacts, constraints, avatar settings, authored motion and optional HVR Vixxy controls.",
+        "unity": "6000.7",
+        "basis": {
+          "from": "2026-11-16"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.basis.sdk": "0.0.1",
+          "com.gator-dragon-games.jigglephysics": "16.0.1"
+        }
+      },
       {
         "version": "0.14.0",
         "ref": "v0.14.0",
@@ -534,20 +550,6 @@
         "version": "0.8.0",
         "ref": "v0.8.0",
         "commit": "58a65d95b981e467a0f1a5c693726833b25cc524",
-        "displayName": "Watari (Converter for Basis)",
-        "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
-        "unity": "6000.5",
-        "license": "MIT",
-        "dependencies": {
-          "com.basis.sdk": "0.0.1",
-          "com.gator-dragon-games.jigglephysics": "16.0.0",
-          "dev.hai-vr.basis.comms": "0.0.1"
-        }
-      },
-      {
-        "version": "0.7.0",
-        "ref": "v0.7.0",
-        "commit": "7aa80e3bcc30852d4c4295e4e286f8d1f5eab014",
         "displayName": "Watari (Converter for Basis)",
         "description": "Converts VRChat, VRM and Dynamic Bone components on an avatar into their Basis equivalents: jiggle physics, constraints, the avatar descriptor, HVR Vixxy controls and authored motion.",
         "unity": "6000.5",
@@ -1438,7 +1440,7 @@
     "unity": "2021.3",
     "license": "MIT",
     "version": "10.0.33",
-    "stars": 1701,
+    "stars": 1700,
     "forks": 207,
     "icon": "🎨",
     "updated": "2026-12-26",
