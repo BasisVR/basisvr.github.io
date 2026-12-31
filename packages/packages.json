@@ -2170,7 +2170,7 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.12",
+    "version": "0.0.13",
     "stars": 0,
     "forks": 1,
     "icon": "📷",
@@ -2179,6 +2179,24 @@
       "com.basis.imagepickup": "0.0.1"
     },
     "versions": [
+      {
+        "version": "0.0.13",
+        "ref": "v0.0.13",
+        "commit": "9f74bd353431d418bd1382ffc88cc5eb1301101f",
+        "displayName": "Basis Handheld Camera",
+        "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
+        "basis": {
+          "from": "2026-12-31"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.addressables": "5.0.0",
+          "com.unity.ugui": "2.7.0",
+          "com.basis.sdk": "0.0.1",
+          "com.basis.framework": "0.0.1",
+          "com.basis.imagepickup": "0.0.1"
+        }
+      },
       {
         "version": "0.0.12",
         "ref": "v0.0.12",
