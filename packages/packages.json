@@ -1182,15 +1182,31 @@
     "repoUrl": "https://github.com/towneh/BasisLTCGIIntegration",
     "basisVersion": "developer",
     "license": "MIT OR Apache-2.0",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "stars": 0,
     "forks": 1,
     "icon": "📺",
-    "updated": "2026-11-16",
+    "updated": "2026-12-31",
     "dependencies": {
       "at.pimaker.ltcgi": "1.7.4"
     },
     "versions": [
+      {
+        "version": "0.1.1",
+        "ref": "v0.1.1",
+        "commit": "87a8b8de9a3bad75df7d6b2cecee86c45d2cc099",
+        "displayName": "Basis LTCGI Integration",
+        "description": "LTCGI video lighting for Basis that matches the screen. A Basis Media Player's screen lights the room with what it actually shows, following its projection and placeholder, the part of the frame it crops, each panel of a screen built from several, and UV layouts that change while the world runs. Needs LTCGI 1.7.4 or later. For one screen showing the whole frame, Basis Video Texture Output into LTCGI's Video Texture is enough.",
+        "basis": {
+          "from": "2026-12-12"
+        },
+        "license": "MIT OR Apache-2.0",
+        "dependencies": {
+          "com.basis.common": "0.0.1",
+          "com.basis.mediaplayer": "0.0.1",
+          "com.basis.sdk": "0.0.1"
+        }
+      },
       {
         "version": "0.1.0",
         "ref": "v0.1.0",
@@ -1233,7 +1249,7 @@
     "stars": 5,
     "forks": 4,
     "icon": "🧰",
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "discord": "https://discord.gg/poiyomi",
     "versions": [
       {
@@ -1738,12 +1754,12 @@
     "repoUrl": "https://github.com/poiyomi/Poiyomi-Pro-Downloader",
     "unity": "2021.3",
     "license": "Poiyomi Pro EULA",
-    "version": "11.0.60",
+    "version": "11.0.61",
     "stars": 3,
     "forks": 1,
     "icon": "🎨",
     "image": "icons/com.poiyomi.pro.png",
-    "updated": "2026-12-29",
+    "updated": "2026-12-31",
     "dependencies": {
       "com.unity.nuget.newtonsoft-json": "3.2.1"
     },
@@ -1751,6 +1767,22 @@
     "donate": "https://patreon.com/poiyomi",
     "link": "https://www.poiyomi.com",
     "versions": [
+      {
+        "version": "11.0.61",
+        "ref": "v11.0.61",
+        "commit": "01d948b276744c213ceaf0f54326922c24beca41",
+        "displayName": "Poiyomi Pro",
+        "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+        "unity": "2021.3",
+        "unityRelease": "18f1",
+        "dependencies": {
+          "com.unity.nuget.newtonsoft-json": "3.2.1"
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon",
+          "com.poiyomi.thryeditor"
+        ]
+      },
       {
         "version": "11.0.60",
         "ref": "v11.0.60",
@@ -2054,22 +2086,6 @@
         "legacyPackages": [
           "com.poiyomi.toon"
         ]
-      },
-      {
-        "version": "11.0.41",
-        "ref": "v11.0.41",
-        "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-        "displayName": "Poiyomi Pro",
-        "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
-        "unity": "2021.3",
-        "unityRelease": "18f1",
-        "dependencies": {
-          "com.unity.nuget.newtonsoft-json": "3.2.1",
-          "com.poiyomi.thryeditor": ">=2.73.5"
-        },
-        "legacyPackages": [
-          "com.poiyomi.toon"
-        ]
       }
     ]
   },
@@ -2154,15 +2170,33 @@
     "unity": "6000.7",
     "basisVersion": "developer",
     "license": "MIT",
-    "version": "0.0.11",
+    "version": "0.0.12",
     "stars": 0,
     "forks": 1,
     "icon": "📷",
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "dependencies": {
       "com.basis.imagepickup": "0.0.1"
     },
     "versions": [
+      {
+        "version": "0.0.12",
+        "ref": "v0.0.12",
+        "commit": "ed6bacfee1768bc78250f8588a799101e6349b74",
+        "displayName": "Basis Handheld Camera",
+        "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
+        "basis": {
+          "from": "2026-12-31"
+        },
+        "license": "MIT",
+        "dependencies": {
+          "com.unity.addressables": "5.0.0",
+          "com.unity.ugui": "2.7.0",
+          "com.basis.sdk": "0.0.1",
+          "com.basis.framework": "0.0.1",
+          "com.basis.imagepickup": "0.0.1"
+        }
+      },
       {
         "version": "0.0.11",
         "ref": "v0.0.11",

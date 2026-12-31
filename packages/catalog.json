@@ -1856,13 +1856,14 @@
     },
     "com.basis.integration.ltcgi": {
       "versions": {
-        "0.1.0": {
+        "0.1.1": {
           "name": "com.basis.integration.ltcgi",
           "displayName": "Basis LTCGI Integration",
-          "version": "0.1.0",
+          "version": "0.1.1",
           "description": "LTCGI video lighting for Basis that matches the screen. A Basis Media Player's screen lights the room with what it actually shows, following its projection and placeholder, the part of the frame it crops, each panel of a screen built from several, and UV layouts that change while the world runs. Needs LTCGI 1.7.4 or later. For one screen showing the whole frame, Basis Video Texture Output into LTCGI's Video Texture is enough.",
           "license": "MIT OR Apache-2.0",
           "dependencies": {
+            "com.basis.common": "0.0.1",
             "com.basis.mediaplayer": "0.0.1",
             "com.basis.sdk": "0.0.1",
             "at.pimaker.ltcgi": "1.7.4"
@@ -1888,7 +1889,35 @@
           ],
           "stars": 0,
           "forks": 1,
-          "updated": "2026-11-16",
+          "updated": "2026-12-31",
+          "ref": "v0.1.1",
+          "commit": "87a8b8de9a3bad75df7d6b2cecee86c45d2cc099",
+          "basis": {
+            "from": "2026-12-12"
+          }
+        },
+        "0.1.0": {
+          "name": "com.basis.integration.ltcgi",
+          "displayName": "Basis LTCGI Integration",
+          "version": "0.1.0",
+          "description": "LTCGI video lighting for Basis that matches the screen. A Basis Media Player's screen lights the room with what it actually shows, following its projection and placeholder, the part of the frame it crops, each panel of a screen built from several, and UV layouts that change while the world runs. Needs LTCGI 1.7.4 or later. For one screen showing the whole frame, Basis Video Texture Output into LTCGI's Video Texture is enough.",
+          "license": "MIT OR Apache-2.0",
+          "dependencies": {
+            "com.basis.mediaplayer": "0.0.1",
+            "com.basis.sdk": "0.0.1"
+          },
+          "url": "https://github.com/towneh/BasisLTCGIIntegration.git#v0.1.0",
+          "author": {
+            "name": "towneh",
+            "url": "https://github.com/towneh"
+          },
+          "source": "community",
+          "sources": [
+            "community",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.1.0",
           "commit": "344602887277c5fe91c871726585dcf4c51eace5",
           "basis": {
@@ -1925,7 +1954,7 @@
           ],
           "stars": 5,
           "forks": 4,
-          "updated": "2026-12-30",
+          "updated": "2026-12-31",
           "ref": "2.74.5",
           "commit": "57ec5a99cc1eb825c41b19a3b2848d0247eaf693"
         },
@@ -2849,10 +2878,10 @@
     },
     "com.poiyomi.pro": {
       "versions": {
-        "11.0.60": {
+        "11.0.61": {
           "name": "com.poiyomi.pro",
           "displayName": "Poiyomi Pro",
-          "version": "11.0.60",
+          "version": "11.0.61",
           "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
           "unity": "2021.3",
           "license": "Poiyomi Pro EULA",
@@ -2882,7 +2911,36 @@
           ],
           "stars": 3,
           "forks": 1,
-          "updated": "2026-12-29",
+          "updated": "2026-12-31",
+          "ref": "v11.0.61",
+          "commit": "01d948b276744c213ceaf0f54326922c24beca41",
+          "unityRelease": "18f1",
+          "legacyPackages": [
+            "com.poiyomi.toon",
+            "com.poiyomi.thryeditor"
+          ]
+        },
+        "11.0.60": {
+          "name": "com.poiyomi.pro",
+          "displayName": "Poiyomi Pro",
+          "version": "11.0.60",
+          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+          "unity": "2021.3",
+          "license": "Poiyomi Pro EULA",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1"
+          },
+          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.60",
+          "author": {
+            "name": "Poiyomi",
+            "url": "https://github.com/poiyomi"
+          },
+          "source": "community",
+          "sources": [
+            "community"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v11.0.60",
           "commit": "2418d62ae901f8222dabb056ac0e6d73e637d814",
           "unityRelease": "18f1",
@@ -3412,35 +3470,6 @@
           "legacyPackages": [
             "com.poiyomi.toon"
           ]
-        },
-        "11.0.41": {
-          "name": "com.poiyomi.pro",
-          "displayName": "Poiyomi Pro",
-          "version": "11.0.41",
-          "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
-          "unity": "2021.3",
-          "license": "Poiyomi Pro EULA",
-          "dependencies": {
-            "com.unity.nuget.newtonsoft-json": "3.2.1",
-            "com.poiyomi.thryeditor": ">=2.73.5"
-          },
-          "url": "https://github.com/poiyomi/Poiyomi-Pro-Downloader.git#v11.0.41",
-          "author": {
-            "name": "Poiyomi",
-            "url": "https://github.com/poiyomi"
-          },
-          "source": "community",
-          "sources": [
-            "community"
-          ],
-          "stars": 0,
-          "forks": 0,
-          "ref": "v11.0.41",
-          "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-          "unityRelease": "18f1",
-          "legacyPackages": [
-            "com.poiyomi.toon"
-          ]
         }
       }
     },
@@ -3514,10 +3543,10 @@
     },
     "com.basis.camera": {
       "versions": {
-        "0.0.11": {
+        "0.0.12": {
           "name": "com.basis.camera",
           "displayName": "Basis Handheld Camera",
-          "version": "0.0.11",
+          "version": "0.0.12",
           "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
           "unity": "6000.7",
           "license": "MIT",
@@ -3549,7 +3578,38 @@
           ],
           "stars": 0,
           "forks": 1,
-          "updated": "2026-12-30",
+          "updated": "2026-12-31",
+          "ref": "v0.0.12",
+          "commit": "ed6bacfee1768bc78250f8588a799101e6349b74",
+          "basis": {
+            "from": "2026-12-31"
+          }
+        },
+        "0.0.11": {
+          "name": "com.basis.camera",
+          "displayName": "Basis Handheld Camera",
+          "version": "0.0.11",
+          "description": "The player-held camera for Basis: viewfinder and photo capture (PNG/EXR/360), per-camera post-processing, live video output (Spout on Windows, Syphon on macOS, v4l2loopback on Linux), and the main-menu camera settings panel.",
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "5.0.0",
+            "com.unity.ugui": "2.7.0",
+            "com.basis.sdk": "0.0.1",
+            "com.basis.framework": "0.0.1",
+            "com.basis.imagepickup": "0.0.1"
+          },
+          "url": "https://github.com/BasisVR/BasisCamera.git#v0.0.11",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "source": "basis-labs",
+          "sources": [
+            "official",
+            "basis-labs"
+          ],
+          "stars": 0,
+          "forks": 0,
           "ref": "v0.0.11",
           "commit": "c3fff342a09b0f2d281d744a200aced6af33b0e9",
           "basis": {
