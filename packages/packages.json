@@ -20,7 +20,7 @@
     "unity": "2022.3",
     "license": "MIT",
     "version": "2.4.1",
-    "stars": 1669,
+    "stars": 1670,
     "forks": 195,
     "icon": "🎨",
     "updated": "2026-10-20",
@@ -231,7 +231,7 @@
     "license": "MIT",
     "version": "1.2.0",
     "stars": 49,
-    "forks": 53,
+    "forks": 49,
     "icon": "🖌️",
     "updated": "2026-12-29",
     "discord": "https://discord.gg/7x3fNpfh6f",
@@ -1457,7 +1457,7 @@
     "license": "MIT",
     "version": "10.0.33",
     "stars": 1701,
-    "forks": 207,
+    "forks": 206,
     "icon": "🎨",
     "updated": "2026-12-26",
     "dependencies": {
@@ -1754,7 +1754,7 @@
     "repoUrl": "https://github.com/poiyomi/Poiyomi-Pro-Downloader",
     "unity": "2021.3",
     "license": "Poiyomi Pro EULA",
-    "version": "11.0.61",
+    "version": "11.0.63",
     "stars": 3,
     "forks": 1,
     "icon": "🎨",
@@ -1767,6 +1767,38 @@
     "donate": "https://patreon.com/poiyomi",
     "link": "https://www.poiyomi.com",
     "versions": [
+      {
+        "version": "11.0.63",
+        "ref": "v11.0.63",
+        "commit": "3480c76aeca187f22cfb199ce8561b4e6386581e",
+        "displayName": "Poiyomi Pro",
+        "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+        "unity": "2021.3",
+        "unityRelease": "18f1",
+        "dependencies": {
+          "com.unity.nuget.newtonsoft-json": "3.2.1"
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon",
+          "com.poiyomi.thryeditor"
+        ]
+      },
+      {
+        "version": "11.0.62",
+        "ref": "v11.0.62",
+        "commit": "b2c93d43e727551528335bfb3e76d3d607e525fc",
+        "displayName": "Poiyomi Pro",
+        "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
+        "unity": "2021.3",
+        "unityRelease": "18f1",
+        "dependencies": {
+          "com.unity.nuget.newtonsoft-json": "3.2.1"
+        },
+        "legacyPackages": [
+          "com.poiyomi.toon",
+          "com.poiyomi.thryeditor"
+        ]
+      },
       {
         "version": "11.0.61",
         "ref": "v11.0.61",
@@ -2042,38 +2074,6 @@
       {
         "version": "11.0.44",
         "ref": "v11.0.44",
-        "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-        "displayName": "Poiyomi Pro",
-        "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
-        "unity": "2021.3",
-        "unityRelease": "18f1",
-        "dependencies": {
-          "com.unity.nuget.newtonsoft-json": "3.2.1",
-          "com.poiyomi.thryeditor": ">=2.73.5"
-        },
-        "legacyPackages": [
-          "com.poiyomi.toon"
-        ]
-      },
-      {
-        "version": "11.0.43",
-        "ref": "v11.0.43",
-        "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
-        "displayName": "Poiyomi Pro",
-        "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
-        "unity": "2021.3",
-        "unityRelease": "18f1",
-        "dependencies": {
-          "com.unity.nuget.newtonsoft-json": "3.2.1",
-          "com.poiyomi.thryeditor": ">=2.73.5"
-        },
-        "legacyPackages": [
-          "com.poiyomi.toon"
-        ]
-      },
-      {
-        "version": "11.0.42",
-        "ref": "v11.0.42",
         "commit": "9fd55a528a72a438d7d66a07c4635c558d95afe7",
         "displayName": "Poiyomi Pro",
         "description": "Poiyomi Pro shaders. Downloads after authenticating with Patreon ($10+ tier).",
